@@ -112,7 +112,7 @@ Elige un apartado que acabas de estudiar y explícalo en voz alta durante dos mi
 3. Apunta los momentos en los que te has quedado en blanco o has dicho «bueno, esto es como…».
 4. Vuelve a los apuntes solo para esos huecos y repite la explicación.
 
-Los atascos te dicen exactamente qué no sabes. Es una forma de autoexamen sin necesidad de tener preguntas preparadas.
+Los atascos te dicen exactamente qué no sabes. Es una forma de autoexamen sin necesidad de tener preguntas preparadas. Si además tienes que saberte un texto palabra por palabra, como una definición o un artículo, sigue el método de [cómo memorizar un texto](../como-memorizar-un-texto/).
 
 :::
 

@@ -174,7 +174,7 @@ Escribe la lista de la compra de esta semana y colócala en tu palacio, no en el
 
 ## 8. Una presentación sin papeles
 
-Si tienes que hablar en público, resume la charla en 5-8 ideas clave y coloca una imagen de cada idea en una parada. Durante la charla, cada vez que termines una idea, «camina» a la siguiente parada. Ensáyala dos veces en voz alta recorriendo el palacio.
+Si tienes que hablar en público, resume la charla en 5-8 ideas clave y coloca una imagen de cada idea en una parada. Durante la charla, cada vez que termines una idea, «camina» a la siguiente parada. Ensáyala dos veces en voz alta recorriendo el palacio. Si lo que necesitas es saberte un texto literal, tienes un método por pasos en [cómo memorizar un texto](../como-memorizar-un-texto/).
 
 :::
 
