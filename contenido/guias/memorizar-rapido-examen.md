@@ -1,18 +1,17 @@
 ---
 titulo: Cómo memorizar rápido para un examen: 7 técnicas para practicar aquí
-seo_titulo: Cómo memorizar rápido para un examen: 7 técnicas con ejercicios
-descripcion: Cómo memorizar rápido para un examen con 7 técnicas que puedes practicar aquí: autoexamen, agrupar, reglas mnemotécnicas y un plan de repasos.
-entradilla: Para memorizar rápido para un examen, deja de releer y ponte a prueba: intenta recordar sin mirar, agrupa la información y reparte los repasos en varias sesiones cortas en lugar de una sola larga. Abajo tienes 7 técnicas con ejercicios para probarlas aquí mismo, un plan de repaso según los días que te queden y una prueba final para comprobar cuánto has retenido.
+seo_titulo: Cómo memorizar rápido para un examen: técnicas y examen rápido
+descripcion: Cómo memorizar rápido para un examen: hazte un examen rápido en 10 minutos, 7 técnicas con ejercicios para practicar aquí y un plan de repasos.
+entradilla: Para memorizar rápido para un examen, deja de releer y ponte a prueba: hazte un examen rápido sin mirar los apuntes, agrupa la información y reparte los repasos en varias sesiones cortas. Abajo tienes cómo montar ese examen en 10 minutos, 7 técnicas con ejercicios para probarlas aquí mismo, un plan según los días que te queden y una prueba final.
 fecha: 2026-11-06
 categoria: Memoria
 relacionadas: palacio-de-la-memoria, como-mejorar-la-concentracion-al-estudiar, memoria-a-corto-plazo-ejercicios
 fuentes:
   - Dunlosky y otros (2013). Improving Students' Learning With Effective Learning Techniques. Psychological Science in the Public Interest | https://www.psychologicalscience.org/journals/pspi/1529100612453266/
   - Roediger y Karpicke (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science | https://profiles.wustl.edu/en/publications/test-enhanced-learning-taking-memory-tests-improves-long-term-ret/
+  - Adesope, Trevisan y Sundararajan (2017). Rethinking the Use of Tests: A Meta-Analysis of Practice Testing. Review of Educational Research | https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/
   - Cepeda y otros (2008). Spacing effects in learning: a temporal ridgeline of optimal retention. Psychological Science | https://pubmed.ncbi.nlm.nih.gov/19076480/
 ---
-
-Memorizar rápido no consiste en leer más veces, sino en hacer que cada minuto de estudio cuente. Esta guía es práctica: cada técnica tiene un ejercicio que puedes hacer en la pantalla o con papel y lápiz. Las respuestas están ocultas hasta que pulses el botón.
 
 ## Lo que funciona y lo que no (en un minuto)
 
@@ -20,7 +19,41 @@ En 2013, un equipo de psicólogos dirigido por John Dunlosky revisó cientos de 
 
 Releer engaña porque el texto te suena y eso da sensación de dominarlo. En un experimento de Roediger y Karpicke, quienes releyeron un texto lo recordaban algo mejor a los cinco minutos, pero una semana después ganaban con claridad quienes, en lugar de releer, habían intentado escribir de memoria lo que recordaban.
 
-La conclusión práctica: si tienes poco tiempo, gástalo en recordar, no en releer.
+La conclusión práctica: si tienes poco tiempo, gástalo en recordar, no en releer. Un metaanálisis de 2017 que reunió 118 artículos llegó a lo mismo: hacer pruebas de práctica ayuda más a aprender que volver a estudiar el material.
+
+## Cómo hacerte un examen rápido en 10 minutos
+
+No necesitas un examen oficial ni una app: basta con un folio y el tema que estás estudiando. Sirve igual si eres estudiante o si preparas una prueba corta para clase.
+
+1. **Elige un apartado** de una o dos páginas, no el tema entero.
+2. **Escribe 8-10 preguntas cortas** (5 minutos). Convierte cada idea importante en una pregunta: «¿qué es…?», «¿en qué año…?», «¿cuál es la diferencia entre… y…?».
+3. **Mezcla formatos:** unas de respuesta de una palabra, alguna de verdadero o falso y una que pida explicar algo con tus palabras.
+4. **Espera un rato** (haz otra cosa 10-15 minutos) y responde sin mirar, por escrito.
+5. **Corrige con los apuntes** y marca los fallos. Esas preguntas son tu repaso de mañana.
+
+Pruébalo aquí. Lee este párrafo una vez, como si fuera tu apunte, y luego responde a las preguntas que saldrían de él.
+
+:::ejercicio 3 minutos
+
+## Del apunte a las preguntas
+
+> El Sistema Solar tiene ocho planetas. El más cercano al Sol es Mercurio y el más grande es Júpiter. Marte es conocido como el planeta rojo, y Saturno, por sus anillos, que son los más visibles con un telescopio pequeño. La Tierra es el tercer planeta desde el Sol.
+
+Tapa el párrafo con la mano y responde:
+
+:::preguntas
+¿Cuántos planetas tiene el Sistema Solar? = 8
+¿Qué planeta es el más cercano al Sol? = Mercurio
+¿Cuál es el planeta más grande? = Júpiter
+¿Qué planeta llaman el planeta rojo? = Marte
+¿En qué posición está la Tierra contando desde el Sol? (escribe el número) = 3
+:::
+
+:::solucion
+Fíjate en cómo se hicieron las preguntas: **una por cada dato** del párrafo, con respuesta corta y sin ambigüedad. Haz lo mismo con tus apuntes: si una frase contiene un dato que podría caer en el examen, conviértela en pregunta. Una buena pregunta extra para este párrafo, de las que piden explicar: «¿Por qué es más fácil distinguir Saturno con un telescopio pequeño?».
+:::
+
+:::
 
 ## Las 7 técnicas, con ejercicios
 
@@ -126,7 +159,7 @@ Los atascos te dicen exactamente qué no sabes. Es una forma de autoexamen sin n
 4. Sigue hasta que el montón de pendientes se vacíe.
 5. Al día siguiente empieza por las que más te costaron.
 
-Escribir las preguntas ya te obliga a decidir qué es lo importante del tema. Si las haces en el móvil, que sea con el modo no molestar activado.
+Escribir las preguntas ya te obliga a decidir qué es lo importante del tema.
 
 :::
 
@@ -181,22 +214,11 @@ Caída del Muro de Berlín = 1989
 
 Si quieres medir tu memoria visual con algo distinto, prueba el [test de memoria visual](../../herramientas/test-de-memoria/): recuerdas qué casillas se iluminan en una cuadrícula.
 
-## Errores que te hacen perder tiempo
-
-- **Releer el tema entero tres veces.** Una lectura atenta y después autoexamen rinde más.
-- **Subrayar casi todo.** Si todo está marcado, nada destaca. Mejor convertir lo importante en preguntas.
-- **Estudiar solo lo que ya sabes.** Es agradable, pero no suma. Empieza por las tarjetas falladas.
-- **Dejarlo todo para la última noche.** Sirve para salir del paso al día siguiente, pero se olvida muy rápido y obliga a empezar de cero en el siguiente examen o en la recuperación.
-
 ## Preguntas frecuentes
 
 ### ¿Se puede memorizar un tema en una noche?
 
 Puedes retener lo básico para el día siguiente si te pones a prueba en lugar de releer y duermes unas horas. Pero lo aprendido de golpe se olvida antes que lo repasado en varios días. Si el examen es mañana, prioriza lo que más peso tiene y usa el plan de 1 día de arriba.
-
-### ¿Es mejor estudiar en voz alta o en silencio?
-
-Lo que más ayuda no es el volumen, sino recordar sin mirar. Explicar en voz alta funciona bien porque te obliga a recuperar la información y deja claro dónde te atascas.
 
 ### ¿Sirven los juegos de memoria para estudiar mejor?
 
