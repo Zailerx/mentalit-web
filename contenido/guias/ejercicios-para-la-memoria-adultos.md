@@ -82,7 +82,7 @@ Conviene saber lo que dicen las revisiones de estudios: este tipo de entrenamien
 
 ## 9. Aprende algo nuevo que te exija
 
-Un idioma, un instrumento, un baile con pasos nuevos o un juego de mesa complicado obligan a la memoria a trabajar de verdad: vocabulario, secuencias, reglas. Además, al tratarse de algo que te interesa, es más fácil mantenerlo en el tiempo, que es lo que más cuenta.
+Un idioma, un instrumento, un baile con pasos nuevos o un juego de mesa complicado obligan a la memoria a trabajar de verdad: vocabulario, secuencias, reglas. Además, al tratarse de algo que te interesa, es más fácil mantenerlo en el tiempo, que es lo que más cuenta. Si estás con un idioma, tienes técnicas y ejercicios en [cómo memorizar palabras](../como-memorizar-palabras/).
 
 ## Hábitos que también cuentan
 

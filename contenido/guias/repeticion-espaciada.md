@@ -204,7 +204,7 @@ No hay unos fijos que valgan para todo. La secuencia de 1, 3, 7, 14 y 30 días e
 
 ### ¿Necesito una aplicación de tarjetas para hacerlo?
 
-No. Con una agenda y tres sobres para el método Leitner es suficiente. Las aplicaciones de tarjetas calculan las fechas por ti, que es cómodo si estudias mucho vocabulario o muchos datos sueltos, pero el principio es el mismo.
+No. Con una agenda y tres sobres para el método Leitner es suficiente. Las aplicaciones de tarjetas calculan las fechas por ti, que es cómodo si estudias mucho vocabulario o muchos datos sueltos, pero el principio es el mismo. Si lo que repasas son palabras sueltas, en [cómo memorizar palabras](../como-memorizar-palabras/) tienes técnicas para fijarlas desde el primer día.
 
 ### ¿Sirve para entender un tema o solo para memorizar?
 
