@@ -1,21 +1,22 @@
 ---
-titulo: Ejercicios de lógica para adultos: 9 con solución para hacer aquí
-seo_titulo: Ejercicios de lógica para adultos: 9 con solución para hacer aquí
-descripcion: 9 ejercicios de lógica para adultos con solución: deducciones, verdad o mentira, tablas lógicas, series, analogías y un sudoku 6×6 para resolver aquí.
-entradilla: Los ejercicios de lógica para adultos te obligan a sacar conclusiones solo de lo que dicen los datos, sin suponer nada más. Los más útiles son las deducciones, los problemas de verdad o mentira, las tablas lógicas y las series. Abajo tienes 9 para resolver aquí mismo, de menos a más difíciles, con la solución oculta y una rutina de 10 minutos para practicar.
+titulo: Ejercicios de lógica y razonamiento para adultos: 11 con respuestas
+seo_titulo: Ejercicios de lógica y razonamiento para adultos, con respuestas
+descripcion: 11 ejercicios de lógica y razonamiento para adultos con respuestas: deducciones, «si… entonces», tablas lógicas, problemas con trampa y un sudoku.
+entradilla: Un ejercicio de lógica y razonamiento te pide sacar conclusiones solo de lo que dicen los datos, sin suponer nada más. Los más útiles para adultos son las deducciones, las frases «si…, entonces», los problemas de verdad o mentira, las tablas lógicas, los problemas numéricos con trampa y las series. Abajo tienes 11 para resolver aquí mismo, con la respuesta oculta y una rutina de 10 minutos para practicar.
 fecha: 2026-11-14
 categoria: Lógica
 relacionadas: juegos-mentales-para-adultos, sudoku-para-principiantes, rotacion-mental-ejercicios
 fuentes:
   - Wason (1968). Reasoning about a rule. Quarterly Journal of Experimental Psychology | https://scilit.com/publications/7bff5a44183343183b8499b42db67093
+  - Byrne, R. M. J. Deductive Reasoning. Open Encyclopedia of Cognitive Science (MIT) | https://oecs.mit.edu/pub/8tkz4eis/release/1
   - Simons y otros (2016). Do «Brain-Training» Programs Work? Psychological Science in the Public Interest | https://www.psychologicalscience.org/publications/brain-training.html
 ---
 
-Ten un papel y un lápiz a mano: en lógica, apuntar los datos no es hacer trampa, es la mitad del método. Escribe tu respuesta y pulsa Comprobar, o abre la solución cuando hayas terminado.
+Ten papel y lápiz a mano: apuntar los datos es la mitad del método. Escribe tu respuesta y pulsa Comprobar, o abre la solución.
 
 ## La regla de oro: solo vale lo que dicen los datos
 
-Casi todos los errores en lógica vienen de añadir algo que el enunciado no dice. Si te dicen que «todos los pintores son zurdos», no te están diciendo que todos los zurdos sean pintores. Antes de contestar, pregúntate: ¿esto se deduce **seguro** o solo me parece probable?
+Casi todos los errores en lógica vienen de añadir algo que el enunciado no dice. Antes de contestar, pregúntate: ¿esto se deduce **seguro** o solo me parece probable?
 
 :::ejercicio 3 minutos
 
@@ -34,7 +35,7 @@ Algunos médicos son corredores. Algunos corredores son vegetarianos. ¿Algunos 
 - **Sí.** Lucía está dentro del grupo de los pintores, y todo ese grupo es zurdo.
 - **No.** Puede haber zurdos que no pinten. La frase solo va en un sentido.
 - **Sí.** Los animales del acuario que son peces no pueden ser mamíferos.
-- **No.** Los corredores médicos y los corredores vegetarianos pueden ser personas distintas. Es el error más frecuente: suena lógico, pero no está garantizado.
+- **No.** Los corredores médicos y los vegetarianos pueden ser personas distintas. Suena lógico, pero no está garantizado.
 :::
 
 :::
@@ -57,14 +58,14 @@ Alguien dice: «Si una carta tiene una vocal en una cara, tiene un número par e
 - La **K** no importa: la regla no dice nada de las consonantes.
 - El **4** tampoco: la regla no dice que detrás de un par tenga que haber una vocal.
 
-Es la tarea de selección que publicó el psicólogo Peter Wason en 1968, y la mayoría de la gente la falla: casi todos giran el 4 y se olvidan del 7. Buscamos lo que confirma la regla y se nos pasa lo que podría desmentirla.
+Es la tarea de selección que publicó Peter Wason en 1968, y la mayoría la falla: casi todos giran el 4 y olvidan el 7. Buscamos lo que confirma la regla y se nos pasa lo que podría desmentirla.
 :::
 
 :::
 
 ## Problemas de verdad o mentira
 
-En estos problemas hay dos tipos de personas: los **sinceros**, que siempre dicen la verdad, y los **mentirosos**, que siempre mienten. El método es probar una hipótesis («supongamos que es sincero») y ver si lleva a una contradicción.
+Hay **sinceros**, que siempre dicen la verdad, y **mentirosos**, que siempre mienten. Prueba una hipótesis («supongamos que es sincero») y mira si lleva a una contradicción.
 
 :::ejercicio 4 minutos
 
@@ -95,8 +96,60 @@ Carlos dice: «Diana es mentirosa». Diana dice: «Carlos y yo somos del mismo t
 :::
 
 :::solucion
-Supón que Diana es sincera. Entonces Carlos sería de su mismo tipo, sincero, pero Carlos dice que Diana miente: contradicción. Por tanto, **Diana es mentirosa**. Su frase es falsa, así que son de tipos distintos: **Carlos es sincero**. Comprueba: Carlos dice que Diana miente, y es verdad.
+Si Diana fuera sincera, Carlos también lo sería, pero Carlos dice que Diana miente: contradicción. Por tanto, **Diana es mentirosa**. Su frase es falsa, así que son de tipos distintos: **Carlos es sincero**. Comprueba: Carlos dice que Diana miente, y es verdad.
 :::
+
+:::
+
+## Lógica con «si…, entonces»: los cuatro razonamientos
+
+Es la base de la lógica matemática (lógica proposicional). De una regla «si A, entonces B» solo se deducen dos cosas: si pasa A, pasa B; y si no pasa B, no pasó A. Las otras dos conclusiones parecen razonables, pero son falacias. Según la revisión de la psicóloga Ruth Byrne en la enciclopedia de ciencia cognitiva del MIT, casi todo el mundo acierta la primera, entre un 60 % y un 70 % acierta la segunda, y alrededor del 70 % cae en la trampa de «afirmar el consecuente».
+
+:::ejercicio 4 minutos
+
+## 5. Si llueve, Marta lleva paraguas
+
+La regla es: **«Si llueve, Marta lleva paraguas»**. Contesta **sí** si la conclusión es segura y **no** si podría ser falsa.
+
+:::preguntas
+Hoy llueve. ¿Marta lleva paraguas, seguro? = sí
+Marta no lleva paraguas. ¿Hoy no llueve, seguro? = sí
+Marta lleva paraguas. ¿Hoy llueve, seguro? = no
+Hoy no llueve. ¿Marta no lleva paraguas, seguro? = no
+¿Qué frase dice lo mismo que la regla? a) Si Marta lleva paraguas, llueve. b) Si Marta no lleva paraguas, no llueve. c) Si no llueve, Marta no lleva paraguas. = b
+:::
+
+:::solucion
+- **Sí.** Es el razonamiento directo (en lógica, *modus ponens*).
+- **Sí.** Si lloviera, llevaría paraguas; como no lo lleva, no llueve (*modus tollens*).
+- **No.** Puede llevar paraguas por otro motivo, por ejemplo porque lo anuncian para la tarde. Es la falacia de afirmar el consecuente.
+- **No.** La regla no dice qué hace Marta cuando no llueve. Es la falacia de negar el antecedente.
+- **b.** «Si no B, entonces no A» equivale siempre a «si A, entonces B» (es el contrarrecíproco). La a y la c son justo las dos falacias.
+:::
+
+:::
+
+## Razonamiento numérico: problemas con trampa
+
+Aquí la respuesta que salta a la vista suele ser incorrecta. Escribe la cuenta y comprueba el resultado con el enunciado.
+
+:::ejercicio 5 minutos
+
+## 6. Tres problemas para pensar despacio
+
+:::preguntas
+Un cuaderno y un bolígrafo cuestan 1,20 € en total. El cuaderno cuesta 1 € más que el bolígrafo. ¿Cuántos céntimos cuesta el bolígrafo? = 10
+En una balanza, 1 cuadrado pesa lo mismo que 3 círculos, y 1 triángulo pesa lo mismo que 2 cuadrados. ¿Cuántos círculos pesa un triángulo? = 6
+Elena tiene ahora el triple de años que su hijo. Dentro de 10 años tendrá el doble. ¿Cuántos años tiene ahora el hijo? = 10
+:::
+
+:::solucion
+- **10 céntimos.** La respuesta rápida es 20, pero entonces el cuaderno costaría 1,20 € y el total sería 1,40 €. Con 0,10 € y 1,10 € la suma da 1,20 € y la diferencia es 1 €.
+- **6 círculos.** Un triángulo son 2 cuadrados, y cada cuadrado son 3 círculos: 2 × 3 = 6.
+- **10 años.** Si el hijo tiene *x* años, Elena tiene 3*x*. Dentro de 10 años: 3*x* + 10 = 2 × (*x* + 10), así que *x* = 10. Comprueba: ahora 30 y 10; dentro de 10 años, 40 y 20.
+:::
+
+Para más problemas de este tipo, con porcentajes y proporciones, tienes los [psicotécnicos de aptitud numérica](../psicotecnicos-aptitud-numerica/) resueltos.
 
 :::
 
@@ -104,11 +157,11 @@ Supón que Diana es sincera. Entonces Carlos sería de su mismo tipo, sincero, p
 
 ## Tablas lógicas: ordena los datos en una cuadrícula
 
-Las tablas lógicas son los pasatiempos de «quién hace qué». El truco es dibujar una cuadrícula con las personas en filas y las opciones en columnas, y tachar cada casilla que una pista descarta.
+Son los pasatiempos de «quién hace qué». Dibuja una cuadrícula con las personas en filas y las opciones en columnas, y tacha cada casilla que una pista descarta.
 
 :::ejercicio 6 minutos
 
-## 5. Bebidas y deportes
+## 7. Bebidas y deportes
 
 Laura, Pedro y Sara toman cada uno una bebida distinta (café, té o zumo) y practican un deporte distinto (natación, tenis o yoga).
 
@@ -135,7 +188,7 @@ Laura, Pedro y Sara toman cada uno una bebida distinta (café, té o zumo) y pra
 
 :::ejercicio 3 minutos
 
-## 6. ¿Quién es más alta?
+## 8. ¿Quién es más alta?
 
 Ana es más alta que Berta. Carmen es más baja que Berta. Diana es más alta que Ana. Ordénalas en un papel, de la más alta a la más baja.
 
@@ -145,18 +198,18 @@ Ana es más alta que Berta. Carmen es más baja que Berta. Diana es más alta qu
 :::
 
 :::solucion
-El orden es **Diana, Ana, Berta, Carmen**. Ayuda dibujar una línea vertical e ir colocando a cada una según la pista.
+El orden es **Diana, Ana, Berta, Carmen**.
 :::
 
 :::
 
 ## Series, analogías y patrones
 
-Aquí la lógica consiste en descubrir la regla oculta. Prueba primero con sumas y restas, luego con multiplicaciones y, en las letras, cuenta posiciones en el abecedario (en estos ejercicios no se usa la Ñ).
+Busca la regla oculta: prueba sumas y restas, luego multiplicaciones y, en las letras, cuenta posiciones en el abecedario (sin la Ñ).
 
 :::ejercicio 4 minutos
 
-## 7. Series de letras y analogías
+## 9. Series de letras y analogías
 
 :::preguntas
 A, C, E, G, ¿? = I
@@ -173,9 +226,7 @@ Martes es a miércoles como agosto es a… = septiembre
 - **R.** Igual, pero hacia atrás.
 - **K.** Se avanza de tres en tres.
 - **X.** Se alternan dos series: A, B, C desde el principio y Z, Y, X desde el final.
-- **Guante.** Es la prenda que cubre esa parte del cuerpo.
-- **Aire.** Es el medio por el que se mueve cada animal.
-- **Septiembre.** Es el que va justo después.
+- **Guante**, **aire** y **septiembre**: la prenda de esa parte del cuerpo, el medio por el que se mueve el animal y el mes siguiente.
 :::
 
 Si las series numéricas te enganchan, en el test de [series numéricas](../../herramientas/series-numericas/) tienes muchas más, con niveles de dificultad.
@@ -184,7 +235,7 @@ Si las series numéricas te enganchan, en el test de [series numéricas](../../h
 
 :::ejercicio 4 minutos
 
-## 8. El número que falta en la cuadrícula
+## 10. El número que falta en la cuadrícula
 
 Cada cuadrícula sigue una regla por filas. Encuéntrala y escribe el número que falta.
 
@@ -218,9 +269,9 @@ Número que falta en la cuadrícula B = 10
 
 :::ejercicio 8 minutos
 
-## 9. Sudoku de 6 × 6
+## 11. Sudoku de 6 × 6
 
-Rellena las casillas vacías con los números del 1 al 6. Cada fila, cada columna y cada bloque de 2 filas por 3 columnas debe tenerlos todos, sin repetir. Busca primero las filas o columnas a las que les falten menos números.
+Rellena con los números del 1 al 6 sin repetir en ninguna fila, columna ni bloque de 2 × 3. Empieza por las filas o columnas a las que les falten menos números.
 
 :::sudoku
 . . 5 . 1 .
@@ -241,12 +292,12 @@ Si te atascas, la guía de [sudoku para principiantes](../sudoku-para-principian
 
 ## Tu plan semanal, en papel
 
-1. **Lunes y jueves:** dos deducciones o problemas de verdad o mentira. Escribe por qué es correcta tu respuesta.
+1. **Lunes y jueves:** dos deducciones, frases «si…, entonces» o problemas de verdad o mentira. Escribe por qué es correcta tu respuesta.
 2. **Martes y viernes:** una tabla lógica. Dibuja siempre la cuadrícula, aunque parezca fácil.
-3. **Miércoles y sábado:** cinco series o analogías y un sudoku pequeño.
-4. **Domingo:** inventa tú un problema para alguien de casa. Crear un acertijo obliga a comprobar que solo tiene una solución, y eso también es lógica.
+3. **Miércoles y sábado:** cinco series o analogías, un problema numérico con trampa y un sudoku pequeño.
+4. **Domingo:** inventa un problema para alguien de casa y comprueba que solo tiene una solución.
 
-Apunta cuánto tardas en cada tipo. Al cabo de unas semanas verás en cuáles vas más rápido y cuáles te siguen costando.
+Apunta cuánto tardas en cada tipo para ver cuáles te siguen costando.
 
 :::
 
@@ -254,12 +305,12 @@ Apunta cuánto tardas en cada tipo. Al cabo de unas semanas verás en cuáles va
 
 ### ¿Los ejercicios de lógica te hacen más inteligente?
 
-No hay pruebas de eso. Una revisión amplia publicada en 2016 en *Psychological Science in the Public Interest* concluyó que entrenar una tarea mejora sobre todo esa tarea, y que hay pocas pruebas de que la mejora se traslade a la vida diaria. Lo que sí ganas es soltura con este tipo de problemas, algo útil, por ejemplo, para preparar psicotécnicos (si te toca la parte de números, mira nuestros [psicotécnicos de aptitud numérica](../psicotecnicos-aptitud-numerica/)), además de un rato entretenido.
+No hay pruebas de eso. Una revisión de 2016 en *Psychological Science in the Public Interest* concluyó que entrenar una tarea mejora sobre todo esa tarea, con pocas pruebas de que se traslade a la vida diaria. Lo que sí ganas es soltura con este tipo de problemas, útil para preparar psicotécnicos, además de un rato entretenido.
 
 ### ¿Por dónde empiezo si nunca he hecho ejercicios de lógica?
 
-Por las series y las analogías (ejercicio 7), que se resuelven en segundos. Después, las tablas lógicas pequeñas, como la del ejercicio 5. Los problemas de verdad o mentira son los que más cuestan al principio.
+Por las series y las analogías (ejercicio 9), que se resuelven en segundos. Después, las tablas lógicas pequeñas, como la del ejercicio 7, y las frases «si…, entonces» del ejercicio 5. Los problemas de verdad o mentira son los que más cuestan al principio.
 
 ### ¿Dónde encuentro más?
 
-Tienes acertijos clásicos, como el del lobo, la cabra y la col, en estos [juegos mentales para adultos con respuesta](../juegos-mentales-para-adultos/), y retos visuales en los [ejercicios de rotación mental](../rotacion-mental-ejercicios/). Si prefieres practicar en el móvil, Mentalit incluye series numéricas, sudoku y otros juegos de lógica con seis niveles de dificultad, de Suave a Extremo.
+Tienes acertijos clásicos en estos [juegos mentales para adultos con respuesta](../juegos-mentales-para-adultos/) y retos visuales en los [ejercicios de rotación mental](../rotacion-mental-ejercicios/). En el móvil, Mentalit incluye series numéricas, sudoku y otros juegos de lógica con seis niveles de dificultad.
