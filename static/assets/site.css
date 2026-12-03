@@ -387,6 +387,28 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .is-solved .sdk-pad{display:none}
 .sdk-pad{display:grid;grid-template-columns:repeat(var(--k),1fr);gap:6px;width:min(100%,calc(var(--k) * 58px));margin:14px auto 4px}
 .sdk-pad .key{padding:12px 0;font-size:1.15rem}
+/* Sudoku 9×9 (herramienta) */
+.sdk-9{width:min(100%,520px);border-radius:10px;grid-template-columns:repeat(9,minmax(0,1fr))}
+.demo-sdk9{grid-template-columns:minmax(0,1fr)}
+.sdk9-print,.sdk9-game{min-width:0}
+.sdk-9 .sdk-c{min-width:0}
+.sdk-9 .sdk-c{font-size:clamp(1rem,4.6vw,1.5rem)}
+.sdk9-game .sdk-pad{width:min(100%,520px);gap:4px;grid-template-columns:repeat(10,minmax(0,1fr))}
+.sdk9-game .sdk-pad .key{padding:10px 0;font-size:1.05rem;min-width:0}
+.sdk9-meta{text-align:center}
+.sdk9-tools{margin-top:8px}
+.sdk9-print-title,.sdk9-printclone{display:none}
+@media print{
+  .print-sdk9 body>*:not(.sdk9-printclone){display:none!important}
+  .print-sdk9 body{background:#fff}
+  .print-sdk9 .sdk9-printclone{display:block;padding-top:1cm}
+  .print-sdk9 .sdk9-print-title{display:block;text-align:center;font-weight:800;font-size:14pt;color:#000;margin:0 0 12pt}
+  .print-sdk9 .sdk9-meta,.print-sdk9 .sdk-pad,.print-sdk9 .sdk9-tools,.print-sdk9 .ix-feedback{display:none!important}
+  .print-sdk9 .sdk-9{width:15cm;margin:0 auto;border-color:#000;background:#fff;border-radius:0}
+  .print-sdk9 .sdk-9 .sdk-c{font-size:20pt;color:#000;background:#fff!important;border-color:#999}
+  .print-sdk9 .sdk-9 .sdk-c.br{border-right-color:#000} .print-sdk9 .sdk-9 .sdk-c.bb{border-bottom-color:#000}
+  .print-sdk9 .sdk-9 .sdk-c:not(.given){color:#555}
+}
 /* Rotación mental */
 .rot-stage{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--surface-2);border-radius:var(--r-md);padding:12px;transition:box-shadow .2s}
 .rot-fig{width:100%;max-width:220px;aspect-ratio:1;justify-self:center;background:var(--surface);border-radius:var(--r-sm)}

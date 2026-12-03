@@ -36,7 +36,7 @@ y abre http://localhost:8000.
 1. Crea `contenido/guias/mi-guia.md` copiando la cabecera de otra guía.
 2. Escribe el texto en Markdown. Puedes usar:
    - `{{cta memoria}}`, `{{cta foco}}`, `{{cta meditacion}}`, `{{cta stroop}}`, `{{cta nback}}`, `{{cta calculo}}`, `{{cta logica}}`, `{{cta atencion}}`, `{{cta general}}` para una llamada a la app.
-   - `{{demo stroop}}`, `{{demo nback}}`, `{{demo palabras}}`, `{{demo pomodoro}}`, `{{demo respiracion}}`, `{{demo reaccion}}`, `{{demo memoria}}`, `{{demo agilidad}}`, `{{demo series}}` para un ejercicio jugable.
+   - `{{demo stroop}}`, `{{demo nback}}`, `{{demo palabras}}`, `{{demo pomodoro}}`, `{{demo respiracion}}`, `{{demo reaccion}}`, `{{demo memoria}}`, `{{demo agilidad}}`, `{{demo series}}`, `{{demo sudoku9}}` (sudoku 9×9 con niveles, se genera en el navegador) para un ejercicio jugable.
    - Enlaces a otras guías con `../slug-de-la-guia/` y a herramientas con `../../herramientas/slug/`.
 3. Ejecuta `python build.py`. La portada, el índice y el sitemap se actualizan solos.
 

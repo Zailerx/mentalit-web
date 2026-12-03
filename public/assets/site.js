@@ -875,6 +875,103 @@
     paint();
   }
 
+  /* Sudoku 9×9 generado en el navegador, con solución única */
+  function sudoku9(root) {
+    var LEVELS = { "muy-facil": { clues: 45, name: "muy fácil" }, "facil": { clues: 38, name: "fácil" }, "medio": { clues: 32, name: "medio" } };
+    var level = "muy-facil", game = $(root, "game"), ptitle = $(root, "ptitle");
+    var ROW = [], COL = [], BOX = [];
+    for (var i = 0; i < 81; i++) { ROW[i] = Math.floor(i / 9); COL[i] = i % 9; BOX[i] = Math.floor(ROW[i] / 3) * 3 + Math.floor(COL[i] / 3); }
+    function solve(g, limit, random) {
+      // Devuelve el número de soluciones (hasta limit). Si random, deja en g la primera encontrada.
+      var r = [0,0,0,0,0,0,0,0,0], c = r.slice(), b = r.slice(), count = 0;
+      for (var k = 0; k < 81; k++) if (g[k]) { var m = 1 << g[k]; r[ROW[k]] |= m; c[COL[k]] |= m; b[BOX[k]] |= m; }
+      function rec() {
+        var best = -1, bestMask = 0, bestN = 10;
+        for (var k = 0; k < 81; k++) {
+          if (g[k]) continue;
+          var free = ~(r[ROW[k]] | c[COL[k]] | b[BOX[k]]) & 1022, n = 0;
+          for (var x = free; x; x &= x - 1) n++;
+          if (n < bestN) { best = k; bestMask = free; bestN = n; if (n <= 1) break; }
+        }
+        if (best < 0) { count++; return count >= limit; }
+        if (!bestN) return false;
+        var vals = [];
+        for (var v = 1; v <= 9; v++) if (bestMask & (1 << v)) vals.push(v);
+        if (random) shuffle(vals);
+        for (var j = 0; j < vals.length; j++) {
+          var mm = 1 << vals[j];
+          g[best] = vals[j]; r[ROW[best]] |= mm; c[COL[best]] |= mm; b[BOX[best]] |= mm;
+          if (rec()) return true;
+          g[best] = 0; r[ROW[best]] &= ~mm; c[COL[best]] &= ~mm; b[BOX[best]] &= ~mm;
+        }
+        return false;
+      }
+      rec();
+      return count;
+    }
+    function generate(clues) {
+      var sol = []; for (var k = 0; k < 81; k++) sol.push(0);
+      solve(sol, 1, true);
+      var puzzle = sol.slice(), order = shuffle(Array.apply(null, Array(81)).map(function (_, k) { return k; })), left = 81;
+      for (var j = 0; j < order.length && left > clues; j++) {
+        var i = order[j], keep = puzzle[i];
+        puzzle[i] = 0;
+        if (solve(puzzle.slice(), 2, false) !== 1) puzzle[i] = keep; else left--;
+      }
+      return { puzzle: puzzle, sol: sol };
+    }
+    function build() {
+      var p = generate(LEVELS[level].clues), cells = "", empty = 0;
+      for (var i = 0; i < 81; i++) {
+        var r = ROW[i], c = COL[i], cls = ["sdk-c"];
+        if (c % 3 === 2 && c < 8) cls.push("br");
+        if (r % 3 === 2 && r < 8) cls.push("bb");
+        if (c === 8) cls.push("lc");
+        if (r === 8) cls.push("lr");
+        var lab = "Fila " + (r + 1) + ", columna " + (c + 1) + ": ";
+        if (p.puzzle[i]) { cls.push("given"); cells += '<button type="button" class="' + cls.join(" ") + '" data-i="' + i + '" aria-disabled="true" aria-label="' + lab + p.puzzle[i] + '">' + p.puzzle[i] + "</button>"; }
+        else { empty++; cells += '<button type="button" class="' + cls.join(" ") + '" data-i="' + i + '" aria-label="' + lab + 'vacía"></button>'; }
+      }
+      var keys = "";
+      for (var k = 1; k <= 9; k++) keys += '<button type="button" class="key" data-num="' + k + '">' + k + "</button>";
+      keys += '<button type="button" class="key" data-num="0" aria-label="Borrar">⌫</button>';
+      game.innerHTML = '<div class="ix-sudoku sdk9-game" data-n="9" data-bh="3" data-bw="3" data-sol="' + p.sol.join("") + '">' +
+        '<p class="demo-meta sdk9-meta" data-role="meta">' + empty + ' casillas vacías</p>' +
+        '<div class="sdk sdk-9" data-role="board" style="--n:9">' + cells + "</div>" +
+        '<div class="sdk-pad" data-role="pad" style="--k:10">' + keys + "</div>" +
+        '<p class="ix-feedback" data-role="feedback" aria-live="polite" hidden></p>' +
+        '<div class="demo-foot sdk9-tools"><button type="button" class="key key-wide" data-act="hint">Pista</button>' +
+        '<button type="button" class="key key-wide" data-act="reset">Borrar todo</button>' +
+        '<span class="demo-hint">Toca una casilla vacía y después el número. Si no es el correcto, se marcará en rojo.</span></div></div>';
+      ptitle.textContent = "Sudoku " + LEVELS[level].name + " · mentalitapp.com";
+      sudoku(game.firstChild);
+    }
+    root.querySelectorAll("button[data-level]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        level = b.getAttribute("data-level");
+        root.querySelectorAll("button[data-level]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        build();
+      });
+    });
+    $(root, "new").addEventListener("click", build);
+    $(root, "print").addEventListener("click", function () {
+      // Copia solo la cuadrícula a un bloque aparte y oculta el resto de la página al imprimir.
+      var old = document.querySelector(".sdk9-printclone"); if (old) old.parentNode.removeChild(old);
+      var clone = $(root, "printarea").cloneNode(true);
+      clone.className = "sdk9-printclone";
+      document.body.appendChild(clone);
+      document.documentElement.classList.add("print-sdk9");
+      var done = function () {
+        document.documentElement.classList.remove("print-sdk9");
+        if (clone.parentNode) clone.parentNode.removeChild(clone);
+        window.removeEventListener("afterprint", done);
+      };
+      window.addEventListener("afterprint", done);
+      window.print();
+    });
+    build();
+  }
+
   function rotacion(root) {
     var SHAPES = [
       [[1,0],[2,0],[0,1],[1,1],[1,2]], [[0,0],[0,1],[0,2],[0,3],[1,3]], [[0,0],[0,1],[1,1],[1,2],[1,3]],
@@ -952,7 +1049,7 @@
 
   var DEMOS = { stroop: stroop, nback: nback, palabras: palabras, pomodoro: pomodoro, respiracion: respiracion,
     reaccion: reaccion, memoria: memoria, agilidad: agilidad, series: series,
-    recordar: recordar, parejas: parejas, numeros: numeros, preguntas: preguntas, sudoku: sudoku, rotacion: rotacion };
+    recordar: recordar, parejas: parejas, numeros: numeros, preguntas: preguntas, sudoku: sudoku, sudoku9: sudoku9, rotacion: rotacion };
   document.querySelectorAll("[data-demo]").forEach(function (el) {
     var fn = DEMOS[el.getAttribute("data-demo")];
     if (fn) { try { fn(el); } catch (e) { /* una demo rota no debe romper la página */ } }

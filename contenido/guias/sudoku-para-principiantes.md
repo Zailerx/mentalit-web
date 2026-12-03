@@ -1,7 +1,7 @@
 ---
-titulo: Sudoku fácil para principiantes: cómo resolverlo paso a paso
-seo_titulo: Sudoku fácil para principiantes: cómo resolverlo y jugar aquí
-descripcion: Sudokus fáciles de 4×4 y 6×6 para jugar gratis aquí, uno resuelto paso a paso y las 4 técnicas básicas para resolver un sudoku, con ejercicios.
+titulo: Sudoku para principiantes: cómo resolverlo paso a paso
+seo_titulo: Cómo resolver un sudoku paso a paso: guía para principiantes
+descripcion: Aprende a resolver un sudoku paso a paso: las 4 técnicas básicas con ejercicios y sudokus de 4×4 y 6×6 para practicar aquí mismo.
 entradilla: El sudoku es un pasatiempo de lógica: rellenas una cuadrícula para que cada fila, columna y bloque tenga todos los números sin repetir. No hace falta saber matemáticas ni adivinar, solo descartar. Abajo tienes sudokus fáciles de 4×4 y 6×6 para jugar aquí mismo, uno resuelto paso a paso contigo y las 4 técnicas básicas con ejercicios.
 fecha: 2026-10-30
 categoria: Lógica
@@ -11,7 +11,7 @@ fuentes:
   - Nippon.com. Kaji Maki, el padre del «sudoku»: el hombre que cambió los pasatiempos del mundo | https://www.nippon.com/es/japan-topics/g01191/
 ---
 
-Si nunca has terminado un sudoku, empieza por los pequeños: un 4×4 o un 6×6 usa las mismas reglas y técnicas que el 9×9 de los periódicos, pero se resuelve en minutos.
+Si nunca has terminado un sudoku, empieza por los pequeños: un 4×4 o un 6×6 usa las mismas reglas y técnicas que el 9×9 de los periódicos, pero se resuelve en minutos. Cuando domines las técnicas, tienes sudokus de 9×9 muy fáciles, fáciles y de nivel medio, también para imprimir, en nuestro [sudoku fácil online](../../herramientas/sudoku-facil/).
 
 ## Las reglas del sudoku en 30 segundos
 

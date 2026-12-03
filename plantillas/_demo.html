@@ -19,6 +19,26 @@
     <span class="demo-hint">En la palabra de arriba, la respuesta correcta es rojo.</span>
   </div>
 </div>
+{% elif demo == "sudoku9" %}
+<div class="demo demo-sdk9" data-demo="sudoku9">
+  <div class="demo-top">
+    <p class="demo-name">Sudoku 9×9</p>
+    <div class="seg" role="group" aria-label="Nivel">
+      <button type="button" data-level="muy-facil" aria-pressed="true">Muy fácil</button>
+      <button type="button" data-level="facil">Fácil</button>
+      <button type="button" data-level="medio">Medio</button>
+    </div>
+  </div>
+  <div class="sdk9-print" data-role="printarea">
+    <p class="sdk9-print-title" data-role="ptitle">Sudoku muy fácil · mentalitapp.com</p>
+    <div data-role="game"><p class="demo-hint">Cargando sudoku…</p></div>
+  </div>
+  <div class="demo-foot">
+    <button type="button" class="btn btn-small" data-role="new">Nuevo sudoku</button>
+    <button type="button" class="key key-wide" data-role="print">Imprimir</button>
+    <span class="demo-hint">Cada sudoku es nuevo y tiene una única solución.</span>
+  </div>
+</div>
 {% elif demo == "nback" %}
 <div class="demo demo-nback" data-demo="nback">
   <div class="demo-top">
