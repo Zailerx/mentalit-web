@@ -19,7 +19,7 @@ Lo que se entrena mejora sobre todo en tareas parecidas. Una revisión de 2016 d
 
 Por eso conviene practicar ejercicios cortos y, a la vez, aplicar lo mismo en tu día a día: una tarea cada vez, el móvil lejos y pausas para volver.
 
-Si quieres un punto de partida medible, haz antes el [test de tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/) o el [test de Stroop](../test-de-stroop/) y apunta tu resultado para repetirlo dentro de un mes.
+Si quieres un punto de partida medible, haz antes nuestro [test de atención de 6 pruebas con puntuación](../test-de-atencion/), el [test de tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/) o el [test de Stroop](../test-de-stroop/) y apunta tu resultado para repetirlo dentro de un mes.
 
 ## 12 ejercicios de atención y concentración para adultos
 

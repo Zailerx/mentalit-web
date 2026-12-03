@@ -181,7 +181,7 @@ Revisa las rayas del ejercicio 2: ¿qué te sacó de la tarea más veces? Elige 
 
 ### ¿Cuánto tiempo seguido es razonable estudiar o trabajar?
 
-Para la mayoría de la gente, bloques de 25 a 50 minutos con pausas cortas funcionan bien, pero no es una regla. Usa tu racha medida como punto de partida y alarga desde ahí.
+Para la mayoría de la gente, bloques de 25 a 50 minutos con pausas cortas funcionan bien, pero no es una regla. Usa tu racha medida como punto de partida y alarga desde ahí. Si además quieres ver qué tipo de atención te cuesta más, haz el [test de atención de 6 pruebas](../test-de-atencion/).
 
 ### ¿Es verdad que cada vez nos concentramos menos por culpa del móvil?
 
