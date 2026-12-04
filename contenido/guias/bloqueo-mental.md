@@ -1,8 +1,8 @@
 ---
-titulo: Bloqueo mental: qué hacer cuando no te concentras, con 8 ejercicios
-seo_titulo: Bloqueo mental: qué hacer cuando no te concentras (8 ejercicios)
-descripcion: ¿Bloqueo mental y no te concentras? Sigue un plan de rescate de 10 minutos y prueba 8 ejercicios aquí mismo para volver a la tarea, con soluciones.
-entradilla: Cuando tienes un bloqueo mental, lo que mejor funciona es parar unos minutos, sacar de la cabeza lo que la ocupa y volver con un paso muy pequeño y concreto, no insistir a la fuerza. Abajo tienes un plan de rescate de 10 minutos, 8 ejercicios para hacer aquí mismo y qué hacer si te quedas en blanco en un examen.
+titulo: Ejercicios para eliminar bloqueos mentales: plan de 10 minutos y 9 ejercicios
+seo_titulo: Ejercicios para eliminar bloqueos mentales: 9 para hacer aquí
+descripcion: 9 ejercicios para eliminar bloqueos mentales aquí mismo: plan de rescate de 10 minutos, acertijos, respiración y qué hacer si te quedas en blanco.
+entradilla: Los ejercicios que mejor funcionan para salir de un bloqueo mental son sencillos: vaciar en un papel lo que te ocupa la cabeza, respirar despacio, moverte unos minutos, dejar aparcado el problema y volver con un paso diminuto. Insistir a la fuerza casi nunca sirve. Abajo tienes un plan de rescate de 10 minutos y 9 ejercicios para hacer aquí mismo, incluido qué hacer si te quedas en blanco en un examen.
 fecha: 2026-11-15
 categoria: Concentración
 relacionadas: como-mejorar-la-concentracion-al-estudiar, dejar-de-procrastinar-al-estudiar, cuanto-tiempo-puede-concentrarse
@@ -10,9 +10,10 @@ fuentes:
   - Masicampo y Baumeister (2011). Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. Journal of Personality and Social Psychology | https://pubmed.ncbi.nlm.nih.gov/21688924/
   - Sio y Ormerod (2009). Does incubation enhance problem solving? A meta-analytic review. Psychological Bulletin | https://pubmed.ncbi.nlm.nih.gov/19210055/
   - Universidad de Illinois (2011). Brief diversions vastly improve focus, researchers find (sobre Ariga y Lleras, Cognition) | https://news.illinois.edu/brief-diversions-vastly-improve-focus-researchers-find/
+  - Gilhooly, Fioratou, Anthony y Wynn (2007). Divergent thinking: strategies and executive involvement in generating novel uses for familiar objects. British Journal of Psychology | https://uhra.herts.ac.uk/id/eprint/2358/1/901145.pdf
 ---
 
-Lees la misma línea tres veces, la página en blanco te mira y cada minuto que pasa te agobias más. Le pasa a cualquiera. La buena noticia es que casi nunca se arregla apretando los dientes, sino cambiando algo durante unos minutos. Aquí tienes qué hacer, en orden, y ejercicios para probarlo ahora.
+Lees la misma línea tres veces, la página en blanco te mira y cada minuto que pasa te agobias más. Le pasa a cualquiera, y casi nunca se arregla apretando los dientes, sino cambiando algo durante unos minutos. Elige tu tipo de bloqueo, sigue el plan y haz los ejercicios ahora.
 
 ## Primero: ¿qué tipo de bloqueo tienes?
 
@@ -24,6 +25,7 @@ No todos los bloqueos se resuelven igual. Mira cuál se parece más al tuyo y sa
 | No sabes ni por dónde empezar | Tarea demasiado grande o difusa | Ejercicio 2 |
 | Te vienen pendientes a la cabeza todo el rato | Mente ocupada en otras cosas | Ejercicio 1 |
 | Estás atascado en un problema concreto | Fijación en un enfoque que no funciona | Ejercicio 6 |
+| No se te ocurre ninguna idea (bloqueo creativo) | Solo te salen las ideas de siempre | Ejercicio 9 |
 | Te has quedado en blanco en un examen | Nervios que bloquean el recuerdo | Ejercicios 4 y 7 |
 
 ## Plan de rescate de 10 minutos
@@ -72,7 +74,7 @@ Una buena señal: empieza por un verbo que se puede ver (abrir, escribir, leer, 
 
 ## 3. Pausas cortas antes de que haga falta
 
-En tareas largas y monótonas, el rendimiento tiende a bajar con el tiempo. Un estudio de la Universidad de Illinois (Ariga y Lleras, 2011) comparó a personas que hacían una tarea larga en el ordenador sin parar con otras que tenían un par de interrupciones breves: las segundas mantuvieron el rendimiento, mientras que en el resto fue cayendo.
+En tareas largas y monótonas, el rendimiento tiende a bajar. En un estudio de la Universidad de Illinois (Ariga y Lleras, 2011), quienes hacían un par de interrupciones breves durante una tarea larga mantuvieron el rendimiento; en quienes no paraban, fue cayendo.
 
 Cómo aplicarlo:
 
@@ -171,13 +173,31 @@ Si llevas mucho rato en la misma silla, cambia algo físico: ponte de pie, sal a
 
 :::
 
+:::ejercicio 3 minutos · en papel
+
+## 9. Diez usos para un clip (bloqueo creativo)
+
+Cuando tienes que escribir, diseñar o proponer algo y la mente se queda en blanco, sirve este ejercicio clásico de pensamiento divergente. Pon un temporizador de 3 minutos y apunta todos los usos que se te ocurran para un clip de oficina, por raros que parezcan. Objetivo: llegar a 10.
+
+Dos trucos si te atascas:
+
+1. **No te pares en las primeras ideas.** En un estudio de Gilhooly y sus colegas, los primeros usos que decía la gente solían ser los que ya conocía de memoria; los más originales aparecían más tarde, cuando seguían buscando.
+2. **Piensa en sus partes y en lo que es, no en para qué sirve.** Un clip es un alambre fino, de metal, que se dobla: esa descripción abre muchas más puertas que «sujeta papeles».
+
+:::solucion
+Algunos usos posibles: marcar una página, sacar la bandeja de la tarjeta SIM, desatascar el tubo de pegamento, colgar un adorno, hacer un gancho, sujetar un cable al borde de la mesa, enderezarlo como puntero para un mapa o encadenar varios para medir.
+
+Los más curiosos salen de pensar en el alambre. Con tu tarea, igual: escribe diez ideas, aunque sean malas, y quédate con la que tenga algo aprovechable.
+:::
+
+:::
+
 ## Cómo evitar el próximo bloqueo
 
 - **Planifica las pausas** desde el principio, en lugar de esperar a no poder más.
 - **Termina cada sesión dejando apuntado el siguiente paso.** Al día siguiente no empezarás en frío.
 - **Aleja el móvil** mientras trabajas o estudias. Cada mirada rápida cuesta volver.
-- **Cuida lo básico:** dormir poco, comer mal o no moverse en todo el día hace que te bloquees antes.
-- **Alterna tareas difíciles y fáciles** a lo largo del día, y deja las que exigen más concentración para tu mejor hora.
+- **Alterna tareas difíciles y fáciles**, y deja las que exigen más concentración para tu mejor hora.
 
 Para un plan más completo, tienes 10 cambios concretos en [cómo mejorar la concentración al estudiar](../como-mejorar-la-concentracion-al-estudiar/).
 
@@ -186,6 +206,10 @@ Para un plan más completo, tienes 10 cambios concretos en [cómo mejorar la con
 ### ¿Es normal tener bloqueos mentales?
 
 Sí. Le pasa a cualquiera después de mucho rato con la misma tarea, cuando está cansado o cuando algo le preocupa. Un bloqueo puntual no dice nada malo de tu capacidad.
+
+### ¿Es lo mismo un bloqueo mental que un bloqueo emocional?
+
+No exactamente. En esta guía hablamos del bloqueo puntual al estudiar, trabajar o crear: la mente se atasca con una tarea y vuelve a funcionar con pausas, orden y pasos pequeños. Cuando la sensación de bloqueo tiene que ver con emociones que duran semanas o pesan en tu día a día, estos ejercicios pueden ayudarte a ordenar el momento, pero lo adecuado es hablarlo con un psicólogo.
 
 ### ¿Cuánto debe durar la pausa?
 
