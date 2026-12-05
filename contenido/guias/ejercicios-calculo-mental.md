@@ -1,8 +1,8 @@
 ---
 titulo: Ejercicios de cálculo mental para adultos: 9 con trucos y soluciones
-seo_titulo: Ejercicios de cálculo mental para adultos con trucos y soluciones
-descripcion: 9 ejercicios de cálculo mental para adultos para hacer aquí: sumas, restas, multiplicaciones y cuentas del día a día, con el truco y la solución.
-entradilla: Para mejorar el cálculo mental de adulto no hace falta volver a las fichas del colegio: basta con aprender cuatro o cinco estrategias (descomponer, redondear y compensar, contar hacia arriba, dobles y mitades) y practicarlas unos minutos al día. Abajo tienes 9 ejercicios para resolver aquí, cada uno con su truco y la solución oculta, y una rutina de 10 minutos.
+seo_titulo: Ejercicios de cálculo mental para adultos, con soluciones
+descripcion: 9 ejercicios de cálculo mental para adultos para hacer aquí, con truco y solución, 3 juegos para practicar en casa y una rutina de 10 minutos.
+entradilla: Para mejorar el cálculo mental de adulto no hace falta volver a las fichas del colegio: basta con aprender cuatro o cinco estrategias (descomponer, redondear y compensar, contar hacia arriba, dobles y mitades) y practicarlas unos minutos al día. Abajo tienes 9 ejercicios para resolver aquí, cada uno con su truco y la solución oculta, 3 juegos de cálculo para practicar con otras personas y una rutina de 10 minutos.
 fecha: 2026-11-27
 categoria: Cálculo mental
 relacionadas: calcular-porcentajes-de-cabeza, problemas-regla-de-tres, memoria-de-trabajo-ejercicios
@@ -245,8 +245,6 @@ Empieza en 12. Haz el doble, resta 4, divide entre 5, multiplica por 9 y suma 14
 - 12 × 2 = 24 → − 4 = 20 → ÷ 5 = 4 → × 9 = 36 → + 14 = **50**.
 :::
 
-Para hacerlo con otra persona: una dice la cadena en voz alta, a ritmo tranquilo, y la otra va calculando. Cada vez que aciertes, añade un paso más.
-
 :::
 
 :::ejercicio 15 minutos · en el súper
@@ -256,6 +254,68 @@ Para hacerlo con otra persona: una dice la cadena en voz alta, a ritmo tranquilo
 La próxima vez que vayas a comprar, redondea cada precio al euro más cercano y ve sumando de cabeza a medida que llenas el carro: 1,85 € cuenta como 2; 3,20 €, como 3. Antes de pagar, di tu estimación y compárala con el tique.
 
 Con los redondeos, unos precios suben y otros bajan, así que el error suele compensarse. Cuando lo hagas bien, prueba a sumar los céntimos exactos de los productos baratos.
+
+:::
+
+## 3 juegos de cálculo mental para adultos
+
+Si las fichas te aburren, estos juegos dan la misma práctica con algo de competición. El primero se juega aquí; los otros dos, con una baraja o por la calle.
+
+:::ejercicio 2 minutos · aquí
+
+## Juego 1: ¿Cuál es mayor?
+
+Calcula las dos operaciones y escribe el resultado más grande. Antes de calcular, intenta adivinar cuál ganará: estimar también es cálculo mental.
+
+:::preguntas
+¿Cuál es mayor, 19 × 4 o 9 × 8? = 76
+¿Cuál es mayor, 125 + 68 o 250 − 59? = 193
+¿Cuál es mayor, 15 × 6 o 7 × 13? = 91
+¿Cuál es mayor, 48 ÷ 3 o 3 × 5 + 2? = 17
+¿Cuál es mayor, un cuarto de 120 o un tercio de 87? = 30
+:::
+
+:::solucion
+- 19 × 4 = 76 (20 × 4 − 4) frente a 9 × 8 = 72 → **76**.
+- 125 + 68 = 193 frente a 250 − 59 = 191 → **193**.
+- 15 × 6 = 90 frente a 7 × 13 = 91 → **91**, por uno.
+- 48 ÷ 3 = 16 frente a 3 × 5 + 2 = 17 → **17**.
+- 120 ÷ 4 = 30 frente a 87 ÷ 3 = 29 → **30**.
+:::
+
+:::
+
+:::ejercicio 10 minutos · con una baraja
+
+## Juego 2: llegar a 24
+
+Saca cuatro cartas de una baraja (las figuras valen 10). Hay que llegar a 24 usando las cuatro una sola vez, con sumas, restas, multiplicaciones y divisiones. Gana un punto quien lo diga primero. Si nadie lo encuentra en un minuto, se sacan otras cuatro.
+
+Prueba con estas: **4, 6, 2, 1** · **5, 5, 2, 2** · **7, 3, 2, 1**.
+
+:::solucion
+- 4, 6, 2, 1 → 4 × 6 × (2 − 1) = **24**.
+- 5, 5, 2, 2 → (5 + 5 + 2) × 2 = **24**.
+- 7, 3, 2, 1 → 7 × 3 + 2 + 1 = **24**.
+
+Suele haber más de una solución: cualquiera que use las cuatro cartas vale.
+:::
+
+:::
+
+:::ejercicio 5 minutos · paseando
+
+## Juego 3: matrículas que suman 10
+
+Con las cuatro cifras de la matrícula de un coche aparcado, consigue 10 usando cada cifra una vez y las cuatro operaciones. Cuando te salga fácil, cambia el objetivo a 20 o a 24.
+
+Prueba con **2 3 4 1**, **5 7 1 9** y **8 8 3 6**.
+
+:::solucion
+- 2 3 4 1 → 2 × 3 + 4 × 1 = **10**.
+- 5 7 1 9 → (9 − 7) × 5 × 1 = **10**.
+- 8 8 3 6 → 8 ÷ 8 + 3 + 6 = **10**.
+:::
 
 :::
 
@@ -289,6 +349,6 @@ Los complementos a 100, sumar de izquierda a derecha y redondear y compensar. Co
 
 Es muy común. La tensión ocupa parte de la memoria que necesitas para calcular, así que empieza con cuentas fáciles, sin cronómetro, y sube la dificultad cuando te sientas cómodo.
 
-### ¿Cuánto tiempo hay que practicar?
+### ¿Sirven estos ejercicios para personas mayores?
 
-No hay una cifra mágica. Una rutina corta, como la de 10 minutos de arriba, es fácil de mantener, y en el cálculo mental la constancia cuenta más que la duración.
+Sí, adaptando el ritmo. Empieza por los ejercicios 1, 2 y 8, sin cronómetro, y deja los encadenados para más adelante. Los juegos de cartas son una buena forma de practicar en familia. Tienes más ideas en los [ejercicios de memoria para personas mayores](../ejercicios-memoria-personas-mayores/). Si notas cambios en la memoria o en el manejo de los números que te preocupan, coméntalo con tu médico.
