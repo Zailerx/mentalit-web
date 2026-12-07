@@ -1,16 +1,17 @@
 ---
-titulo: Problemas de regla de tres directa e inversa: 27 con solución para hacer aquí
-seo_titulo: Problemas de regla de tres directa e inversa con soluciones
-descripcion: Aprende a resolver problemas de regla de tres directa, inversa y compuesta en 3 pasos, con 27 ejercicios para resolver aquí y la solución oculta.
-entradilla: La regla de tres sirve para hallar un dato desconocido a partir de tres conocidos cuando dos magnitudes son proporcionales. Es directa si al aumentar una aumenta la otra (más kilos, más precio) e inversa si al aumentar una disminuye la otra (más pintores, menos días). Abajo tienes el método en 3 pasos y 27 problemas para resolver aquí mismo, de los más fáciles a los compuestos, con la solución oculta.
+titulo: Problemas con la regla de tres: 30 resueltos paso a paso para hacer aquí
+seo_titulo: Problemas con la regla de tres: 30 resueltos para practicar
+descripcion: Problemas con la regla de tres simple (directa e inversa) y compuesta: método en 3 pasos y 30 ejercicios para resolver aquí, con solución paso a paso.
+entradilla: Para resolver problemas con la regla de tres, coloca los datos en dos columnas, decide si la proporción es directa (si una magnitud sube, la otra también) o inversa (si una sube, la otra baja) y calcula cuánto corresponde a una unidad. Abajo tienes ese método con ejemplos resueltos y 30 problemas para hacer aquí mismo, de simples a compuestos, con la solución oculta.
 fecha: 2026-11-25
 categoria: Cálculo mental
 relacionadas: psicotecnicos-aptitud-numerica, calcular-porcentajes-de-cabeza, ejercicios-de-logica-para-adultos
 fuentes:
   - Builes Grisales, J. D. La magia de la regla de tres. Institución Universitaria Pascual Bravo y Red Educativa Digital Descartes (colección iCartesiLibri) | https://prometeo.matem.unam.mx/recursos/VariosNiveles/iCartesiLibri/pdfs/La_Magia_de_la_Regla_de_Tres.pdf
+  - Problemas de regla de tres (directa e inversa). Material docente de la Universitat de València | https://www.uv.es/jbosch/PDF/ReglaTres.pdf
 ---
 
-La regla de tres aparece en el colegio, en los psicotécnicos de muchas oposiciones y en la vida diaria: adaptar una receta, calcular cuánto gasta el coche o repartir un trabajo. No hace falta memorizar fórmulas. Basta con hacerse una pregunta antes de operar y practicar con unos cuantos problemas.
+La regla de tres aparece en el colegio, en los psicotécnicos de muchas oposiciones y en la vida diaria: adaptar una receta, calcular cuánto gasta el coche o repartir un trabajo. No hace falta memorizar fórmulas: basta con hacerse una pregunta antes de operar.
 
 ## El método en 3 pasos
 
@@ -26,7 +27,7 @@ Ejemplo inverso: 4 operarios tardan 6 días en una obra. ¿Cuánto tardan 3? La 
 |---|---|---|
 | Si una sube, la otra… | sube | baja |
 | Lo que se mantiene fijo | el cociente (precio por kilo) | el producto (días × operarios) |
-| Cuenta rápida | a × c ÷ b | a × b ÷ c |
+| Cuenta rápida (si a va con b, y c con x) | x = b × c ÷ a | x = a × b ÷ c |
 | Ejemplos | precio y cantidad, distancia y tiempo a la misma velocidad | trabajadores y días, velocidad y tiempo |
 
 Las soluciones de cada ejercicio están ocultas. Escribe tu respuesta, pulsa Comprobar y, si fallas, abre la explicación.
@@ -121,7 +122,7 @@ La lección: antes de calcular, pregúntate si de verdad al duplicar una cantida
 
 ## Regla de tres compuesta
 
-Cuando intervienen tres magnitudes o más, se habla de regla de tres compuesta. Puedes montarla con proporciones, pero de cabeza es más fácil buscar una unidad que lo junte todo: «piezas por máquina y hora», «horas de trabajo de un obrero», «litros por persona y día». Calculas esa unidad con los datos conocidos y luego la multiplicas o divides según lo que te pidan.
+Cuando intervienen tres magnitudes o más, se habla de regla de tres compuesta. De cabeza, lo más fácil es buscar una unidad que lo junte todo («piezas por máquina y hora», «litros por persona y día») y multiplicar o dividir a partir de ella.
 
 Ejemplo: 4 máquinas fabrican 600 piezas en 5 horas. Eso son 4 × 5 = 20 «horas de máquina», es decir, 600 ÷ 20 = 30 piezas por máquina y hora. Con 6 máquinas durante 8 horas: 6 × 8 × 30 = 1440 piezas.
 
@@ -147,9 +148,38 @@ Busca primero la unidad común y escríbela antes de seguir.
 
 :::
 
+## Regla de tres compuesta mixta, paso a paso
+
+Lo difícil llega cuando una magnitud es directa y otra inversa en el mismo problema. Ejemplo resuelto: 6 obreros levantan 30 m de muro en 10 días. ¿Cuántos días tardan 4 obreros en levantar 40 m?
+
+1. **Coloca los datos en columnas:** obreros (6 → 4), metros (30 → 40), días (10 → x).
+2. **Compara cada magnitud con la incógnita, por separado.** Menos obreros, más días: inversa. Más metros, más días: directa.
+3. **Corrige el dato conocido con cada fracción.** Si es directa, multiplica por nuevo ÷ antiguo (40/30); si es inversa, por antiguo ÷ nuevo (6/4). x = 10 × 6/4 × 40/30 = 20 días.
+4. **Comprueba con la unidad común.** 6 obreros × 10 días = 60 «días de obrero» para 30 m, es decir, 2 por metro. 40 m necesitan 80, y entre 4 obreros salen 20 días. Coincide.
+
+:::ejercicio 6 minutos
+
+## 6. Compuesta mixta: directa e inversa a la vez
+
+Antes de calcular, apunta junto a cada magnitud si es directa o inversa respecto a la incógnita.
+
+:::preguntas
+8 impresoras imprimen 2400 páginas en 6 horas. ¿Cuántas horas tardan 5 impresoras en imprimir 3000 páginas? = 12 horas
+12 personas gastan 900 € en comida en 15 días. ¿Para cuántos días llegan 600 € si son 10 personas? = 12 días
+9 voluntarios reparten 3600 folletos en 2 horas. ¿Cuántos voluntarios hacen falta para repartir 6000 folletos en hora y media? = 20 voluntarios
+:::
+
+:::solucion
+- **Impresoras:** menos impresoras, más horas (inversa); más páginas, más horas (directa). 6 × 8/5 × 3000/2400 = 12 horas. Con la unidad: 2400 ÷ (8 × 6) = 50 páginas por impresora y hora; 3000 ÷ 50 = 60, y entre 5 impresoras, 12 horas.
+- **Comida:** 900 ÷ (12 × 15) = 5 € por persona y día. 600 € dan para 120 «días de persona»; entre 10 personas, 12 días.
+- **Folletos:** 3600 ÷ (9 × 2) = 200 folletos por voluntario y hora. 6000 ÷ 200 = 30 horas de trabajo; en 1,5 horas hacen falta 30 ÷ 1,5 = 20 voluntarios.
+:::
+
+:::
+
 :::ejercicio 3 minutos
 
-## 6. Porcentajes con regla de tres
+## 7. Porcentajes con regla de tres
 
 Un porcentaje es una regla de tres directa en la que el total vale 100. Si te cuesta calcularlos, tienes más trucos en [cómo calcular porcentajes de cabeza](../calcular-porcentajes-de-cabeza/).
 
@@ -171,7 +201,7 @@ Un depósito de 60 litros está al 35 %. ¿Cuántos litros tiene? = 21 litros
 
 :::ejercicio 10 minutos · fuera de la pantalla
 
-## 7. Regla de tres en la vida real
+## 8. Regla de tres en la vida real
 
 Haz estos tres retos con datos de tu casa y sin calculadora. Comprueba después con el móvil.
 
@@ -188,7 +218,6 @@ En el ejemplo del súper, el envase de 750 g sale a 3,20 € el kilo (2,40 ÷ 3 
 - **Simplifica antes de multiplicar.** En 15 × 28 ÷ 21, divide primero 28 y 21 entre 7: queda 15 × 4 ÷ 3 = 20.
 - **Busca el factor.** Si pasas de 4 a 12 personas, todo se multiplica por 3. No hace falta pasar por la unidad.
 - **Estima el resultado.** Si es directa y el dato nuevo es mayor, la respuesta tiene que ser mayor. Si te sale lo contrario, la has planteado al revés.
-- **Escribe las unidades.** «Horas de grifo» o «euros por kilo» evitan mezclar datos.
 
 Cuando te salgan solas, mide tu velocidad con operaciones seguidas en el [test de agilidad mental](../../herramientas/test-agilidad-mental/). Y si preparas una oposición, en los [psicotécnicos de aptitud numérica](../psicotecnicos-aptitud-numerica/) tienes reglas de tres mezcladas con otros tipos de preguntas, como en el examen.
 
@@ -198,14 +227,10 @@ Cuando te salgan solas, mide tu velocidad con operaciones seguidas en el [test d
 
 Imagina que una de las cantidades se duplica. Si la otra también se duplica, es directa. Si se reduce a la mitad, es inversa. Si no pasa ninguna de las dos cosas, no es una regla de tres.
 
-### ¿Cuál es la fórmula de la regla de tres?
-
-Si a corresponde a b y c corresponde a x: en la directa, x = b × c ÷ a; en la inversa, x = a × b ÷ c. Aun así, pasar por la unidad te protege de colocar mal los números.
-
 ### ¿Qué es una regla de tres compuesta?
 
-La que relaciona tres magnitudes o más, como obreros, horas al día y días. Se resuelve analizando cada magnitud con la incógnita por separado (directa o inversa) o, más fácil, con una unidad común como «horas de trabajo».
+La que relaciona tres magnitudes o más, como obreros, horas al día y días. Se resuelve comparando cada magnitud con la incógnita por separado (directa o inversa), como en el ejemplo resuelto de arriba, o con una unidad común como «horas de trabajo».
 
 ### ¿Sirve la regla de tres para los porcentajes?
 
-Sí. Un porcentaje es una regla de tres directa en la que el total es 100. Calcular el 35 % de 60 es preguntarse: si 100 son 60, ¿cuánto son 35?
+Sí. Un porcentaje es una regla de tres directa en la que el total es 100: el 35 % de 60 responde a «si 100 son 60, ¿cuánto son 35?».
