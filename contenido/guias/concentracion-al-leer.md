@@ -1,8 +1,8 @@
 ---
-titulo: Cómo mejorar la concentración al leer: 7 ejercicios para practicar aquí
-seo_titulo: Cómo mejorar la concentración al leer: 7 ejercicios prácticos
-descripcion: Cómo concentrarte al leer sin perder el hilo: 7 ejercicios para practicar aquí, con textos, preguntas y soluciones, y un plan de 10 minutos al día.
-entradilla: Para concentrarte al leer, lee con un objetivo, haz pausas breves para comprobar que entiendes y date cuenta pronto de cuándo tu mente se ha ido para volver al texto. Eso se practica. Abajo tienes 7 ejercicios con textos y preguntas para hacer aquí mismo, una prueba de partida y un plan de 10 minutos al día.
+titulo: Cómo concentrarse para leer: 8 ejercicios para practicar aquí
+seo_titulo: Cómo concentrarse para leer: 8 ejercicios para hacer aquí
+descripcion: Cómo concentrarse para leer sin perder el hilo: 8 ejercicios con textos y preguntas para hacer aquí, una prueba final y un plan de 10 minutos al día.
+entradilla: Para concentrarte al leer, lee con un objetivo, para cada pocos párrafos a comprobar que entiendes y date cuenta pronto de cuándo tu mente se ha ido para volver al texto. Eso se practica. Abajo tienes 8 ejercicios con textos y preguntas para hacer aquí mismo, una prueba de partida, otra final para ver tu avance y un plan de 10 minutos al día.
 fecha: 2026-10-26
 categoria: Concentración
 relacionadas: como-mejorar-la-concentracion-al-estudiar, tecnica-pomodoro, test-de-stroop
@@ -16,9 +16,9 @@ Te pasa a todo el mundo: llegas al final de la página y no sabes qué has leíd
 
 ## Por qué pierdes el hilo al leer
 
-Un equipo de la Universidad de California, con Erik Reichle y Jonathan Schooler, registró los movimientos de los ojos de varios estudiantes durante sesiones de lectura. Cuando la mente se iba a otra parte, los ojos **seguían avanzando**, pero de otra manera: se quedaban más tiempo en cada palabra, casi como si avanzaran de forma mecánica. Es decir, puedes «leer» sin procesar nada y no darte cuenta hasta un rato después.
+Un equipo con Erik Reichle y Jonathan Schooler registró los movimientos de los ojos de estudiantes mientras leían. Cuando la mente se iba a otra parte, los ojos **seguían avanzando**, pero de forma más mecánica. Es decir, puedes «leer» sin procesar nada y no darte cuenta hasta un rato después.
 
-De ahí sale la idea principal de esta guía: no se trata de forzarte a no distraerte nunca, sino de **darte cuenta antes** y volver al texto.
+Por eso la clave no es no distraerte nunca, sino **darte cuenta antes** y volver al texto.
 
 ## Prueba de partida: lee y responde
 
@@ -43,7 +43,7 @@ Marta abrió la librería a las nueve menos cuarto, quince minutos antes de lo h
 
 Si has acertado 5 o 6, tu atención al leer es buena y los ejercicios te servirán para textos más largos o difíciles. Si has fallado varias, es tu punto de partida: los ejercicios de abajo van justo a eso.
 
-## 7 ejercicios para concentrarte al leer
+## 8 ejercicios para concentrarte al leer
 
 Haz uno o dos al día. Las soluciones están ocultas: ábrelas solo al terminar.
 
@@ -137,9 +137,29 @@ Leer con atención también es seguir el orden. Estas frases son los pasos de un
 
 :::
 
+:::ejercicio 3 minutos
+
+## 7. Caza la contradicción
+
+Cuando lees con atención, notas enseguida si algo no encaja. Cada texto tiene **una frase que contradice** lo que se ha dicho antes. Léelo una vez y di cuál es.
+
+**Texto A.** Pablo vive en un tercer piso sin ascensor. Cada tarde sube la compra a pie y llega resoplando. El sábado compró un sofá nuevo y los repartidores tuvieron que subirlo por la escalera, con mucho cuidado en las curvas. Al terminar, Pablo les ofreció agua y les dio las gracias por el esfuerzo. Por la noche, mientras bajaba en el ascensor para sacar la basura, pensó que había merecido la pena.
+
+**Texto B.** La reunión empezó a las cinco en punto. Raquel presentó las cifras del trimestre y explicó por qué las ventas habían subido. Después, el director pidió ideas para el próximo año, y Raquel propuso abrir una tienda en Valencia. Al salir, a las cuatro y media, comentó con sus compañeros que la reunión había sido más corta de lo que esperaba.
+
+:::solucion
+**Texto A:** Pablo no puede bajar «en el ascensor», porque el piso no tiene ascensor.
+
+**Texto B:** si la reunión empezó a las cinco, no pudieron salir a las cuatro y media.
+
+Si no lo has visto a la primera, no pasa nada: es justo lo que ocurre cuando los ojos avanzan y la cabeza no. En tus textos, hazte de vez en cuando la pregunta «¿esto encaja con lo de antes?».
+:::
+
+:::
+
 :::ejercicio 15 minutos · en papel
 
-## 7. Bloques que crecen
+## 8. Bloques que crecen
 
 Como con el fondo físico, mejor sumar poco a poco. Elige un libro y sigue esta escalera:
 
@@ -152,19 +172,36 @@ Si un día te cuesta, vuelve al escalón anterior. Lo importante es leer casi to
 
 :::
 
+## Prueba final: mide tu avance
+
+Haz esta prueba después de una o dos semanas con los ejercicios. Igual que al principio: lee una sola vez y responde **sin volver al texto**. Compara tus aciertos con los de la prueba de partida.
+
+:::ejercicio 3 minutos
+
+## Texto: la ruta del sábado
+
+El sábado, el club de montaña de Elena organizó una ruta de catorce kilómetros. Quedaron a las siete y media en la plaza del pueblo, pero salieron veinte minutos más tarde porque faltaba Andrés, que se había dormido. Eran once personas y un perro llamado Turrón. A mitad de camino pararon a comer junto a un refugio de piedra: Elena repartió naranjas y Andrés, para disculparse, sacó un bizcocho de limón. Al bajar empezó a llover, así que acortaron por una pista forestal y llegaron al pueblo a las cuatro, empapados pero contentos.
+
+:::preguntas
+¿Cuántos kilómetros tenía la ruta? = 14
+¿A qué hora salieron? (en números, por ejemplo 9:30) = 7:50
+¿Cuántas personas eran? = 11
+¿Cómo se llamaba el perro? = Turrón
+¿De qué era el bizcocho? = limón
+¿A qué hora llegaron al pueblo? (solo la hora, en número) = 4
+:::
+
+:::
+
+Si has acertado más que al principio, vas por buen camino. Si fallas horas y números, insiste con las preguntas antes del texto (ejercicio 1); si te pierdes a mitad, con la marca en el margen (ejercicio 5).
+
 ## Papel o pantalla: qué conviene
 
 Una revisión de 54 estudios con más de 170.000 participantes, publicada en 2018, encontró que se entiende algo mejor lo leído en papel que en pantalla. La diferencia era pequeña, pero aparecía sobre todo en **textos informativos** (no en novelas) y cuando había **poco tiempo** para leer.
 
 - Para estudiar o leer un informe importante, imprime el texto o usa un libro si puedes.
-- Si lees en pantalla, quita las notificaciones, usa el modo lectura y no tengas otras pestañas abiertas.
-
-## Trucos rápidos antes de empezar a leer
-
-- **Decide para qué lees.** «Entender las tres causas que da el autor» es un objetivo; «leer el capítulo 2», no tanto.
-- **Echa un vistazo antes.** Un minuto mirando títulos y negritas te dice hacia dónde va el texto.
-- **Usa el dedo o un lápiz como guía.** Marcar la línea por la que vas ayuda a no saltarte nada.
-- **Lee en voz alta el párrafo que se resiste.** Obliga a procesar cada palabra.
+- Si lees en pantalla, activa el modo no molestar, usa el modo lectura y no tengas otras pestañas abiertas.
+- Si el texto es difícil, mira antes títulos y negritas y usa un dedo o un lápiz como guía para no saltarte líneas.
 
 Si lo que quieres es concentrarte para estudiar en general, no solo al leer, tienes más ideas en [cómo mejorar la concentración al estudiar](../como-mejorar-la-concentracion-al-estudiar/).
 
@@ -175,8 +212,8 @@ Si lo que quieres es concentrarte para estudiar en general, no solo al leer, tie
 | Lunes | Preguntas antes del texto (1) con un capítulo propio |
 | Martes | Una frase por párrafo (4) |
 | Miércoles | Marca en el margen (5) |
-| Jueves | Palabras intrusas (3) o contar palabras (2) con un texto nuevo |
-| Viernes | Bloque de lectura sin móvil (7) |
+| Jueves | Palabras intrusas (3) o caza la contradicción (7) |
+| Viernes | Bloque de lectura sin móvil (8) |
 | Fin de semana | Lee algo que te guste, sin ejercicios |
 
 ## Preguntas frecuentes
@@ -184,6 +221,10 @@ Si lo que quieres es concentrarte para estudiar en general, no solo al leer, tie
 ### ¿Por qué leo y no me entero de nada?
 
 Lo más habitual es que la mente se haya ido mientras los ojos seguían avanzando. Pasa más con sueño, con textos difíciles o aburridos y con el móvil cerca. Haz pausas para resumir cada párrafo y usa la marca en el margen para darte cuenta antes.
+
+### ¿Cuánto tiempo seguido puedo leer concentrado?
+
+Depende del texto, del cansancio y de la práctica, así que no hay una cifra fija. Empieza con bloques que puedas sostener sin perder el hilo y alárgalos poco a poco, como en el ejercicio 8. Tienes más detalles en [cuánto tiempo puede concentrarse una persona](../cuanto-tiempo-puede-concentrarse/).
 
 ### ¿Cuándo debería consultar a un profesional?
 
