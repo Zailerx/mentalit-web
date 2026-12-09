@@ -1,17 +1,18 @@
 ---
-titulo: Ejercicios de mindfulness para principiantes: 8 de 5 minutos
-seo_titulo: Ejercicios de mindfulness para principiantes: 8 de 5 minutos
-descripcion: 8 ejercicios de mindfulness para principiantes de 5 minutos o menos, con pasos claros, una práctica para etiquetar pensamientos aquí y un plan de 7 días.
-entradilla: Mindfulness es prestar atención a lo que pasa ahora, a propósito y sin juzgarlo. Para empezar no necesitas sentarte media hora: basta con ejercicios de 1 a 5 minutos con cosas que ya haces, como respirar, comer, caminar o escuchar. Abajo tienes 8, paso a paso, una práctica para hacer en esta página y un plan de 7 días.
+titulo: Ejercicios de mindfulness: 10 prácticas de 5 minutos paso a paso
+seo_titulo: Ejercicios de mindfulness: 10 de 5 minutos para hacer hoy
+descripcion: 10 ejercicios de mindfulness para adultos, de 1 a 5 minutos y con pasos: respiración, 5-4-3-2-1, escaneo corporal, pausa STOP y plan de 7 días.
+entradilla: Los ejercicios de mindfulness más sencillos consisten en fijar la atención en algo del momento presente (la respiración, un sonido, los pies al caminar), darte cuenta de cuándo te distraes y volver sin juzgarte. Abajo tienes 10, de 1 a 5 minutos y paso a paso, dos prácticas para hacer en esta página y un plan de 7 días.
 fecha: 2026-11-10
 categoria: Meditación
 relacionadas: meditar-para-principiantes, meditacion-para-la-ansiedad, ejercicios-atencion-concentracion-adultos
 fuentes:
   - National Center for Complementary and Integrative Health (NIH). Meditation and Mindfulness: Effectiveness and Safety | https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety
   - Goyal y otros (2014). Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. JAMA Internal Medicine | https://pubmed.ncbi.nlm.nih.gov/24395196/
+  - NHS inform (Servicio de Salud de Escocia). Grounding exercises | https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/grounding-exercises
 ---
 
-Si ya has probado a sentarte con los ojos cerrados y observar la respiración, tienes la base: lo explicamos en [cómo meditar para principiantes](../meditar-para-principiantes/). Esta guía va un paso más allá y lleva esa misma atención a momentos del día. Cada ejercicio tiene su tarjeta con el tiempo que necesitas.
+Si ya has probado a sentarte con los ojos cerrados y observar la respiración, tienes la base: lo explicamos en [cómo meditar para principiantes](../meditar-para-principiantes/). Aquí llevas esa misma atención a momentos del día.
 
 ## La idea en una frase
 
@@ -21,7 +22,7 @@ Antes de empezar, prueba un minuto de respiración guiada. Inspira mientras el c
 
 {{demo respiracion}}
 
-## 8 ejercicios de mindfulness de 5 minutos o menos
+## 10 ejercicios de mindfulness de 5 minutos o menos
 
 :::ejercicio 1 minuto
 
@@ -147,6 +148,51 @@ Elige una tarea que hagas cada día con el piloto automático: ducharte, lavarte
 
 :::
 
+:::ejercicio 2 minutos
+
+## 9. La técnica 5-4-3-2-1 con los sentidos
+
+Es un ejercicio de anclaje que recomiendan servicios públicos de salud como NHS inform para volver al presente cuando la cabeza va a mil. Siéntate cómodo, haz una respiración profunda y nombra, en voz baja o mentalmente:
+
+1. **5 cosas que ves**: el borde de la mesa, una sombra, el color de una taza.
+2. **4 cosas que sientes** con el tacto: la silla, la ropa, el suelo bajo los pies.
+3. **3 cosas que oyes**.
+4. **2 cosas que hueles** (si no hueles nada, acerca la manga o la taza).
+5. **1 cosa que saboreas**.
+
+Hazlo despacio: lo que cuenta no es terminar la lista, sino detenerte un momento en cada cosa.
+
+:::
+
+:::ejercicio 5 minutos
+
+## 10. Contar respiraciones del 1 al 10
+
+Un clásico para entrenar la atención sostenida. Siéntate con la espalda recta y respira por la nariz sin forzar.
+
+1. Al soltar el aire, cuenta mentalmente «uno». En la siguiente espiración, «dos». Así hasta **diez**.
+2. Al llegar a diez, vuelve a empezar por uno.
+3. Si pierdes la cuenta o te descubres en «catorce», no pasa nada: vuelve a uno.
+
+Al terminar, apunta cuántas veces volviste a empezar por despiste. Con los días notarás que te das cuenta antes de que te has ido.
+
+:::
+
+## Qué ejercicio elegir según el momento
+
+Cada ejercicio encaja mejor en una situación. Escribe cuál usarías (**STOP**, **5-4-3-2-1**, **escaneo** o **contar**) y comprueba.
+
+:::preguntas
+Estás a punto de contestar de malas maneras un mensaje que te ha molestado. = STOP
+Tienes la cabeza a mil y quieres volver al sitio donde estás ahora mismo. = 5-4-3-2-1
+Llevas horas sentado y notas los hombros subidos y la mandíbula apretada. = escaneo
+Quieres entrenar la atención 5 minutos antes de ponerte a estudiar. = contar
+:::
+
+:::solucion
+No es la única respuesta posible, pero es la más práctica: la pausa STOP dura un minuto y sirve para no reaccionar en automático; el 5-4-3-2-1 lleva la atención a los sentidos; el escaneo corporal te ayuda a notar la tensión; y contar respiraciones es el ejercicio más parecido a «entrenar» la concentración. Si quieres ejercicios de concentración pura, tienes más en [cómo mejorar la concentración al estudiar](../como-mejorar-la-concentracion-al-estudiar/).
+:::
+
 {{cta meditacion}}
 
 ## Plan de 7 días para empezar
@@ -157,32 +203,20 @@ No hace falta hacerlo todo. Con este plan practicas unos 5 minutos al día y pru
 |---|---|---|
 | 1 | Escaneo corporal (3) | Tres respiraciones (1), tres veces |
 | 2 | Comer un bocado con atención (2) | Primer sorbo de café con atención |
-| 3 | Escuchar sin poner nombre (4) | Tres respiraciones (1) |
+| 3 | Escuchar sin poner nombre (4) | Técnica 5-4-3-2-1 (9) |
 | 4 | Caminar con atención (5) | Pausa STOP (6), dos veces |
-| 5 | Respiración y etiquetas (7) | Tarea cotidiana (8) |
-| 6 | Escaneo corporal (3) | Pausa STOP (6) y tarea cotidiana (8) |
+| 5 | Contar respiraciones (10) y etiquetas (7) | Tarea cotidiana (8) |
+| 6 | Escaneo corporal (3) | Pausa STOP (6) y 5-4-3-2-1 (9) |
 | 7 | El que más te haya gustado | Anota qué ejercicio vas a mantener |
 
-Al acabar cada día, escribe en una línea cuántas veces crees que te has distraído. No es una nota: sirve para ver patrones, como a qué hora te cuesta menos.
+Al acabar cada día, anota en una línea cuántas veces crees que te has distraído: sirve para ver a qué hora te cuesta menos.
 
 ## Errores comunes al empezar
 
 - **Buscar la relajación.** A veces llegará y a veces no. El objetivo es darte cuenta de lo que hay, también si es inquietud.
 - **Pensar que lo haces mal porque te distraes.** Distraerte y volver es el ejercicio.
-- **Hacerlo solo cuando estás mal.** Practicar en días tranquilos es lo que te permite usarlo en los difíciles.
 
 Si lo que buscas es mejorar la concentración para estudiar o trabajar, combina esta práctica con los [ejercicios de atención y concentración para adultos](../ejercicios-atencion-concentracion-adultos/).
-
-## Comprueba lo que has aprendido
-
-Escribe «verdadero» o «falso» y pulsa Comprobar.
-
-:::preguntas
-Mindfulness consiste en dejar la mente en blanco. = falso
-Distraerte y volver a la atención forma parte del ejercicio. = verdadero
-Para practicar mindfulness necesitas sesiones de al menos media hora. = falso
-Puedes practicar mindfulness mientras friegas los platos. = verdadero
-:::
 
 ## Qué dice la ciencia, con prudencia
 
@@ -192,8 +226,12 @@ El Centro Nacional de Salud Complementaria e Integrativa de Estados Unidos (NCCI
 
 ## Preguntas frecuentes
 
-**¿Mindfulness y meditación son lo mismo?** No exactamente. Mindfulness es una forma de prestar atención; la meditación sentada es una manera de entrenarla. Los ejercicios de esta guía llevan esa atención a momentos del día.
+**¿Mindfulness y meditación son lo mismo?** No exactamente. Mindfulness es una forma de prestar atención; la meditación sentada es una manera de entrenarla.
 
 **¿Cuánto tiempo al día hace falta?** Para empezar, de 5 a 10 minutos repartidos. Lo importante es practicar casi todos los días.
 
 **¿Cuál es el mejor ejercicio para empezar?** Las tres respiraciones conscientes: dura un minuto y no necesita nada. Cuando lo tengas como hábito, añade el escaneo corporal.
+
+**¿Mindfulness es dejar la mente en blanco?** No. Los pensamientos van a seguir apareciendo; la práctica consiste en darte cuenta de ellos y volver a lo que habías elegido observar.
+
+**¿Se puede hacer mindfulness en el trabajo?** Sí. La pausa STOP, las tres respiraciones y el 5-4-3-2-1 se hacen sentado en tu mesa, sin que nadie lo note.
