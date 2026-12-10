@@ -1,12 +1,13 @@
 ---
-titulo: Brain training: qué dice la ciencia y 7 ejercicios para probarlo
-seo_titulo: Brain training: qué dice la ciencia y 7 ejercicios para probar
-descripcion: ¿Funciona el brain training? Lo que dicen los estudios, explicado claro, y 7 ejercicios con un experimento de 2 semanas para comprobarlo tú mismo aquí.
-entradilla: El brain training funciona sobre todo para lo que entrenas: quien practica un juego mejora mucho en ese juego, algo en tareas muy parecidas y, según las revisiones científicas, casi nada demostrado en la vida diaria. Abajo tienes 7 ejercicios para jugar aquí y un experimento de dos semanas para comprobar en ti mismo hasta dónde llega la mejora.
+titulo: Brain training: 10 ejercicios para jugar aquí y qué dice la ciencia
+seo_titulo: Brain training: 10 ejercicios gratis y qué dice la ciencia
+descripcion: Brain training gratis: 10 ejercicios para jugar aquí, con los clásicos de consola (cálculo, sílabas, relojes), y lo que dicen los estudios.
+entradilla: El brain training funciona sobre todo para lo que entrenas: quien practica un juego mejora mucho en ese juego, algo en tareas muy parecidas y, según las revisiones científicas, casi nada demostrado en la vida diaria. Abajo tienes 10 ejercicios para jugar aquí, entre ellos los clásicos del Brain Training de consola, y un experimento de dos semanas para comprobar en ti mismo hasta dónde llega la mejora.
 fecha: 2026-11-17
 categoria: Memoria
 relacionadas: juegos-mentales-para-adultos, n-back, memoria-de-trabajo-ejercicios
 fuentes:
+  - 3DJuegos (2006). Análisis de Brain Training del Dr. Kawashima | https://www.3djuegos.com/juegos/brain-training/analisis/review-brain-training-060619-202
   - Owen y otros (2010). Putting brain training to the test. Nature | https://www.nature.com/articles/nature09042.pdf
   - Simons y otros (2016). Do «Brain-Training» Programs Work? Psychological Science in the Public Interest | https://www.psychologicalscience.org/publications/brain-training.html
   - Comisión Federal de Comercio de EE. UU. (2016). Lumosity to Pay $2 Million to Settle FTC Deceptive Advertising Charges | https://ftc.gov/news-events/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges
@@ -151,6 +152,87 @@ Apunta cuántas aciertas y repítela el día 14, sin haberla practicado entre me
 
 :::
 
+## Los clásicos del Brain Training de consola, sin consola
+
+Mucha gente busca «brain training» acordándose del juego de Nintendo DS del doctor Ryuta Kawashima, que llegó a España en 2006. Tenía nueve pruebas cortas: Cálculo 20 y Cálculo 100, lectura en voz alta de textos clásicos, memorizar números en casillas, contar sílabas de refranes, contar las personas que entran y salen de una casa, un triángulo aritmético, calcular la diferencia entre dos relojes y operaciones respondidas en voz alta. Su famosa «edad cerebral» era una puntuación del juego (lo ideal era sacar 20), no una medida médica.
+
+Aquí tienes tres de esas pruebas en versión de papel y pantalla, con tus propios ejemplos. Son buenas para los días de entrenamiento del experimento.
+
+:::ejercicio 2 minutos
+
+## 8. Cálculo 20
+
+Cronométrate y resuelve las 20 operaciones lo más rápido que puedas, sin escribir nada más que el resultado. Apunta tu tiempo y tus fallos: la próxima vez intenta bajar el tiempo sin fallar más.
+
+:::preguntas
+7 + 8 = 15
+13 − 6 = 7
+4 × 7 = 28
+9 + 6 = 15
+15 − 9 = 6
+6 × 8 = 48
+12 + 19 = 31
+30 − 14 = 16
+3 × 9 = 27
+25 + 17 = 42
+41 − 23 = 18
+7 × 7 = 49
+16 + 28 = 44
+50 − 27 = 23
+8 × 4 = 32
+34 + 19 = 53
+62 − 35 = 27
+9 × 9 = 81
+45 + 38 = 83
+70 − 42 = 28
+:::
+
+:::
+
+:::ejercicio 3 minutos
+
+## 9. Cuenta sílabas y cuenta personas
+
+Dos pruebas en una. En los refranes, cuenta las sílabas de cada palabra por separado, sin unir vocales entre palabras. En la casa, lleva la cuenta de cabeza mientras lees (mejor aún si alguien te lo lee en voz alta).
+
+:::preguntas
+¿Cuántas sílabas tiene «Más vale tarde que nunca»? = 8
+¿Cuántas sílabas tiene «Quien madruga, Dios le ayuda»? = 9
+¿Cuántas sílabas tiene «En casa de herrero, cuchillo de palo»? = 13
+En una casa hay 3 personas. Entran 4, salen 2, entran 5 y salen 6. ¿Cuántas quedan? = 4
+La casa está vacía. Entran 6, sale 1, entran 3, salen 4, entran 2 y salen 5. ¿Cuántas quedan? = 1
+:::
+
+:::solucion
+- Más · va-le · tar-de · que · nun-ca: 1 + 2 + 2 + 1 + 2 = **8**.
+- Quien · ma-dru-ga · Dios · le · a-yu-da: 1 + 3 + 1 + 1 + 3 = **9**.
+- En · ca-sa · de · he-rre-ro · cu-chi-llo · de · pa-lo: 1 + 2 + 1 + 3 + 3 + 1 + 2 = **13**.
+- 3 + 4 − 2 + 5 − 6 = **4**.
+- 0 + 6 − 1 + 3 − 4 + 2 − 5 = **1**.
+:::
+
+:::
+
+:::ejercicio 2 minutos
+
+## 10. Diferencia entre dos relojes
+
+Calcula cuántos minutos pasan de la primera hora a la segunda. Truco: ve primero hasta la siguiente hora en punto y suma el resto.
+
+:::preguntas
+De las 9:45 a las 11:20, ¿cuántos minutos pasan? = 95
+De las 3:50 a las 6:15, ¿cuántos minutos pasan? = 145
+De las 10:35 a las 12:05, ¿cuántos minutos pasan? = 90
+:::
+
+:::solucion
+- 9:45 → 10:00 son 15 min; 10:00 → 11:20 son 80 min. Total: **95**.
+- 3:50 → 4:00 son 10 min; 4:00 → 6:15 son 135 min. Total: **145**.
+- 10:35 → 11:00 son 25 min; 11:00 → 12:05 son 65 min. Total: **90**.
+:::
+
+:::
+
 ## Rutina de 10 minutos para las dos semanas
 
 | Día | Ejercicios |
@@ -159,7 +241,7 @@ Apunta cuántas aciertas y repítela el día 14, sin haberla practicado entre me
 | Lunes y jueves | Stroop (2) y números al revés (3) |
 | Martes y viernes | Cálculo encadenado (4) y series (5) |
 | Miércoles y sábado | Sudoku (6) y Stroop (2) |
-| Domingo | Descanso o el que más te guste |
+| Domingo | Descanso o uno de los clásicos (8 a 10) |
 | 14 | Medida final: palabras (1) y recados (7) |
 
 Para que el entrenamiento no se quede corto, cambia los ejemplos cuando te los sepas de memoria: invéntate otras cadenas de cálculo o pide a alguien que te dicte números. Repetir exactamente lo mismo solo mide si recuerdas las respuestas.
@@ -185,6 +267,10 @@ No está demostrado, y desconfía de quien lo prometa. Si te preocupan tus olvid
 ### ¿Cuánto tiempo hay que entrenar?
 
 No hay una cifra mágica. Entre 10 y 15 minutos al día son suficientes para mantener el hábito y notar que mejoras en los juegos. Es mejor poco cada día que mucho de golpe.
+
+### ¿Dónde hacer brain training gratis?
+
+Aquí mismo: los 10 ejercicios de esta guía se juegan en la página. Para medir algo concreto tienes además el [test de agilidad mental](../../herramientas/test-agilidad-mental/), con cálculo contrarreloj, y el [test de memoria visual](../../herramientas/test-de-memoria/).
 
 ### ¿Mide el brain training la inteligencia?
 
