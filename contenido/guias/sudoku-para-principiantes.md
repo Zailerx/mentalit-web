@@ -1,8 +1,8 @@
 ---
 titulo: Sudoku para principiantes: cómo resolverlo paso a paso
-seo_titulo: Cómo resolver un sudoku paso a paso: guía para principiantes
-descripcion: Aprende a resolver un sudoku paso a paso: las 4 técnicas básicas con ejercicios y sudokus de 4×4 y 6×6 para practicar aquí mismo.
-entradilla: El sudoku es un pasatiempo de lógica: rellenas una cuadrícula para que cada fila, columna y bloque tenga todos los números sin repetir. No hace falta saber matemáticas ni adivinar, solo descartar. Abajo tienes sudokus fáciles de 4×4 y 6×6 para jugar aquí mismo, uno resuelto paso a paso contigo y las 4 técnicas básicas con ejercicios.
+seo_titulo: Sudoku para principiantes: cómo resolverlo paso a paso
+descripcion: Sudoku para principiantes: cómo se hace paso a paso, 4 técnicas con ejercicios y 4 sudokus de 4×4 y 6×6 para resolver aquí, con pistas.
+entradilla: Para empezar con el sudoku solo necesitas una regla (ningún número se repite en su fila, su columna ni su bloque) y un método: descartar, nunca adivinar. Si eres principiante, empieza por cuadrículas de 4×4 y 6×6 y pasa al 9×9 cuando te salgan solas. Abajo tienes un sudoku resuelto paso a paso contigo, las 4 técnicas básicas con ejercicios, cuatro sudokus para resolver aquí y cómo crear uno tú.
 fecha: 2026-10-30
 categoria: Lógica
 relacionadas: juegos-mentales-para-adultos, ejercicios-atencion-concentracion-adultos, memoria-a-corto-plazo-ejercicios
@@ -11,21 +11,21 @@ fuentes:
   - Nippon.com. Kaji Maki, el padre del «sudoku»: el hombre que cambió los pasatiempos del mundo | https://www.nippon.com/es/japan-topics/g01191/
 ---
 
-Si nunca has terminado un sudoku, empieza por los pequeños: un 4×4 o un 6×6 usa las mismas reglas y técnicas que el 9×9 de los periódicos, pero se resuelve en minutos. Cuando domines las técnicas, tienes sudokus de 9×9 muy fáciles, fáciles y de nivel medio, también para imprimir, en nuestro [sudoku fácil online](../../herramientas/sudoku-facil/).
+Un 4×4 o un 6×6 usa las mismas reglas y técnicas que el 9×9 de los periódicos, pero se resuelve en minutos. Cuando domines las técnicas, pasa a nuestro [sudoku fácil online](../../herramientas/sudoku-facil/).
 
-## Las reglas del sudoku en 30 segundos
+## Cómo se juega al sudoku: las reglas en 30 segundos
 
-Un sudoku clásico es una cuadrícula de 9×9 dividida en nueve bloques de 3×3. Algunas casillas ya traen un número: son las pistas. Tienes que rellenar el resto con los números del 1 al 9 de forma que:
+Un sudoku clásico es una cuadrícula de 9×9 dividida en nueve bloques de 3×3. Algunas casillas traen un número (las pistas). Rellena el resto con los números del 1 al 9 de forma que:
 
 1. Cada **fila** tenga los nueve números, sin repetir.
 2. Cada **columna** tenga los nueve números, sin repetir.
 3. Cada **bloque** de 3×3 tenga los nueve números, sin repetir.
 
-Los números no se suman ni se restan: podrían ser letras o colores. Un sudoku bien hecho tiene una sola solución, a la que se llega razonando.
+Los números no se suman: podrían ser letras o colores. Un sudoku bien hecho tiene una sola solución, a la que se llega razonando.
 
 En los sudokus pequeños cambia solo el tamaño: en el 4×4 usas del 1 al 4 y los bloques son de 2×2; en el 6×6, del 1 al 6 y bloques de 2×3.
 
-## Un sudoku fácil resuelto paso a paso
+## Un sudoku para principiantes resuelto paso a paso
 
 Antes de ver las técnicas, resuelve este 4×4 conmigo. Contesta cada pregunta y comprueba; si dudas, abre la explicación.
 
@@ -55,25 +55,25 @@ Paso 10. Fila 4, columna 3 = 2
 :::
 
 :::solucion
-1. **1.** A la fila 2 (4 · 3 2) solo le falta el 1.
-2. **2.** En el bloque de arriba a la izquierda faltan el 2 y el 3. La columna 2 ya tiene un 3 (abajo), así que ahí va el 2.
-3. **3.** Es el último hueco de ese bloque.
+1. **1.** A la fila 2 solo le falta el 1.
+2. **2.** En el bloque de arriba a la izquierda faltan el 2 y el 3, y la columna 2 ya tiene un 3.
+3. **3.** Último hueco del bloque.
 4. **1.** La fila 1 ya tiene 3, 2 y 4.
-5. **4.** A la columna 4 le faltan el 3 y el 4. La fila 4 ya tiene un 3, así que ahí va el 4.
+5. **4.** A la columna 4 le faltan el 3 y el 4, y la fila 4 ya tiene un 3.
 6. **3.** Último hueco de la columna 4.
-7. **2.** A la fila 3 le faltan el 2 y el 4. La columna 1 ya tiene un 4, así que ahí va el 2.
+7. **2.** A la fila 3 le faltan el 2 y el 4, y la columna 1 ya tiene un 4.
 8. **4.** Último hueco de la fila 3.
 9. **1.** La columna 1 tiene 3, 4 y 2.
 10. **2.** Último hueco de la fila 4.
 
-La solución completa es: 3 2 4 1 / 4 1 3 2 / 2 4 1 3 / 1 3 2 4. Fíjate en que nunca has adivinado: cada número sale de descartar.
+Solución: 3 2 4 1 / 4 1 3 2 / 2 4 1 3 / 1 3 2 4. Nunca has adivinado: cada número sale de descartar.
 :::
 
 :::
 
 ## Técnica 1: el último hueco
 
-Es la más sencilla. Si a una fila, columna o bloque solo le falta un número, ese número va en la casilla vacía. Parece obvio, pero al principio se escapan muchos, sobre todo al final de la partida, cuando la cuadrícula está casi llena.
+Si a una fila, columna o bloque solo le falta un número, ese número va en la casilla vacía. Parece obvio, pero se escapan muchos, sobre todo al final de la partida.
 
 :::ejercicio 2 minutos
 
@@ -89,12 +89,7 @@ Cada línea es una fila de un sudoku de 9×9. El punto es la casilla vacía. Esc
 :::
 
 :::solucion
-- **4**: la fila tiene 1, 2, 3, 5, 6, 7, 8 y 9.
-- **5**: tiene 1, 2, 3, 4, 6, 7, 8 y 9.
-- **7**: tiene 1, 2, 3, 4, 5, 6, 8 y 9.
-- **6**: tiene 1, 2, 3, 4, 5, 7, 8 y 9.
-
-Truco: repasa del 1 al 9 en orden, en vez de mirar los números como salen. Así no te saltas ninguno.
+4, 5, 7 y 6. Truco: repasa del 1 al 9 en orden, en vez de mirar los números como salen. Así no te saltas ninguno.
 :::
 
 :::
@@ -129,7 +124,7 @@ Número de la casilla «?» = 1
 
 Ahora al revés: en vez de elegir una casilla, eliges un número y un bloque. Te preguntas: «¿dónde puede ir el 1 en este bloque?». Mira qué filas y columnas ya tienen un 1 y descarta esas casillas. Si solo queda una libre, el 1 va ahí.
 
-Es la técnica que más avanza en los sudokus fáciles y medios. Funciona igual con filas y columnas: «¿dónde puede ir el 7 en esta fila?».
+Es la técnica que más avanza. Funciona igual con filas y columnas.
 
 :::ejercicio 2 minutos
 
@@ -154,7 +149,7 @@ Sudoku de 4×4. Busca la casilla del bloque de arriba a la izquierda (filas 1 y 
 
 :::
 
-Practica las dos técnicas con este primer sudoku completo. Empieza por los números que más se repiten en la cuadrícula: suelen ser los más fáciles de colocar.
+Practica las dos técnicas con este primer sudoku completo.
 
 :::ejercicio 5 minutos
 
@@ -175,7 +170,7 @@ Usa las técnicas 2 y 3. Si te atascas, pulsa Pista.
 
 ## Técnica 4: apuntar candidatos cuando te atascas
 
-En los sudokus más difíciles llega un momento en que ninguna casilla tiene un solo número posible. Entonces se apuntan los **candidatos**: en cada casilla vacía escribes, en pequeño, los números que todavía podrían ir. Al ir colocando números, borras candidatos, y aparecen casillas con uno solo.
+Cuando ninguna casilla tiene un solo número posible, se apuntan los **candidatos**: en cada casilla vacía escribes, en pequeño, los números que todavía podrían ir. Al colocar números, borras candidatos y aparecen casillas con uno solo.
 
 Un caso que se repite mucho son las **parejas**: si dos casillas de la misma fila solo admiten el 2 y el 5, esos dos números van ahí (aunque aún no sepas en qué orden). Puedes quitar el 2 y el 5 de las demás casillas de esa fila.
 
@@ -196,11 +191,11 @@ En una fila de un sudoku de 6×6 quedan tres casillas vacías, A, B y C, y falta
 :::
 
 :::solucion
-- **B = 4.** De los que faltan (1, 3 y 4), su bloque ya tiene el 1 y el 3. Solo queda el 4.
-- **A = 3.** Con el 4 colocado, quedan el 1 y el 3. A no puede ser 1 porque su columna ya lo tiene.
+- **B = 4.** Su bloque ya tiene el 1 y el 3.
+- **A = 3.** Quedan el 1 y el 3, y su columna ya tiene un 1.
 - **C = 1.** Es el último hueco de la fila.
 
-Fíjate en el orden: empiezas por la casilla con menos candidatos y cada número que colocas resuelve el siguiente.
+Empiezas por la casilla con menos candidatos y cada número resuelve el siguiente.
 :::
 
 :::
@@ -213,19 +208,19 @@ Cuando te pongas con un sudoku de 9×9, sigue siempre el mismo orden:
 2. **Busca filas, columnas y bloques casi llenos.** Los que tienen 7 u 8 números suelen salir con el último hueco o mirando en cruz (técnicas 1 y 2).
 3. **Vuelve al paso 1.** Cada número nuevo abre otras posibilidades. Repite hasta que una vuelta completa no añada nada.
 4. **Solo entonces, apunta candidatos** en las casillas vacías y busca las que tienen uno solo o las parejas (técnica 4).
-5. **No adivines.** Si pones un número «a ver si cuadra» y te equivocas, el error aparece muchas casillas después y cuesta encontrarlo. Si no sabes qué número va, sigue buscando en otra parte de la cuadrícula.
+5. **No adivines.** Un número puesto «a ver si cuadra» da errores que aparecen muchas casillas después. Busca en otra parte de la cuadrícula.
 
-Los errores típicos de quien empieza son tres: no comprobar el bloque al mirar en cruz, apuntar candidatos desde el principio (es lento y agobia) y no borrarlos cuando colocas un número.
+Errores típicos al empezar: no comprobar el bloque al mirar en cruz, apuntar candidatos desde el principio y no borrarlos al colocar un número.
 
-## Qué hace que un sudoku sea fácil
+## Por dónde empezar si eres principiante
 
-Un sudoku fácil o sencillo es el que se resuelve solo con las técnicas 1, 2 y 3: en todo momento hay alguna casilla con un único número posible. Depende más de qué técnicas pide que de cuántas pistas trae.
+Un sudoku para principiantes se resuelve solo con las técnicas 1, 2 y 3: siempre hay alguna casilla con un único número posible.
 
-Para empezar de cero, el orden que mejor funciona es: dos o tres sudokus de 4×4, luego 6×6 y, cuando los 6×6 te salgan sin candidatos, el 9×9 fácil. El 4×4 también es buena puerta de entrada para niños que ya conocen los números del 1 al 4.
+Para empezar de cero, el orden que mejor funciona es: dos o tres sudokus de 4×4, luego 6×6 y, cuando los 6×6 te salgan sin candidatos, el 9×9: tienes [sudokus fáciles de 9×9 para jugar online o imprimir](../../herramientas/sudoku-facil/) en tres niveles. El 4×4 también es buena puerta de entrada para niños que ya conocen los números del 1 al 4.
 
 :::ejercicio 4 minutos
 
-## Sudoku sencillo de 4×4
+## Sudoku de 4×4 para principiantes
 
 Otro para coger soltura. Empieza por la fila 4: ya tiene dos números.
 
@@ -276,11 +271,46 @@ Un poco más difícil: aquí te tocará apuntar algún candidato.
 
 Si te gustan los retos de lógica con números, prueba las [series numéricas](../../herramientas/series-numericas/), los acertijos de [juegos mentales para adultos](../juegos-mentales-para-adultos/) o estos [ejercicios de lógica para adultos](../ejercicios-de-logica-para-adultos/), con otro sudoku de 6×6. Para la visión espacial, tienes [ejercicios de rotación mental](../rotacion-mental-ejercicios/).
 
+## Cómo se hacen los sudokus (y cómo crear uno tú)
+
+Para resolverlos, sigue la rutina de arriba. Para crearlos se va al revés: primero se rellena una cuadrícula completa que cumple las tres reglas y después se borran números, comprobando tras cada borrado que sigue habiendo **una sola solución**. Si se borran demasiados, aparecen dos soluciones y habría que adivinar. La dificultad depende de qué técnicas pide, no solo de cuántos números quedan.
+
+:::ejercicio 6 minutos
+
+## Crea tu propio sudoku de 4×4
+
+Necesitas papel y lápiz.
+
+1. Dibuja una cuadrícula de 4×4 y marca los cuatro bloques de 2×2.
+2. Fila 1: escribe **1 2 3 4**.
+3. Fila 2: **3 4 1 2** (la fila de arriba desplazada dos casillas, para que el bloque tenga los cuatro números).
+4. Fila 3: **2 1 4 3**. Fila 4: **4 3 2 1**. Comprueba filas, columnas y bloques.
+5. Borra seis u ocho números repartidos por la cuadrícula.
+6. Resuélvelo tú o dáselo a otra persona. Si en algún momento hay dos números posibles y nada permite elegir, has borrado de más: devuelve uno.
+
+Ahora pon a prueba las reglas.
+
+:::preguntas
+¿Cumple las reglas del sudoku esta cuadrícula: 1 2 3 4 / 2 1 4 3 / 3 4 1 2 / 4 3 2 1? (sí o no) = no
+En la cuadrícula del paso 4, borras solo los dos primeros números de las filas 1 y 3. ¿Cuántas soluciones tiene? = 2
+:::
+
+:::solucion
+- **No.** Filas y columnas no repiten, pero el bloque de arriba a la izquierda tiene 1, 2, 2 y 1: se olvidaron los bloques.
+- **Dos.** En los cuatro huecos faltan el 1 y el 2: vale 1 2 arriba y 2 1 abajo, y también al revés. Por eso cada borrado se comprueba.
+:::
+
+:::
+
 ## Preguntas frecuentes
+
+### ¿Qué es un sudoku 3×3?
+
+Normalmente se refiere al sudoku clásico de 9×9, cuyos bloques son de 3×3. Si buscas algo más pequeño para empezar, el sudoku de 4×4 (bloques de 2×2) es el formato más sencillo que conserva las tres reglas.
 
 ### ¿Hace falta saber matemáticas para jugar al sudoku?
 
-No. No se hacen cuentas: los números solo sirven como símbolos distintos. Lo que se entrena es la lógica y la paciencia para descartar.
+No. No se hacen cuentas: los números son solo símbolos.
 
 ### ¿Cuántas pistas necesita un sudoku como mínimo?
 
@@ -292,8 +322,8 @@ Lo inventó el estadounidense Howard Garns con el nombre de *Number Place*. El e
 
 ### ¿El sudoku es bueno para la memoria?
 
-Es un buen ejercicio de lógica y de atención sostenida, pero no hay pruebas de que mejore la memoria en general: lo que más mejora es tu habilidad con el sudoku. Si quieres trabajar la memoria, combínalo con ejercicios específicos, como los de [memoria a corto plazo](../memoria-a-corto-plazo-ejercicios/).
+Es un buen ejercicio de lógica y atención, pero no hay pruebas de que mejore la memoria en general: lo que mejora es tu habilidad con el sudoku. Para la memoria, combínalo con ejercicios como los de [memoria a corto plazo](../memoria-a-corto-plazo-ejercicios/).
 
 ### ¿Dónde puedo seguir practicando?
 
-Con los cuatro sudokus jugables de esta página ya tienes para un rato. Si quieres jugar desde el iPhone o el iPad, Mentalit incluye sudoku entre sus más de 40 juegos, con seis niveles de dificultad, de Suave a Extremo, y un entrenamiento diario de cuatro juegos.
+En el iPhone o el iPad, Mentalit incluye sudoku entre sus más de 40 juegos, con seis niveles de dificultad, de Suave a Extremo, y un entrenamiento diario de cuatro juegos.
