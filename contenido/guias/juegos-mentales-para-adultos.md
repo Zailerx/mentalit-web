@@ -1,8 +1,8 @@
 ---
-titulo: Juegos mentales para adultos con respuesta: 12 para jugar aquí
-seo_titulo: Juegos mentales para adultos con respuesta: 12 para jugar online
-descripcion: 12 juegos mentales para adultos con respuesta: acertijos de lógica, series, cálculo, palabras, memoria y un sudoku, para resolver aquí y comprobar al momento.
-entradilla: Los buenos juegos mentales para adultos tienen una respuesta clara y una trampa que obliga a pensar dos veces antes de contestar. Abajo tienes 12 para resolver aquí mismo, de lógica, números, palabras, memoria y atención, con la respuesta oculta para que la compruebes cuando termines.
+titulo: Juegos mentales para adultos con respuesta: 14 para jugar aquí
+seo_titulo: Juegos mentales para adultos gratis: 14 con respuesta
+descripcion: 14 juegos mentales para adultos gratis y con respuesta: acertijos de lógica, series, cálculo, palabras y memoria para jugar aquí y comprobar al momento.
+entradilla: Los juegos mentales para adultos son acertijos de lógica, números, palabras y memoria que se resuelven solo pensando, sin material. Abajo tienes 14 gratis para jugar aquí mismo, con la respuesta oculta para que la compruebes al terminar.
 fecha: 2026-10-24
 categoria: Lógica
 relacionadas: ejercicios-para-la-memoria-adultos, test-de-stroop, n-back
@@ -12,6 +12,15 @@ fuentes:
 ---
 
 Escribe tu respuesta y pulsa Comprobar, o abre la solución cuando hayas terminado. Ten un papel a mano, aunque la gracia está en intentarlo de cabeza.
+
+## Qué juego elegir según lo que te apetezca
+
+- **Pensar despacio y deducir:** los acertijos de lógica (juegos 1 a 5).
+- **Números:** las series, el cálculo de cabeza y los problemas de edades (6 a 8), y el sudoku (9).
+- **Palabras y atención:** las ciudades desordenadas y contar letras (10 y 11).
+- **Memoria:** la lista de palabras, los números al revés y las parejas (12 a 14).
+
+Si solo tienes cinco minutos, elige uno de cada bloque. Si juegas con otras personas, uno lee el enunciado en voz alta y gana quien dé antes la respuesta correcta y sepa explicarla. Para jugar con niños, mira estos [juegos de memoria en familia](../juegos-de-memoria-en-familia/).
 
 ## Acertijos de lógica: la respuesta rápida suele fallar
 
@@ -88,13 +97,35 @@ Pon 3 bolas en cada plato y deja 2 fuera. Si los platos se equilibran, la pesada
 
 :::
 
+:::ejercicio 3 minutos
+
+## 5. ¿Quién miente?
+
+Tres amigos hablan. Algunos dicen la verdad y otros mienten siempre.
+
+- **Ana:** «Blas miente».
+- **Blas:** «Carla miente».
+- **Carla:** «Ana y Blas mienten los dos».
+
+¿Quién es el único que dice la verdad? Pista: empieza suponiendo que Carla dice la verdad y mira si todo encaja.
+
+:::preguntas
+Nombre de quien dice la verdad = Blas
+:::
+
+:::solucion
+**Blas.** Si Carla dijera la verdad, Ana mentiría; pero entonces lo que dice Ana («Blas miente») sería falso y Blas diría la verdad, lo que contradice a Carla. Así que Carla miente. Por tanto, lo que dice Blas («Carla miente») es cierto: Blas dice la verdad. Y Ana, que acusa a Blas de mentir, miente. Comprueba: Carla dice que Ana y Blas mienten los dos, y es falso porque Blas no miente.
+:::
+
+:::
+
 ## Juegos de números: series y cálculo de cabeza
 
 {{cta logica}}
 
 :::ejercicio 3 minutos
 
-## 5. Completa la serie
+## 6. Completa la serie
 
 Busca la regla que sigue cada serie y escribe el número que falta.
 
@@ -116,7 +147,7 @@ Si te gustan, en el test de [series numéricas](../../herramientas/series-numeri
 
 :::ejercicio 3 minutos
 
-## 6. Cálculo sin papel
+## 7. Cálculo sin papel
 
 Intenta resolverlas de cabeza. Un truco para la primera: 16 es 4 × 4.
 
@@ -140,7 +171,7 @@ Para practicar con el reloj en marcha, prueba el [test de agilidad mental](../..
 
 :::ejercicio 3 minutos
 
-## 7. Edades y calendario
+## 8. Edades y calendario
 
 :::preguntas
 Ana tiene el triple de años que su hijo. Dentro de 10 años tendrá el doble. ¿Cuántos años tiene Ana ahora? = 30
@@ -156,7 +187,7 @@ Si hoy es sábado, ¿qué día de la semana será dentro de 100 días? = lunes
 
 :::ejercicio 5 minutos
 
-## 8. Sudoku de 4 × 4
+## 9. Sudoku de 4 × 4
 
 Rellena las casillas vacías con los números del 1 al 4. Cada fila, cada columna y cada bloque de 2 × 2 debe tenerlos todos, sin repetir. Empieza por la fila o la columna que tenga más números.
 
@@ -175,7 +206,7 @@ Si es tu primer sudoku, en la guía de [sudoku para principiantes](../sudoku-par
 
 :::ejercicio 3 minutos
 
-## 9. Ciudades desordenadas
+## 10. Ciudades desordenadas
 
 Cada palabra es una ciudad española con las letras cambiadas de sitio. Escribe cuál es.
 
@@ -190,7 +221,7 @@ OÑOGRLO = Logroño
 
 :::ejercicio 3 minutos
 
-## 10. Cuenta las letras
+## 11. Cuenta las letras
 
 ¿Cuántas veces aparece la letra **d**, mayúscula o minúscula, en esta frase? Léela una sola vez, sin señalar con el dedo.
 
@@ -208,7 +239,7 @@ Hay **8**: **D**etrás, **d**el, **d**e, entra**d**a, **d**el, **d**ormía, **d*
 
 :::ejercicio 3 minutos
 
-## 11. La lista de 12 palabras
+## 12. La lista de 12 palabras
 
 Pulsa Empezar y memoriza las palabras. Truco: inventa una historia corta que las una por orden. Una historia rara se recuerda mejor que una lista.
 
@@ -222,7 +253,7 @@ Si te gustan los juegos de memoria, en los [ejercicios para la memoria en adulto
 
 :::ejercicio 2 minutos
 
-## 12. Al revés
+## 13. Al revés
 
 Verás números de uno en uno. Escríbelos **en orden inverso**, empezando por el último. Es más difícil de lo que parece, porque tienes que mantenerlos en la cabeza mientras les das la vuelta.
 
@@ -235,12 +266,28 @@ Verás números de uno en uno. Escríbelos **en orden inverso**, empezando por e
 
 :::
 
+:::ejercicio 3 minutos
+
+## 14. Parejas que no pegan
+
+Memoriza qué palabra va con cada una. Como no tienen relación, invéntate una imagen absurda que las una: un búho leyendo el periódico se recuerda mejor que «búho, periódico».
+
+:::parejas 60
+búho = periódico
+guitarra = limón
+bicicleta = sombrero
+pingüino = escalera
+reloj = tortilla
+cohete = calcetín
+:::
+
+:::
+
 ## Cómo sacar más partido a estos juegos
 
 - **Primero intenta, luego mira.** Date al menos un minuto en cada acertijo antes de abrir la solución.
 - **Explica tu respuesta en voz alta.** Si no sabes por qué es correcta, quizá has acertado por casualidad.
 - **Varía el tipo de juego.** Lógica un día, números otro, palabras el siguiente.
-- **Juega con alguien.** Uno lee el acertijo y los demás compiten por resolverlo. Si buscas algo para toda la familia, prueba estos [juegos de memoria para jugar en familia](../juegos-de-memoria-en-familia/).
 
 ## Preguntas frecuentes
 
@@ -250,8 +297,8 @@ No hay pruebas de eso. Una revisión amplia publicada en 2016 en *Psychological 
 
 ### ¿Qué juegos son buenos para empezar?
 
-Las series (juego 5) o las ciudades desordenadas (juego 9). Después, los acertijos de varios pasos, como el del río o el de la balanza.
+Las series (juego 6) o las ciudades desordenadas (juego 10). Después, los acertijos de varios pasos, como el del río, el de la balanza o el de quién miente.
 
 ### ¿Dónde encuentro más juegos así?
 
-En esta web tienes tests gratuitos, como el de [tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/) o el [test de Stroop](../test-de-stroop/). Para retos visuales, prueba los [ejercicios de rotación mental](../rotacion-mental-ejercicios/), con figuras giradas, dados y cubos desplegados. Si prefieres jugar desde el móvil, Mentalit tiene más de 40 juegos de memoria, atención, cálculo, lógica y palabras, entre ellos sudoku, series numéricas, crucigramas y sopas de letras, con seis niveles de dificultad. Si te gustan los pasatiempos de palabras, prueba las sopas de letras y definiciones de nuestra guía sobre [crucigramas y sopas de letras para la memoria](../crucigramas-sopas-de-letras-memoria/).
+En esta web tienes tests gratuitos, como el de [tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/), el [test de Stroop](../test-de-stroop/) o los [ejercicios de rotación mental](../rotacion-mental-ejercicios/), y pasatiempos de palabras en la guía de [crucigramas y sopas de letras](../crucigramas-sopas-de-letras-memoria/). Si prefieres jugar desde el iPhone o el iPad, Mentalit tiene más de 40 juegos de memoria, atención, cálculo, lógica y palabras, con seis niveles de dificultad.
