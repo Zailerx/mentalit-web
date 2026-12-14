@@ -1,17 +1,18 @@
 ---
 titulo: Cómo concentrarse trabajando desde casa: plan de 8 pasos con ejercicios
-seo_titulo: Cómo concentrarse trabajando desde casa: 8 pasos prácticos
-descripcion: Cómo concentrarte teletrabajando: 8 pasos con ejercicios para hacer aquí, un temporizador de bloques y rituales para empezar y cerrar la jornada.
-entradilla: Para concentrarte trabajando desde casa necesitas tres cosas que la oficina te daba hechas: una hora fija de empezar, un sitio solo para trabajar y un límite claro a las interrupciones. Abajo tienes un plan de 8 pasos con ejercicios para hacer aquí mismo, un temporizador de bloques y un ritual para cerrar la jornada.
+seo_titulo: Cómo concentrarse en el trabajo desde casa: 8 pasos y ejercicios
+descripcion: Cómo concentrarse en el trabajo desde casa: 8 pasos, ejercicios de atención para hacer aquí, un temporizador de bloques y un ritual de cierre.
+entradilla: Para concentrarte en el trabajo desde casa, quita las distracciones antes de empezar (el móvil fuera de la vista, un sitio fijo, el correo agrupado) y trabaja en bloques de una sola tarea con pausas cortas. Abajo tienes un plan de 8 pasos, ejercicios de atención para hacer aquí mismo, un temporizador de bloques y un ritual para cerrar la jornada.
 fecha: 2026-10-29
 categoria: Concentración
 relacionadas: tecnica-pomodoro, ejercicios-atencion-concentracion-adultos, como-mejorar-la-concentracion-al-estudiar
 fuentes:
   - Fast Company (2008). Worker, interrupted: the cost of task switching (entrevista a Gloria Mark, Universidad de California en Irvine) | https://www.fastcompany.com/944128/worker-interrupted-cost-task-switching
+  - INSST. Preguntas técnicas frecuentes sobre trabajo con ordenadores (pausas) | https://www.insst.es/materias/riesgos/riesgos-ergonomicos/trabajo-con-ordenadores/faq
   - Universidad de Texas en Austin (2017). The mere presence of your smartphone reduces brain power, study shows (sobre Ward y otros, «Brain Drain», Journal of the Association for Consumer Research) | https://news.utexas.edu/2017/06/26/the-mere-presence-of-your-smartphone-reduces-brain-power
 ---
 
-En casa nadie te ve, pero todo te llama: la lavadora, la nevera, el móvil, el chat del equipo que no para. El problema no suele ser la falta de voluntad, sino que el día no tiene estructura. Este plan te la da en ocho pasos. Hazlo durante una semana y ajusta lo que no encaje con tu trabajo.
+En casa nadie te ve, pero todo te llama: la lavadora, la nevera, el móvil, el chat del equipo que no para. El problema no suele ser la falta de voluntad, sino que el día no tiene estructura. Este plan te la da en ocho pasos; pruébalo una semana y ajusta lo que no encaje con tu trabajo.
 
 ## Por qué cuesta más concentrarse en casa
 
@@ -53,7 +54,7 @@ Con 8 interrupciones de 3 minutos pierdes **24 minutos**. Con 2 revisiones agrup
 
 ## Paso 2. Separa un sitio solo para trabajar
 
-Lo ideal es una habitación con puerta. Si no la tienes, basta con un rincón fijo que no uses para el ocio: la misma mesa, la misma silla, y al terminar recoges el portátil. Con los días, sentarte ahí se convierte en la señal de que toca trabajar.
+Lo ideal es una habitación con puerta; si no, un rincón fijo que no uses para el ocio. Con los días, sentarte ahí se convierte en la señal de que toca trabajar.
 
 Revisa estos puntos:
 
@@ -81,7 +82,7 @@ En la oficina, el trayecto marca el inicio del día. En casa tienes que fabricar
 
 ## Paso 4. Convierte temas en tareas
 
-Una lista de «temas» te deja sin saber por dónde empezar, y esa duda es el hueco por el que se cuelan las distracciones. Una tarea concreta dice qué haces y cuándo has terminado.
+Una lista de «temas» te deja sin saber por dónde empezar, y por esa duda se cuelan las distracciones. Una tarea concreta dice qué haces y cuándo has terminado.
 
 :::ejercicio 2 minutos
 
@@ -140,6 +141,8 @@ Si prefieres algo con reloj, el [test de agilidad mental](../../herramientas/tes
 
 ## Paso 7. Descansa de verdad, sin pantalla
 
+¿Cada cuánto parar? El Instituto Nacional de Seguridad y Salud en el Trabajo (INSST) da como orientación, para el trabajo con pantalla, pausas de unos 10 o 15 minutos por cada 90 minutos, y en tareas que exigen mucha atención, al menos 10 minutos cada hora. Añade que funcionan mejor las pausas cortas y frecuentes que las largas y escasas, y que conviene hacerlas antes de notar el cansancio, mirando a lo lejos y moviéndote un poco.
+
 Si en la pausa abres las redes, el descanso se alarga y vuelves con la cabeza en otra parte.
 
 :::ejercicio 5 minutos · sin pantalla
@@ -159,7 +162,7 @@ Si te sienta bien la parte de la respiración, en [cómo meditar para principian
 
 ## Paso 8. Cierra la jornada
 
-En casa, el trabajo no termina solo: el portátil sigue ahí. Sin un cierre claro, acabas mirando el correo a las diez de la noche y empiezas el día siguiente cansado.
+En casa el trabajo no termina solo: sin un cierre claro, acabas mirando el correo a las diez de la noche.
 
 :::ejercicio 5 minutos · al terminar
 
@@ -170,6 +173,41 @@ En casa, el trabajo no termina solo: el portátil sigue ahí. Sin un cierre clar
 3. Deja apuntado dónde te has quedado en lo que esté a medias, en una frase.
 4. Cierra todas las aplicaciones de trabajo y quita las notificaciones del móvil.
 5. Apaga el portátil y guárdalo, o al menos ciérralo y aléjalo del sofá.
+
+:::
+
+## Ejercicios para concentrarse en el trabajo
+
+Sirven en casa y en la oficina: hazlos cuando leas un correo tres veces sin enterarte o antes de una tarea que pide precisión.
+
+:::ejercicio 2 minutos
+
+## Retén los encargos
+
+Imagina que en una llamada te dictan estos encargos y no tienes papel a mano. Tienes 30 segundos para memorizarlos; luego escríbelos en cualquier orden. Truco: agrúpalos por persona o por día mientras los lees.
+
+:::recordar 30
+factura, Marta, jueves, presupuesto, logotipo, llamada, proveedor, viernes
+:::
+
+:::
+
+:::ejercicio 3 minutos
+
+## Encuentra las contradicciones
+
+Lee este correo una sola vez, con calma, y responde.
+
+> Hola, equipo: la revisión del presupuesto será el martes 15 a las 10:00 en la sala 2. Traed impreso el informe de octubre. Duración prevista: una hora, hasta las 11:30. Si alguien no puede venir, que avise antes del lunes. Recordad: nos vemos el miércoles 15 en la sala 2.
+
+:::preguntas
+¿Cuántas contradicciones hay en el correo? = 2
+¿Qué dato no cuadra con «una hora» si empieza a las 10:00? = 11:30
+:::
+
+:::solucion
+Hay **2**. La primera: la reunión dura «una hora» desde las 10:00, así que debería acabar a las 11:00, no a las **11:30**. La segunda: al principio dice «martes 15» y al final «miércoles 15». Leer buscando incoherencias te obliga a ir despacio.
+:::
 
 :::
 
@@ -189,7 +227,11 @@ Al final de la semana, quédate con lo que te haya servido y repite el registro 
 
 ### ¿Y si tengo niños o más gente en casa?
 
-Pacta con los demás unas franjas de concentración (por ejemplo, de 9 a 11) y una señal sencilla, como la puerta cerrada o los auriculares puestos. Deja las tareas que admiten interrupciones, como responder correos o revisar documentos, para las horas con más movimiento en casa.
+Pacta unas franjas de concentración (por ejemplo, de 9 a 11) y una señal sencilla, como la puerta cerrada o los auriculares puestos. Deja las tareas que admiten interrupciones, como el correo, para las horas con más movimiento en casa.
+
+### ¿Sirve también para concentrarse en el trabajo en la oficina?
+
+Casi todo, sí. El registro de interrupciones, las tres tareas concretas, los bloques con una sola tarea y el móvil fuera de la vista funcionan igual. En la oficina, además, los auriculares o una franja sin reuniones pactada con el equipo cumplen el papel de la puerta cerrada.
 
 ### ¿Cuánto tiempo seguido puedo concentrarme?
 
