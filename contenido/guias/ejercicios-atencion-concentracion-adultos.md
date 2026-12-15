@@ -1,51 +1,36 @@
 ---
-titulo: Ejercicios para ejercitar la mente para adultos: 12 de atención y concentración
-seo_titulo: Ejercicios para ejercitar la mente para adultos: 12 de atención
-descripcion: 12 ejercicios para ejercitar la mente para adultos: atención y concentración con soluciones, para hacer aquí, y un plan de 10 minutos al día.
-entradilla: Para ejercitar la mente siendo adulto, lo que mejor funciona son ejercicios cortos y variados que te obligan a fijarte en una cosa ignorando el resto: contar, buscar, comparar, recordar o alternar dos tareas. Abajo tienes 12 ejercicios de atención y concentración con soluciones para hacer aquí mismo o en papel, y un plan de 10 minutos al día.
+titulo: Ejercicios para ejercitar la mente para adultos: 12 con soluciones
+seo_titulo: Ejercicios para ejercitar la mente para adultos: 12 con solución
+descripcion: 12 ejercicios para ejercitar la mente para adultos, gratis y con solución: atención, concentración, memoria, cálculo y lógica, con un plan de 10 minutos.
+entradilla: Los mejores ejercicios para ejercitar la mente en adultos son cortos, variados y cuestan un poco: buscar un detalle entre distracciones, seguir una cuenta de cabeza, recordar una lista o resolver un problema de lógica. Abajo tienes 12 para hacer aquí mismo, con solución, y un plan de 10 minutos al día para repartirlos en la semana.
 fecha: 2026-10-28
 categoria: Atención
-relacionadas: test-de-stroop, concentracion-al-leer, meditar-para-principiantes
+relacionadas: test-de-atencion, concentracion-al-leer, juegos-mentales-para-adultos
 fuentes:
   - Universidad de Illinois (2016). Review finds little evidence that brain-training games yield real-world benefits (sobre Simons y otros, «Do "Brain-Training" Programs Work?», Psychological Science in the Public Interest) | https://news.illinois.edu/review-finds-little-evidence-that-brain-training-games-yield-real-world-benefits/
-  - WBUR (2010). Daydreaming may lead to unhappiness (sobre el estudio de Killingsworth y Gilbert, Universidad de Harvard) | https://www.wbur.org/news/2010/11/12/daydream-happines
+  - Universidad de Harvard (2010). Wandering mind not a happy mind (sobre el estudio de Killingsworth y Gilbert publicado en Science) | https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/
 ---
 
-La atención no es una sola cosa. A veces necesitas mantenerla mucho rato (leer un informe), otras veces elegir a qué haces caso entre mucho ruido (una oficina abierta) y otras veces saltar de una tarea a otra sin perderte. Los ejercicios de abajo trabajan cada una de esas formas, y ninguno necesita material.
+Escribe tu respuesta en cada tarjeta y pulsa Comprobar. Las soluciones están ocultas: ábrelas solo cuando termines.
 
-## Antes de empezar: qué puedes esperar
+## Qué ejercicio elegir según lo que quieras ejercitar
 
-Lo que se entrena mejora sobre todo en tareas parecidas. Una revisión de 2016 dirigida por Daniel Simons, de la Universidad de Illinois, analizó los estudios sobre juegos de entrenamiento mental y concluyó que las personas mejoran en las tareas que practican, pero que hay poca evidencia de que esa mejora se traslade a otras habilidades o a la vida diaria.
+| Quieres ejercitar… | Se nota cuando… | Empieza por |
+|---|---|---|
+| Atención | Te distraes con cualquier ruido o se te escapan detalles | 1, 2, 3, 4 y 5 |
+| Concentración | Pierdes el hilo al leer o escuchar | 6 y 7 |
+| Memoria | Olvidas lo que ibas a hacer al cambiar de tarea | 8 y 9 |
+| Cálculo, palabras y lógica | Tiras de calculadora o de la primera idea que te viene | 10, 11 y 12 |
 
-Por eso conviene practicar ejercicios cortos y, a la vez, aplicar lo mismo en tu día a día: una tarea cada vez, el móvil lejos y pausas para volver.
+Si quieres un punto de partida medible, haz antes el [test de atención de 6 pruebas](../test-de-atencion/), apunta tu puntuación y repítelo dentro de un mes.
 
-Si quieres un punto de partida medible, haz antes nuestro [test de atención de 6 pruebas con puntuación](../test-de-atencion/), el [test de tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/) o el [test de Stroop](../test-de-stroop/) y apunta tu resultado para repetirlo dentro de un mes.
+## Ejercicios de atención para adultos
 
-## 12 ejercicios de atención y concentración para adultos
-
-Haz dos o tres al día, no todos de golpe. Las soluciones están ocultas: ábrelas solo cuando termines.
-
-:::ejercicio 1 minuto
-
-## 1. Cuenta las letras
-
-Cuenta cuántas veces aparece la letra **e** en esta frase, mayúsculas incluidas. Hazlo una sola vez, sin señalar con el dedo.
-
-Esta tarde, tras la reunión, Elena repasará el presupuesto de enero con calma y enviará el resumen a Esteban.
-
-:::preguntas
-¿Cuántas «e» hay? = 18
-:::
-
-:::solucion
-Hay **18**. Las que más se escapan son las mayúsculas de «Esta», «Elena» y «Esteban», y las palabras cortas como «el» y «de». Si te ha salido otra cifra, vuelve a contar palabra por palabra.
-:::
-
-:::
+En estos cinco ejercicios tienes que fijarte en una cosa e ignorar todo lo demás.
 
 :::ejercicio 2 minutos
 
-## 2. Busca los sietes
+## 1. Busca los sietes
 
 Cuenta todos los **7** de este bloque de números. Es una tarea de atención selectiva: tienes que ignorar todo lo demás.
 
@@ -67,30 +52,9 @@ Hay **11**: dos en la primera fila, tres en la segunda, uno en la tercera, uno e
 
 :::
 
-:::ejercicio 2 minutos
-
-## 3. Cuenta, no leas
-
-Para cada fila, di en voz alta **cuántas cifras hay**, no qué número es. Por ejemplo, ante «4 4» dices «dos». Ve tan rápido como puedas sin equivocarte.
-
-1. 4 4
-2. 1 1 1
-3. 3 3 3 3 3
-4. 2 2 2 2
-5. 5 5 5
-6. 3 3 3
-7. 6 6 6 6
-8. 1
-
-:::solucion
-Las respuestas son **2, 3, 5, 4, 3, 3, 4, 1**. Las filas en las que el número coincide con la cantidad (la 6, «3 3 3») son fáciles; en las demás tienes que frenar la lectura automática. Es la misma idea del efecto Stroop, pero con números.
-:::
-
-:::
-
 :::ejercicio 3 minutos
 
-## 4. La A seguida de X
+## 2. La A seguida de X
 
 Recorre esta fila de izquierda a derecha y cuenta cuántas veces aparece una **A justo antes de una X**. Las X sueltas no cuentan, y las A sin X detrás tampoco. Es una versión en papel de las pruebas que se usan para medir la atención mantenida.
 
@@ -108,9 +72,30 @@ Aparece **4 veces**: en «TAX», en «MAX», en «KXAX» y al final de «AAAX».
 
 :::
 
+:::ejercicio 2 minutos
+
+## 3. Cuenta, no leas
+
+Para cada fila, di en voz alta **cuántas cifras hay**, no qué número es. Por ejemplo, ante «4 4» dices «dos». Ve tan rápido como puedas sin equivocarte.
+
+1. 4 4
+2. 1 1 1
+3. 3 3 3 3 3
+4. 2 2 2 2
+5. 5 5 5
+6. 3 3 3
+7. 6 6 6 6
+8. 1
+
+:::solucion
+Las respuestas son **2, 3, 5, 4, 3, 3, 4, 1**. Las filas en las que el número coincide con la cantidad (la 6, «3 3 3») son fáciles; en las demás tienes que frenar la lectura automática. Es la misma idea del [efecto Stroop](../test-de-stroop/), pero con números.
+:::
+
+:::
+
 :::ejercicio 3 minutos
 
-## 5. ¿Son iguales?
+## 4. ¿Son iguales?
 
 Compara cada código de la izquierda con el de la derecha. ¿Cuántas parejas son exactamente iguales? Este tipo de ejercicio aparece en muchos psicotécnicos de atención.
 
@@ -135,6 +120,28 @@ Solo **2** son iguales: 6T9CR y TS946. En las demás cambia un carácter: la úl
 
 :::
 
+:::ejercicio 3 minutos · en papel o pantalla
+
+## 5. La tabla de números del 1 al 25
+
+Señala con el dedo o con el cursor los números **del 1 al 25 en orden**, lo más rápido que puedas. Cronométrate. Intenta mirar al centro de la tabla y buscar con la vista, sin mover la cabeza.
+
+```
+ 9   24   22   19    7
+15   13   20    3   11
+16   25   14    4    5
+ 1   12    2   23    6
+10    8   21   18   17
+```
+
+Apunta tu tiempo. Para repetirlo, dibuja otra cuadrícula de 5 × 5 con los números al azar: si usas siempre la misma, acabas memorizando dónde está cada uno.
+
+:::
+
+## Ejercicios de concentración
+
+Aquí no buscas un detalle: tienes que mantener el hilo de principio a fin.
+
 :::ejercicio 2 minutos
 
 ## 6. El autobús
@@ -155,11 +162,25 @@ Van **12**: 14 → 16 → 11 → 16 → 12.
 
 :::
 
+:::ejercicio 5 minutos · sin pantalla
+
+## 7. Cuenta respiraciones hasta 10
+
+Siéntate cómodo, pon un temporizador de 5 minutos y cuenta tus respiraciones: inspiras y espiras, «uno»; la siguiente, «dos»… hasta diez, y vuelves a empezar. Cada vez que notes que has perdido la cuenta o que estás pensando en otra cosa, vuelve a «uno» sin enfadarte.
+
+Entrenas darte cuenta de que te has ido y volver. Si te gusta, tienes más en la guía de [meditar para principiantes](../meditar-para-principiantes/).
+
+:::
+
 {{cta atencion}}
+
+## Ejercicios de memoria y cambio de tarea
+
+Ahora toca retener información mientras haces otra cosa con ella.
 
 :::ejercicio 3 minutos
 
-## 7. Número y letra alternos
+## 8. Número y letra alternos
 
 Ahora toca cambiar de tarea sin perder el hilo. Cuenta de 3 en 3 empezando en 1 y, a la vez, recorre el abecedario: 1 A, 4 B, 7 C, 10 D… Hazlo de cabeza, sin escribir la lista.
 
@@ -177,64 +198,9 @@ La serie es 1 A, 4 B, 7 C, 10 D, 13 E, **16 F**, 19 G, **22 H**, 25 I, **28 J**.
 
 :::
 
-:::ejercicio 3 minutos
-
-## 8. Números al revés
-
-Verás los números de uno en uno. Mantén la atención en la pantalla y, al final, escríbelos **en orden inverso**. Si te pierdes en uno, no pasa nada: sigue con el siguiente.
-
-:::numeros
-5 2 8
-9 4 1 6
-3 7 2 9 5
-8 1 6 4 2 7
-:::
-
-:::
-
-:::ejercicio 5 minutos · sin pantalla
-
-## 9. Cuenta respiraciones hasta 10
-
-Siéntate cómodo, pon un temporizador de 5 minutos y cuenta tus respiraciones: inspiras y espiras, «uno»; la siguiente, «dos»… hasta diez, y vuelves a empezar. Cada vez que notes que has perdido la cuenta o que estás pensando en otra cosa, vuelve a «uno» sin enfadarte.
-
-Entrenas darte cuenta de que te has ido y volver. Si te gusta, tienes más en la guía de [meditar para principiantes](../meditar-para-principiantes/).
-
-:::
-
-:::ejercicio 25 minutos · en tu trabajo
-
-## 10. Una sola tarea
-
-Elige una tarea concreta («contestar los tres correos del proveedor», no «hacer correos»). Pon el móvil en otra habitación, cierra todas las pestañas menos una y trabaja 25 minutos solo en eso. Ten un papel al lado: si te viene a la cabeza otra cosa pendiente, apúntala y sigue.
-
-Al terminar, anota cuántas veces has tenido el impulso de cambiar de tarea. Si te gusta trabajar por bloques, la [técnica Pomodoro](../tecnica-pomodoro/) organiza esto mismo con descansos.
-
-:::
-
-:::ejercicio 3 minutos · en papel o pantalla
-
-## 11. La tabla de números del 1 al 25
-
-Señala con el dedo o con el cursor los números **del 1 al 25 en orden**, lo más rápido que puedas. Cronométrate. Intenta mirar al centro de la tabla y buscar con la vista, sin mover la cabeza.
-
-```
- 9   24   22   19    7
-15   13   20    3   11
-16   25   14    4    5
- 1   12    2   23    6
-10    8   21   18   17
-```
-
-Apunta tu tiempo. Para repetirlo, dibuja otra cuadrícula de 5 × 5 con los números al azar: si usas siempre la misma, acabas memorizando dónde está cada uno.
-
-**Más difícil:** busca los números al revés, del 25 al 1, o alterna uno de arriba y uno de abajo: 1, 25, 2, 24…
-
-:::
-
 :::ejercicio 2 minutos
 
-## 12. Recuerda y cuenta a la vez
+## 9. Recuerda y cuenta a la vez
 
 Pulsa Empezar y memoriza las palabras. Mientras lo haces, fíjate también en **cuántas son animales**: al ocultarse tendrás que escribir las palabras y responder a dos preguntas.
 
@@ -253,51 +219,112 @@ Los animales eran **tigre, búho, ardilla y delfín** (4). El único que vuela e
 
 :::
 
-## Plan de 10 minutos al día
+## Ejercicios de cálculo, palabras y lógica
+
+Para completar el repaso, tres ejercicios que te obligan a pensar paso a paso.
+
+:::ejercicio 3 minutos
+
+## 10. Cuentas encadenadas
+
+Haz cada cadena de cabeza, de izquierda a derecha y sin apuntar los resultados intermedios. Cada operación se aplica a lo que llevas.
+
+:::preguntas
+Empieza en 8: × 3, − 4, ÷ 5, + 17, ÷ 3 = 7
+Empieza en 15: + 27, ÷ 6, × 9, − 13, ÷ 2 = 25
+Empieza en 120: ÷ 4, + 45, ÷ 5, × 3, − 18 = 27
+:::
+
+:::solucion
+- 8 → 24 → 20 → 4 → 21 → **7**
+- 15 → 42 → 7 → 63 → 50 → **25**
+- 120 → 30 → 75 → 15 → 45 → **27**
+
+Si te pierdes a mitad, repite en voz baja solo el último resultado antes de cada paso.
+:::
+
+Para practicar contra el reloj, prueba el [test de agilidad mental](../../herramientas/test-agilidad-mental/), que dura 60 segundos.
+
+:::
+
+:::ejercicio 3 minutos
+
+## 11. Una palabra, dos significados
+
+Cada pista describe dos cosas distintas que se llaman igual. ¿Qué palabra es?
+
+:::preguntas
+Asiento del parque y sitio donde guardas el dinero = banco
+Mascota que maúlla y herramienta para levantar un coche = gato
+Herramienta para cortar madera y cadena de montañas = sierra
+Ser vivo con raíces y cada piso de un edificio = planta
+Lo que cubre a un pájaro y objeto para escribir con tinta = pluma
+:::
+
+:::
+
+:::ejercicio 4 minutos
+
+## 12. Los cuatro vecinos
+
+Ana, Bruno, Clara y David viven en un edificio de cuatro pisos, uno en cada piso, del 1.º al 4.º. Sabes tres cosas:
+
+- Ana vive justo encima de Bruno.
+- Clara no vive ni en el primero ni en el cuarto.
+- David vive más arriba que Clara.
+
+:::preguntas
+¿Quién vive en el primer piso? = Bruno
+¿Quién vive en el tercer piso? = Clara
+:::
+
+:::solucion
+Clara está en el 2.º o en el 3.º. Si estuviera en el 2.º, David ocuparía el 3.º o el 4.º, y a Ana y Bruno les quedarían dos pisos separados (1.º y 4.º, o 1.º y 3.º): imposible, porque viven uno justo encima del otro. Así que Clara está en el **3.º**, David en el **4.º**, Ana en el **2.º** y Bruno en el **1.º**.
+
+El truco es probar una opción hasta que choque con una pista, en vez de adivinar.
+:::
+
+¿Te ha gustado? Tienes más en los [ejercicios de lógica y razonamiento con respuestas](../ejercicios-de-logica-para-adultos/) o puedes jugar un [sudoku fácil](../../herramientas/sudoku-facil/).
+
+:::
+
+## Plan de 10 minutos al día para ejercitar la mente
 
 | Día | Ejercicios |
 |---|---|
-| Lunes | Cuenta las letras (1) y respiraciones (9) |
-| Martes | Busca los sietes (2) y número y letra (7) |
-| Miércoles | Cuenta, no leas (3) y una sola tarea (10) |
-| Jueves | La A seguida de X (4) y números al revés (8) |
-| Viernes | ¿Son iguales? (5), el autobús (6) y la tabla de números (11) |
-| Fin de semana | Recuerda y cuenta (12), o repite el que más te haya costado |
+| Lunes | Busca los sietes (1) y respiraciones (7) |
+| Martes | La A seguida de X (2) y cuentas encadenadas (10) |
+| Miércoles | Cuenta, no leas (3) y número y letra (8) |
+| Jueves | ¿Son iguales? (4) y los cuatro vecinos (12) |
+| Viernes | La tabla del 1 al 25 (5) y el autobús (6) |
+| Fin de semana | Recuerda y cuenta (9) y una palabra, dos significados (11) |
 
-Para repetirlos con material nuevo, cambia la frase, la letra o la cifra que buscas. Si te cuesta sobre todo frenar respuestas que van solas, prueba los [ejercicios Go/No-Go de control de impulsos](../test-go-no-go/).
+La segunda semana necesitas material nuevo, porque recordarás las respuestas: cambia la cifra que buscas en el bloque del ejercicio 1, el número de partida de las cuentas o el orden de la tabla. Si prefieres una sesión ya montada, tienes una [rutina de 10 minutos para cada mañana](../rutina-entrenar-la-mente/).
 
-## Qué ejercicio elegir según lo que te cueste
+## Qué puedes esperar de estos ejercicios
 
-Cuando buscas ejercicios para ejercitar la mente, lo útil es empezar por lo que más te falla en tu día a día:
+Lo que se entrena mejora sobre todo en tareas parecidas. Una revisión de 2016 dirigida por Daniel Simons, de la Universidad de Illinois, concluyó que las personas mejoran en las tareas que practican, pero que hay poca evidencia de que esa mejora se traslade a otras.
 
-| Si te pasa esto… | Empieza por |
-|---|---|
-| Te distraes con cualquier ruido o notificación | 2, 4 y 11 (buscar una cosa ignorando el resto) |
-| Pierdes el hilo cuando lees o escuchas | 6, 9 y 12 (mantener y retener) |
-| Te cuesta volver a una tarea tras una interrupción | 7 y 10 (cambiar y volver) |
-| Contestas o actúas sin pensar | 3 y 5 (frenar lo automático) |
+Por eso conviene acompañarlos de hábitos que sí usas a diario:
 
-Si además quieres trabajar otras áreas, tienes [ejercicios para la memoria en adultos](../ejercicios-para-la-memoria-adultos/), [ejercicios de lógica con solución](../ejercicios-de-logica-para-adultos/) y el [test de agilidad mental](../../herramientas/test-agilidad-mental/) para el cálculo rápido.
-
-## Trucos para concentrarte en el día a día
-
-- **Quita las interrupciones antes de empezar.** Es más fácil no ver una notificación que resistirte a ella.
-- **Trabaja en bloques y para de verdad**, con pausas cortas sin pantalla.
-- **Cuida el sueño.** Con sueño, cuesta mucho más mantener la atención, y ningún ejercicio lo compensa.
-- **Vuelve sin juzgarte.** Distraerse es normal. Un estudio de la Universidad de Harvard, que preguntaba a miles de personas a lo largo del día a través de una app de iPhone, encontró que la mente estaba en otra cosa cerca de la mitad del tiempo.
-
-Si lo que más te cuesta es concentrarte con un libro o unos apuntes delante, tienes ejercicios específicos en [cómo mejorar la concentración al leer](../concentracion-al-leer/).
+- **Haz una sola tarea durante 25 minutos.** Deja el móvil en otra habitación y apunta en un papel lo que te venga a la cabeza. La [técnica Pomodoro](../tecnica-pomodoro/) lo organiza con descansos.
+- **Cuida el sueño.** Con sueño cuesta mucho más mantener la atención.
+- **Vuelve sin juzgarte.** Distraerse es normal: en un estudio de Harvard con 2.250 personas, avisadas al azar por una app de iPhone, la mente estaba en otra cosa el 46,9 % del tiempo.
 
 ## Preguntas frecuentes
 
-### ¿Cuánto tiempo al día hay que dedicarle?
+### ¿Cuánto tiempo al día hay que ejercitar la mente?
 
-Con 10 minutos basta: mejor un rato corto casi a diario que una sesión larga de vez en cuando. Y si te preguntas cuánto aguantas concentrado seguido, en [cuánto tiempo puede concentrarse una persona](../cuanto-tiempo-puede-concentrarse/) desmontamos el mito de los 8 segundos y te enseñamos a medirlo.
+No hay una cifra oficial. Diez minutos son fáciles de mantener, y un rato corto casi a diario se sostiene mejor que una sesión larga de vez en cuando.
 
-### ¿Qué diferencia hay entre atención y concentración?
+### ¿Se pueden hacer en papel?
 
-En el día a día se usan casi como sinónimos. La atención es la capacidad de elegir a qué haces caso; la concentración suele referirse a mantenerla en una misma cosa durante un tiempo. Los ejercicios 1 a 6 y el 11 trabajan sobre todo elegir y mantener; el 7, el 8 y el 12, cambiar de tarea y retener información mientras atiendes.
+Sí. Copia el bloque de cifras, la tabla del 1 al 25 o los códigos en una hoja, o pide a otra persona que te los prepare: así no conoces las respuestas.
+
+### ¿Sirven para personas mayores?
+
+Sí, adaptando el tiempo y la dificultad. Para ellas tenemos una selección propia de [ejercicios de memoria para personas mayores](../ejercicios-memoria-personas-mayores/), más cercanos al día a día.
 
 ### ¿Cuándo conviene consultar a un profesional?
 
-Si te cuesta concentrarte de forma persistente en casa y en el trabajo, si notas un cambio claro respecto a antes o si afecta a tu vida diaria, coméntalo con tu médico. A veces influyen el sueño, el estrés, la ansiedad, la vista o un trastorno de atención, y tienen tratamiento. Estos ejercicios son una práctica útil, pero no sustituyen una valoración profesional.
+Si te cuesta concentrarte o recordar cosas de forma persistente, si notas un cambio claro respecto a antes o si afecta a tu vida diaria, coméntalo con tu médico. Estos ejercicios son una práctica útil, pero no sustituyen una valoración profesional.
