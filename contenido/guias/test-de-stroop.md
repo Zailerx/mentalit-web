@@ -1,18 +1,18 @@
 ---
-titulo: Efecto Stroop: test online, ejemplos y ejercicios para practicar
-seo_titulo: Efecto Stroop: test online, ejemplos y 7 ejercicios prácticos
-descripcion: Haz el test del efecto Stroop online y practica con 7 ejercicios resueltos: lámina clásica para cronometrarte, Stroop espacial, de tamaño y más.
-entradilla: El efecto Stroop es el retraso que notas al decir el color de la tinta de una palabra que nombra otro color: leer es automático y frena la respuesta. Abajo tienes un test online de 24 palabras, una lámina clásica para cronometrarte y 7 ejercicios para practicar, con soluciones.
+titulo: Efecto Stroop: 9 ejercicios para practicar, ejemplos y test online
+seo_titulo: Efecto Stroop: 9 ejercicios con solución y test online
+descripcion: Ejercicios del efecto Stroop para hacer aquí: lámina de colores, Stroop numérico, espacial y de tamaño, con soluciones, test online y plan de 8 días.
+entradilla: Los ejercicios del efecto Stroop consisten en decir el color de la tinta de una palabra que nombra otro color: leer es automático y tienes que frenarlo para acertar. Abajo tienes un test online de 24 palabras, 9 ejercicios con solución (colores, números, posiciones y tamaños) y un plan de 8 días para ver cuánto mejora tu tiempo.
 fecha: 2026-10-22
 categoria: Atención
 relacionadas: n-back, como-mejorar-la-concentracion-al-estudiar, ejercicios-para-la-memoria-adultos
 fuentes:
   - Stroop, J. R. (1935). Studies of interference in serial verbal reactions. Journal of Experimental Psychology (texto completo en Classics in the History of Psychology) | https://psychclassics.yorku.ca/Stroop/
-  - MacLeod, C. M. (1991). Half a century of research on the Stroop effect. Psychological Bulletin | https://doi.org/10.1037/0033-2909.109.2.163
+  - MacLeod, C. M. (1991). Half a century of research on the Stroop effect. Psychological Bulletin (texto completo, Universidad de Waterloo) | https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/strooprev_0.pdf
   - Navon, D. (1977). Forest before trees: The precedence of global features in visual perception. Cognitive Psychology | https://doi.org/10.1016/0010-0285(77)90012-3
 ---
 
-## Haz el test
+## Test de Stroop online: mide tu punto de partida
 
 Aparecerán 24 palabras de colores. Pulsa el botón del **color de la tinta**, sin hacer caso a lo que pone. En la mitad de las palabras el color y el texto coinciden; en la otra mitad, no. Al final verás tu tiempo medio en cada caso.
 
@@ -20,31 +20,32 @@ Aparecerán 24 palabras de colores. Pulsa el botón del **color de la tinta**, s
 
 Esta versión es un juego para entender el efecto. No es una prueba clínica ni sirve para diagnosticar nada.
 
-## Qué es el efecto Stroop
+## Qué es el efecto Stroop, con ejemplos
 
-Cuando la palabra y el color coinciden, como VERDE escrito en verde, respondes rápido. Cuando no coinciden, como VERDE escrito en rojo, tardas más y te equivocas más. Esa diferencia es el **efecto Stroop**.
-
-Ocurre porque leer es un proceso tan automático para un adulto que no lo puedes apagar. Al ver la palabra, el significado se activa solo y compite con el color que tienes que nombrar. Para responder bien, el cerebro tiene que frenar la respuesta automática, leer, y dar paso a la que se le pide, nombrar el color.
-
-## Ejemplos del efecto Stroop
-
-Mira estas tres filas y di en voz alta el **color**, no la palabra:
+El efecto Stroop (*Stroop effect* en inglés) es el retraso que aparece cuando el significado de una palabra choca con el color en que está escrita. Compruébalo: di en voz alta el **color** de estas tres filas, no la palabra.
 
 - Coincide (fácil): <span style="color:#e53935;font-weight:700">ROJO</span> · <span style="color:#1e88e5;font-weight:700">AZUL</span> · <span style="color:#2e9d4a;font-weight:700">VERDE</span>
 - Neutra (fácil): <span style="color:#f57c00;font-weight:700">MESA</span> · <span style="color:#1e88e5;font-weight:700">SILLA</span> · <span style="color:#e53935;font-weight:700">PUERTA</span>
 - No coincide (difícil): <span style="color:#2e9d4a;font-weight:700">ROJO</span> · <span style="color:#f57c00;font-weight:700">AZUL</span> · <span style="color:#e53935;font-weight:700">VERDE</span>
 
-En la tercera fila casi todo el mundo nota el frenazo. Las palabras neutras apenas molestan, porque su significado no es un color y no compite con la respuesta. Si distingues mal algunos colores, adapta los ejercicios a los que veas con claridad.
+En la tercera fila casi todo el mundo nota el frenazo. Para un adulto, leer es tan automático que no lo puede apagar: el significado se activa solo y compite con el color que tiene que nombrar. Las palabras neutras molestan mucho menos, porque no nombran ningún color.
 
-## 7 ejercicios del efecto Stroop para practicar
+## 9 ejercicios del efecto Stroop con solución
 
-Necesitas el cronómetro del móvil y unos 15 minutos para hacerlos todos. Hazlos en voz alta: hablar compite más con la lectura que pulsar un botón. Las soluciones están ocultas.
+Necesitas el cronómetro del móvil y unos 20 minutos para hacerlos todos, aunque puedes elegir dos o tres. Hazlos **en voz alta**: el efecto suele ser mayor al hablar que al pulsar un botón. Si distingues mal algunos colores, empieza por los ejercicios 5 a 8, que no dependen de ellos.
+
+| Si quieres… | Haz |
+|---|---|
+| La prueba clásica de colores | 1 y 2 |
+| Más dificultad | 3 |
+| Variantes sin colores | 5, 6, 7 y 8 |
+| Jugar con niños | 9 |
 
 :::ejercicio 4 minutos
 
-## 1. La lámina clásica en tres partes
+## 1. La lámina clásica de palabras y colores
 
-Es la forma tradicional de la prueba, en papel. Cronometra cada parte por separado y di cada elemento en voz alta, sin saltarte ninguno. Si te equivocas, corrige y sigue.
+Es la forma tradicional de la prueba, en tres partes. Cronometra cada una por separado y di todos los elementos en voz alta. Si te equivocas, corrige y sigue.
 
 **Parte A. Lee las palabras:**
 
@@ -61,7 +62,7 @@ Es la forma tradicional de la prueba, en papel. Cronometra cada parte por separa
 <span style="color:#2e9d4a;font-weight:700">ROJO</span> · <span style="color:#e53935;font-weight:700">AZUL</span> · <span style="color:#1e88e5;font-weight:700">ROJO</span> · <span style="color:#f57c00;font-weight:700">VERDE</span> · <span style="color:#2e9d4a;font-weight:700">NARANJA</span> · <span style="color:#1e88e5;font-weight:700">VERDE</span><br>
 <span style="color:#2e9d4a;font-weight:700">ROJO</span> · <span style="color:#1e88e5;font-weight:700">NARANJA</span> · <span style="color:#f57c00;font-weight:700">VERDE</span> · <span style="color:#e53935;font-weight:700">NARANJA</span> · <span style="color:#2e9d4a;font-weight:700">ROJO</span> · <span style="color:#e53935;font-weight:700">NARANJA</span>
 
-Tu efecto Stroop en esta lámina es el tiempo de la parte C menos el de la parte B. Apúntalo y compáralo dentro de unas semanas.
+Tu efecto Stroop en esta lámina es el tiempo de la parte C menos el de la parte B. Apúntalo: lo usarás en el plan de 8 días.
 
 :::solucion
 **Parte B:** naranja, rojo, azul, rojo, naranja, rojo, azul, rojo, azul, verde, naranja, azul.
@@ -79,7 +80,7 @@ Lo normal es que la parte A sea la más rápida, la B algo más lenta y la C, la
 
 Vuelve a la parte C, pero esta vez **lee la palabra** e ignora el color. Cronométrate.
 
-Ya en el experimento original de 1935, leer palabras escritas con tinta de otro color apenas costaba más que leerlas en negro. La interferencia funciona casi solo en un sentido: la lectura frena al color, pero el color casi no frena a la lectura.
+Debería resultarte mucho más fácil. En el experimento original de 1935, leer palabras escritas con tinta de otro color apenas costaba más que leerlas en negro: la lectura frena al color, pero el color casi no frena a la lectura.
 
 :::solucion
 Rojo, azul, rojo, verde, naranja, verde, rojo, naranja, verde, naranja, rojo, naranja. Seguramente has tardado bastante menos que nombrando la tinta.
@@ -103,7 +104,25 @@ Cambiar de regla añade un esfuerzo extra: además de frenar la lectura, tienes 
 
 :::ejercicio 2 minutos
 
-## 4. Stroop espacial
+## 4. Palabras con color propio
+
+Ninguna de estas palabras es un color, pero todas te hacen pensar en uno. Di en voz alta el **color de la tinta**:
+
+<span style="color:#1e88e5;font-weight:700">TOMATE</span> · <span style="color:#f57c00;font-weight:700">CIELO</span> · <span style="color:#e53935;font-weight:700">HIERBA</span> · <span style="color:#2e9d4a;font-weight:700">ZANAHORIA</span> · <span style="color:#2e9d4a;font-weight:700">FRESA</span> · <span style="color:#e53935;font-weight:700">MAR</span> · <span style="color:#f57c00;font-weight:700">LECHUGA</span> · <span style="color:#1e88e5;font-weight:700">MANDARINA</span>
+
+Compara la sensación con la parte C de la lámina: ¿te frenan igual?
+
+:::solucion
+Azul, naranja, rojo, verde, verde, rojo, naranja, azul.
+
+Lo habitual es que molesten algo, pero menos que los nombres de colores. En un estudio de Klein de 1964, recogido en la revisión de MacLeod, las palabras asociadas a un color retrasaban unos 15 segundos por lámina y los nombres de colores, unos 37.
+:::
+
+:::
+
+:::ejercicio 2 minutos
+
+## 5. Stroop espacial
 
 Di en voz alta **en qué lado** está cada palabra, izquierda o derecha, sin hacer caso a lo que dice. Ve de arriba abajo y lo más rápido que puedas.
 
@@ -124,9 +143,45 @@ Izquierda, derecha, izquierda, izquierda, derecha, derecha, derecha, izquierda. 
 
 :::
 
+{{cta stroop}}
+
+:::ejercicio 3 minutos
+
+## 6. Stroop numérico
+
+**Ronda A.** Di en cada pareja qué número **vale más**, aunque esté escrito más pequeño:
+
+1. <span style="font-size:1.7em;font-weight:700">3</span> · <span style="font-size:0.85em;font-weight:700">8</span>
+2. <span style="font-size:0.85em;font-weight:700">9</span> · <span style="font-size:1.7em;font-weight:700">4</span>
+3. <span style="font-size:1.7em;font-weight:700">7</span> · <span style="font-size:0.85em;font-weight:700">2</span>
+4. <span style="font-size:1.7em;font-weight:700">5</span> · <span style="font-size:0.85em;font-weight:700">6</span>
+5. <span style="font-size:0.85em;font-weight:700">8</span> · <span style="font-size:1.7em;font-weight:700">1</span>
+6. <span style="font-size:1.7em;font-weight:700">2</span> · <span style="font-size:0.85em;font-weight:700">4</span>
+
+:::solucion
+8, 9, 7, 6, 8 y 4. Solo en la pareja 3 el número que más vale es también el más grande en la pantalla.
+:::
+
+**Ronda B.** ¿**Cuántas palabras** hay en cada fila? No leas, cuenta. Escribe la respuesta en cifras.
+
+:::preguntas
+CUATRO CUATRO = 2
+UNO UNO UNO = 3
+DOS DOS DOS DOS = 4
+TRES = 1
+CUATRO CUATRO CUATRO = 3
+DOS DOS = 2
+:::
+
+:::solucion
+La última es la fácil: la palabra y la cantidad coinciden.
+:::
+
+:::
+
 :::ejercicio 2 minutos
 
-## 5. Stroop de tamaño
+## 7. Stroop de tamaño
 
 En cada pareja, di cuál es **más grande en la realidad**. El tamaño de la letra intenta despistarte.
 
@@ -145,7 +200,7 @@ Caballo, casa, ballena, camión, jirafa, montaña. La pareja 3 es la única en l
 
 :::ejercicio 3 minutos
 
-## 6. La letra grande y las pequeñas
+## 8. La letra grande y las pequeñas
 
 Cada figura es una letra grande formada por letras pequeñas. Primero di la letra **grande** de las cuatro; después, la letra **pequeña**. Fíjate en cuál de las dos rondas te cuesta más.
 
@@ -180,58 +235,69 @@ Figura 4, letra grande = E
 :::
 
 :::solucion
-En la figura 4 las dos letras coinciden, así que es la más fácil. En sus experimentos, Navon observó que la forma global se reconocía más rápido y que, cuando no coincidía, interfería con la letra pequeña más que al revés. Muchas personas notan lo mismo: la ronda de letras pequeñas cuesta más.
+En la figura 4 las dos letras coinciden, así que es la más fácil. En sus experimentos, Navon observó que la forma global se reconocía más rápido y que, cuando no coincidía, interfería con la letra pequeña más que al revés.
 :::
 
 :::
 
-:::ejercicio 10 minutos
+:::ejercicio 10 minutos · en familia
 
-## 7. Tarjetas Stroop en familia
+## 9. Tarjetas Stroop para jugar en familia
 
-Este se hace fuera de la pantalla. Con rotuladores de cuatro colores, escribe en tarjetas los nombres de los colores con una tinta distinta a la que nombran. Barájalas y por turnos cada jugador dice el color de diez tarjetas mientras otro cronometra. Gana quien tarde menos con menos fallos. Para los más pequeños, que lean con soltura; si aún no leen, no habrá efecto.
+Se hace fuera de la pantalla, con cartulina y cuatro rotuladores.
+
+1. Escribe en 20 tarjetas nombres de colores, siempre con una tinta distinta a la que nombran.
+2. Baraja y reparte diez a cada jugador.
+3. Por turnos, di el color de la tinta de tus diez tarjetas mientras otro cronometra.
+4. Suma dos segundos por cada fallo. Gana el tiempo más bajo.
+
+**Para niños que aún no leen:** dibuja soles y lunas. Al ver un sol hay que decir «noche» y al ver una luna, «día». También toca frenar la primera respuesta, pero sin letras.
 
 :::
 
-## Quién era Stroop
+## Plan de 8 días para practicar
 
-John Ridley Stroop, psicólogo estadounidense, publicó el experimento en 1935 en el *Journal of Experimental Psychology*. Sus participantes tardaban bastante más en nombrar el color de la tinta de palabras de colores incongruentes que en nombrar el color de simples rectángulos. Es uno de los experimentos más citados y replicados de la historia de la psicología: en 1991, una revisión de Colin MacLeod ya recogía unos 400 estudios sobre el efecto.
+En 1935, John Ridley Stroop pidió a 32 estudiantes que practicaran durante 8 días. El tiempo para nombrar la tinta de 50 palabras bajó de 49,6 a 32,8 segundos de media. Puedes repetir la idea en pequeño, con unos 5 minutos al día:
 
-## Qué mide el test de Stroop
+| Día | Qué hacer |
+|---|---|
+| 1 | Test online y lámina (1). Apunta los tiempos de B y C |
+| 2 | Lámina al revés (2) y cambio de regla (3) |
+| 3 | Colores propios (4) y Stroop espacial (5) |
+| 4 | Parte C, dos veces, empezando la segunda por el final |
+| 5 | Stroop numérico (6) y de tamaño (7) |
+| 6 | Letras grandes y pequeñas (8) y cambio de regla (3) |
+| 7 | Tarjetas (9), o una lámina nueva hecha por ti |
+| 8 | Test online y lámina (1). Compara con el día 1 |
 
-El test mide la **capacidad de inhibición**: frenar una respuesta automática para dar la que corresponde. Forma parte de las llamadas funciones ejecutivas, junto con la memoria de trabajo y la flexibilidad para cambiar de tarea. También se relaciona con la atención selectiva, es decir, fijarte en lo que importa e ignorar lo demás.
-
-En la consulta de un neuropsicólogo se usan versiones estandarizadas del test, con tiempos controlados y tablas de referencia por edad y nivel de estudios. Sus resultados se interpretan siempre junto a otras pruebas. Una versión online como esta sirve para experimentar el efecto, no para evaluarte.
-
-{{cta stroop}}
+Si repites siempre la misma lámina acabarás aprendiéndotela. Por eso conviene empezar por el final algunos días o escribir una nueva con rotuladores.
 
 ## Cómo interpretar tu resultado
 
-Fíjate en dos cosas:
+- **La diferencia de tiempo.** Casi todo el mundo tarda más cuando palabra y color no coinciden. En el experimento de Stroop, nombrar la tinta de 100 palabras llevaba un 74 % más de tiempo que nombrar cuadrados de color: 110,3 segundos frente a 63,3.
+- **Los errores.** Si se te escapa la palabra a menudo, baja el ritmo hasta acertar casi todas y luego acelera.
+- **El contexto.** El cansancio, el dispositivo y la práctica cambian el resultado. Compárate contigo, no con otras personas.
 
-- **La diferencia de tiempo** entre palabras que coinciden y que no. Casi todo el mundo tarda más con las que no coinciden. Una diferencia de decenas o pocos cientos de milisegundos es lo habitual.
-- **Los errores.** Si vas muy rápido, es fácil que se te escape la palabra. Si te equivocas mucho, baja el ritmo.
+## Qué mide el test de Stroop
 
-Tu resultado varía según el cansancio, si usas teclado o pantalla táctil y cuántas veces lo hayas hecho antes. Con la práctica mejorarás, pero el efecto no desaparece del todo: leer seguirá siendo automático.
+Se usa para estudiar la **inhibición**, es decir, frenar una respuesta automática para dar la que corresponde, y la atención selectiva. En consulta, los neuropsicólogos emplean versiones estandarizadas, con tablas por edad, y las interpretan junto a otras pruebas. Esta versión online sirve para experimentar el efecto, no para evaluarte.
 
-## ¿Entrenar el test de Stroop mejora la atención?
+## ¿Estos ejercicios mejoran la atención?
 
-Practicar el test te hará mejor en el test, y probablemente en tareas muy parecidas. Lo que la investigación no ha demostrado con solidez es que esa mejora se traslade a la atención en general, como concentrarte mejor al estudiar o conducir.
+Practicar te hará mejor en el Stroop y, probablemente, en tareas muy parecidas. Lo que no está demostrado con solidez es que esa mejora se traslade a estudiar o trabajar más concentrado. Tómalo como un reto corto que exige atención completa durante un par de minutos.
 
-Si te interesa la rapidez pura, sin la trampa de la palabra, prueba el [test de tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/). Aun así, el Stroop tiene sentido como ejercicio: es corto, exige concentración total durante un par de minutos y sirve de calentamiento antes de una tarea que requiera atención. Si lo que buscas es concentrarte mejor en tu día a día, combina este tipo de juegos con los cambios de hábitos que explicamos en [cómo mejorar la concentración al estudiar](../como-mejorar-la-concentracion-al-estudiar/).
+Para seguir practicando:
 
-## Una variante más: otro idioma
-
-Si lees en otro idioma con menos soltura, el efecto suele ser menor. Escribe la lámina con los colores en ese idioma y compara tu tiempo: es una forma curiosa de comprobar lo automática que es tu lectura en cada lengua. Si lo que quieres es practicar solo el freno, sin la interferencia de la lectura, tienes ejercicios en la guía del [test Go/No-Go](../test-go-no-go/). Y si buscas más práctica de este tipo, hay una versión con números y otros retos en [ejercicios de atención y concentración para adultos](../ejercicios-atencion-concentracion-adultos/).
+- Solo el freno, sin palabras: ejercicios del [test Go/No-Go](../test-go-no-go/).
+- Rapidez pura: [test de tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/).
+- Más variedad: [ejercicios para ejercitar la mente para adultos](../ejercicios-atencion-concentracion-adultos/).
 
 ## Preguntas frecuentes
 
-**¿Para qué sirve el efecto Stroop?** En psicología sirve para estudiar cómo frenamos respuestas automáticas y cómo compiten dos fuentes de información. Por eso aparece en manuales de atención y en baterías neuropsicológicas.
+**¿Puedo imprimir los ejercicios?** Sí, imprime esta página en color o copia la lámina con rotuladores. En la parte C, la tinta nunca debe coincidir con la palabra.
 
-**¿Puedo imprimir la lámina?** Sí. Imprime esta página en color o copia la lámina en papel con rotuladores. Lo importante es que la tinta nunca coincida con la palabra en la parte C.
+**¿Pueden hacerlo los niños?** Sí, si ya leen. Según la revisión de MacLeod, el efecto aparece al aprender a leer y alcanza su máximo hacia 2.º o 3.º de primaria. Antes, usa la variante de soles y lunas.
 
-**¿Qué significa tardar mucho en el test de Stroop?** En una versión de juego como esta, casi nada por sí solo: influye el cansancio, el dispositivo y la práctica. En un contexto clínico, el resultado lo interpreta un profesional comparándolo con tablas de referencia.
+**¿Funciona en otro idioma?** Sí. Escribe la lámina en un idioma que leas con menos soltura y compara: lo normal es que te frene algo menos, porque lo lees de forma menos automática.
 
-**¿Los niños pueden hacerlo?** Sí, siempre que lean con soltura. Antes de saber leer no hay efecto Stroop, porque la palabra no interfiere.
-
-**¿Por qué me cuesta más con unos colores que con otros?** A veces un color se distingue peor en tu pantalla, o lo nombras con menos rapidez. Repite el test y verás que los errores cambian de una vez a otra.
+**¿Qué significa tardar mucho?** En un juego como este, casi nada por sí solo. Si te preocupa tu atención en el día a día, consúltalo con un profesional.
