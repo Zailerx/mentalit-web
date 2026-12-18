@@ -220,7 +220,7 @@ La memoria que se usa en estos juegos crece con los años: en un estudio con ni�
 | Adolescentes y adultos | Eco al revés, Kim con 15 objetos, la compra de la abuela | Menos tiempo, series más largas o en orden inverso |
 | Abuelos | Fui al mercado, baraja, Kim con objetos de toda la vida | Buena luz y letra grande; hay más ideas en los [ejercicios de memoria para personas mayores](../ejercicios-memoria-personas-mayores/) |
 
-Son edades orientativas. Si alguien falla casi siempre, quita dos elementos; si acierta todo, añade uno.
+Son edades orientativas. Si alguien falla casi siempre, quita dos elementos; si acierta todo, añade uno. Para practicar también la atención, tienes [ejercicios de concentración para niños](../ejercicios-concentracion-ninos/) de 6 a 12 años.
 
 ## Tres trucos para ganar (y para enseñar a los niños)
 

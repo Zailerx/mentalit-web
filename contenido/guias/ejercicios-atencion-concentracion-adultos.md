@@ -140,7 +140,7 @@ Apunta tu tiempo. Para repetirlo, dibuja otra cuadrícula de 5 × 5 con los núm
 
 ## Ejercicios de concentración
 
-Aquí no buscas un detalle: tienes que mantener el hilo de principio a fin.
+Aquí no buscas un detalle: tienes que mantener el hilo de principio a fin. Si buscas versiones para los pequeños de casa, tienes [ejercicios de concentración para niños](../ejercicios-concentracion-ninos/) ordenados por edades.
 
 :::ejercicio 2 minutos
 
