@@ -19,7 +19,7 @@ Cuando calculas de cabeza tienes que guardar los números mientras operas con el
 
 De ahí salen las dos ideas de esta guía:
 
-1. **Sabe de memoria lo básico** (complementos a 10 y a 100, tablas, dobles). Cada resultado que recuperas sin pensar deja espacio para lo demás.
+1. **Sabe de memoria lo básico** (complementos a 10 y a 100, tablas, dobles). Cada resultado que recuperas sin pensar deja espacio para lo demás. Si las tablas te fallan, repásalas con los trucos y ejercicios de [cómo memorizar las tablas de multiplicar](../como-memorizar-tablas-de-multiplicar/).
 2. **Usa estrategias que partan la cuenta en trozos pequeños**, en lugar de imitar de cabeza la cuenta en papel.
 
 Una tercera, menos obvia: **practica sin presión**. Ashcraft y Krause explican que la ansiedad ante las matemáticas consume parte de esa misma memoria de trabajo, como si hicieras dos tareas a la vez. Empieza por lo fácil y sube poco a poco.

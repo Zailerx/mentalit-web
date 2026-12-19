@@ -131,7 +131,7 @@ Para repartir la sesión en bloques con descansos encaja bien la técnica Pomodo
 
 ## El método de las cajas de Leitner, en papel
 
-Si estudias con tarjetas de pregunta y respuesta, este sistema decide solo qué toca repasar. Lo popularizó el periodista alemán Sebastian Leitner en los años setenta.
+Si estudias con tarjetas de pregunta y respuesta, este sistema decide solo qué toca repasar. Lo popularizó el periodista alemán Sebastian Leitner en los años setenta. Funciona igual de bien para datos cortos, como las [tablas de multiplicar](../como-memorizar-tablas-de-multiplicar/).
 
 :::ejercicio 15 minutos · en papel
 
