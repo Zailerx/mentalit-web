@@ -157,7 +157,7 @@ Para más problemas de este tipo, con porcentajes y proporciones, tienes los [ps
 
 ## Tablas lógicas: ordena los datos en una cuadrícula
 
-Son los pasatiempos de «quién hace qué». Dibuja una cuadrícula con las personas en filas y las opciones en columnas, y tacha cada casilla que una pista descarta.
+Son los pasatiempos de «quién hace qué». Dibuja una cuadrícula con las personas en filas y las opciones en columnas, y tacha cada casilla que una pista descarta. Si te gustan, tienes el método paso a paso y seis más en [problemas de lógica con tabla](../problemas-de-logica-con-tabla/).
 
 :::ejercicio 6 minutos
 

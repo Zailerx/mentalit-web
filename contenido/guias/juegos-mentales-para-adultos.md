@@ -24,7 +24,7 @@ Si solo tienes cinco minutos, elige uno de cada bloque. Si juegas con otras pers
 
 ## Acertijos de lógica: la respuesta rápida suele fallar
 
-Los tres primeros acertijos forman el Test de Reflexión Cognitiva que publicó el investigador Shane Frederick en 2005. Tienen una respuesta que sale sola y es incorrecta. Para acertar hay que frenar ese primer impulso y comprobarlo. Si buscas deducciones, problemas de verdad o mentira y tablas lógicas, tienes más en estos [ejercicios de lógica para adultos](../ejercicios-de-logica-para-adultos/).
+Los tres primeros acertijos forman el Test de Reflexión Cognitiva que publicó el investigador Shane Frederick en 2005. Tienen una respuesta que sale sola y es incorrecta. Para acertar hay que frenar ese primer impulso y comprobarlo. Si buscas deducciones, problemas de verdad o mentira y tablas lógicas, tienes más en estos [ejercicios de lógica para adultos](../ejercicios-de-logica-para-adultos/). Y si lo tuyo son las cuadrículas de «quién hace qué», prueba estos [problemas de lógica con tabla](../problemas-de-logica-con-tabla/).
 
 :::ejercicio 3 minutos
 

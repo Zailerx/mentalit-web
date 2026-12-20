@@ -47,3 +47,6 @@ test de stroop online
 cómo memorizar las tablas de multiplicar
 trucos para aprender las tablas de multiplicar
 tablas de multiplicar ejercicios
+problemas de lógica con tabla
+acertijos de lógica con tabla
+acertijo de einstein
