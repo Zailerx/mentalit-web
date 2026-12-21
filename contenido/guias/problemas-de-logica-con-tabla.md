@@ -198,7 +198,7 @@ Cuatro casas en fila, numeradas del 1 al 4 de izquierda a derecha. En cada una v
 
 :::
 
-Este último tiene la estructura del famoso «acertijo de Einstein», que se publicó en la revista *Life International* en 1962, con cinco casas y quince pistas; no hay pruebas de que lo escribiera Einstein.
+Este último tiene la estructura del famoso «acertijo de Einstein», que se publicó en la revista *Life International* en 1962, con cinco casas y quince pistas; no hay pruebas de que lo escribiera Einstein. Si te animas con el grande, puedes [resolver el acertijo de Einstein aquí, con ayudas por pasos](../acertijo-de-einstein/).
 
 ## Qué hacer cuando te atascas
 
