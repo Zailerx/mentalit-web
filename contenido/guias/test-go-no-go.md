@@ -1,8 +1,8 @@
 ---
 titulo: Test Go/No-Go: hazlo en papel, puntúate y practica con 8 ejercicios
-seo_titulo: Test Go/No-Go: hazlo en papel y practica con 8 ejercicios
-descripcion: Haz un test Go/No-Go de 2 minutos, aprende a puntuar tus falsas alarmas y entrena el control de impulsos con 8 ejercicios con solución.
-entradilla: El test Go/No-Go mide el control inhibitorio, es decir, tu capacidad para frenar una respuesta que ya tenías preparada. Respondes deprisa a casi todos los estímulos y te quedas quieto ante uno concreto y poco frecuente. Abajo puedes hacer una versión de 2 minutos, puntuarte y practicar con 8 ejercicios con solución.
+seo_titulo: Test Go/No-Go: qué evalúa, cómo hacerlo y 8 ejercicios
+descripcion: Haz el test Go/No-Go en 2 minutos, descubre qué evalúa, puntúa tus falsas alarmas y practica con 8 ejercicios y una versión para niños.
+entradilla: El test Go/No-Go evalúa el control inhibitorio, es decir, tu capacidad para frenar una respuesta que ya tenías preparada: respondes deprisa a casi todos los estímulos y te quedas quieto ante uno concreto y poco frecuente. Abajo puedes hacer una versión de 2 minutos, puntuarte y practicar con 8 ejercicios con solución y una versión para niños.
 fecha: 2026-11-08
 categoria: Atención
 relacionadas: test-de-stroop, ejercicios-atencion-concentracion-adultos, n-back
@@ -23,9 +23,9 @@ Hay dos tipos de estímulos:
 
 El truco está en la proporción. Una revisión de Jan Wessel en *Psychophysiology* señala que el test solo exige de verdad frenar cuando las señales go son mucho más frecuentes y hay que contestar deprisa. Por eso los ejercicios de abajo tienen pocos no-go y te piden ir rápido.
 
-## Qué mide y cómo leer tu resultado
+## Qué evalúa el test Go/No-Go y cómo leer tu resultado
 
-El Go/No-Go mide el **control inhibitorio**, una de las funciones ejecutivas junto con la memoria de trabajo y la flexibilidad. En el resultado se miran tres cosas:
+El Go/No-Go evalúa el **control inhibitorio**, una de las funciones ejecutivas junto con la memoria de trabajo y la flexibilidad. En el resultado se miran tres cosas:
 
 1. **Errores de comisión (falsas alarmas):** respondiste ante un no-go. Es el dato principal: indica cuántas veces se te «escapó» la respuesta.
 2. **Errores de omisión:** no respondiste ante un go. Suelen salir cuando te despistas o vas demasiado prudente.
@@ -102,7 +102,7 @@ Hay **9 X**: dos en la primera fila, tres en la segunda, dos en la tercera y dos
 
 ## 2. Palmadas con números
 
-Da una palmada por cada número, lo más rápido que puedas, **excepto en el 3**: ahí no se da palmada. Es la misma idea que se usa en algunas versiones de laboratorio del test.
+Da una palmada por cada número, lo más rápido que puedas, **excepto en el 3**: ahí no se da palmada.
 
 ```
 3 1 9 9 3 3 9 5 4 8 8 2 8 3 5 3
@@ -212,6 +212,39 @@ Hay 30 letras y **6 oes**: 24 toques en la primera pasada y 6 en la segunda. Las
 :::
 
 :::
+
+## Tarea Go/No-Go para niños
+
+Con niños funciona mejor convertirlo en un juego corto y con el cuerpo. Si todavía no leen, lee tú la lista en voz alta y que ellos den las palmadas. Con 3 o 4 minutos basta; si se frustran, baja el ritmo.
+
+:::ejercicio 3 minutos · para niños
+
+## El animal prohibido
+
+Lee la lista deprisa (o que te la lean) y da una palmada con cada animal, **excepto con el gato**. Con el gato, manos quietas.
+
+perro · vaca · pato · gato · león · oveja · cerdo · rana · gato · caballo · burro · pez · conejo · tigre · gato · gallina · mono · oso · ratón · gato
+
+:::preguntas
+¿Cuántos gatos hay? = 4
+¿Cuántas palmadas tocaban? = 16
+:::
+
+:::solucion
+Hay 20 animales y **4 gatos**, así que tocaban **16 palmadas**. El último gato es el que más se escapa: llega después de cuatro palmadas seguidas, cuando las manos ya van solas. Para la siguiente ronda, cambia el animal prohibido o sube el ritmo.
+:::
+
+:::
+
+Tienes más juegos de este tipo, ordenados por edades, en [ejercicios de concentración para niños](../ejercicios-concentracion-ninos/). Como con los adultos, estos juegos son para practicar: si te preocupa la impulsividad o la atención de tu hijo, habla con su pediatra o con un profesional.
+
+## ¿Se puede hacer el test Go/No-Go online o en PDF?
+
+Sí, de varias formas:
+
+- **En papel:** el test y los ejercicios de esta página se pueden imprimir desde el navegador (Imprimir → Guardar como PDF) para hacerlos sin pantalla o en clase.
+- **En pantalla:** la versión de laboratorio presenta los estímulos de uno en uno en un ordenador y registra el tiempo de cada respuesta; esas versiones estandarizadas las interpreta un profesional. Si quieres medir solo la rapidez de tu respuesta, prueba el [test de tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/).
+- **En el móvil:** en la app Mentalit hay un juego Go / No-Go en el que solo puedes tocar el círculo lleno, con seis niveles de dificultad.
 
 ## Rutina de 5 minutos para una semana
 
