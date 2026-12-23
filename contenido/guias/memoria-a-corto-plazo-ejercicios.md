@@ -1,8 +1,8 @@
 ---
-titulo: Ejercicios para la memoria a corto plazo: 9 para hacer aquí
-seo_titulo: Ejercicios para la memoria a corto plazo: 9 con solución
-descripcion: 9 ejercicios para la memoria a corto plazo que haces aquí: test de dígitos, listas, nombres y cálculo, con soluciones, rutina y versión para mayores.
-entradilla: Los mejores ejercicios para la memoria a corto plazo te obligan a retener unos pocos datos durante segundos y a usar tres trucos: agrupar, repetir y dar sentido. Abajo tienes 9 para hacer aquí mismo, con soluciones: una prueba de dígitos para evaluar tu punto de partida, listas, nombres, cálculo, una versión suave para personas mayores y una rutina de 10 minutos.
+titulo: Memoria a corto plazo: ejemplos, test y 10 ejercicios para hacer aquí
+seo_titulo: Memoria a corto plazo: ejemplos, test y 10 ejercicios
+descripcion: Memoria a corto plazo: ejemplos del día a día, un test de dígitos para medir la tuya y 10 ejercicios con solución para entrenarla aquí mismo.
+entradilla: La memoria a corto plazo es la que retiene unos pocos datos, unos cuatro bloques, durante segundos, como el número que marcas o el nombre que te acaban de decir. Se aprovecha mejor agrupando, repitiendo y dando sentido. Abajo tienes ejemplos para reconocerla, un test de dígitos para medir la tuya y 10 ejercicios con soluciones, con versión para mayores y una rutina de 10 minutos.
 fecha: 2026-10-25
 categoria: Memoria
 relacionadas: n-back, ejercicios-para-la-memoria-adultos, juegos-mentales-para-adultos
@@ -10,9 +10,36 @@ fuentes:
   - Miller (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review | https://www.mpi.nl/publications/item2364276/magical-number-seven-plus-or-minus-two-some-limits-our-capacity-processing
   - Cowan (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. Behavioral and Brain Sciences | https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/magical-number-4-in-shortterm-memory-a-reconsideration-of-mental-storage-capacity/44023F1147D4A1D44BDC0AD226838496
   - Simply Psychology. Short-Term Memory in Psychology (resume el experimento de Peterson y Peterson, 1959) | https://www.simplypsychology.org/short-term-memory.html
+  - BrainU (Universidad de Minnesota). Efectos de recencia y primacía, guía para docentes | https://brainu.science.nd.edu/sites/brainu.science.nd.edu/files/lessons/tg_recency_primacy_esp-%20rev02-150705.pdf
 ---
 
-La memoria a corto plazo es la que usas para retener un número de teléfono mientras lo marcas o el nombre de alguien que te acaban de presentar. Es pequeña y se vacía rápido, pero hay maneras de aprovecharla mejor, y se aprenden practicando.
+## Ejemplos de memoria a corto plazo
+
+La usas decenas de veces al día sin darte cuenta:
+
+- Retener el código de seis cifras que te llega por SMS mientras lo tecleas.
+- Recordar el nombre de alguien que te acaban de presentar.
+- Quedarte con el número de andén que anuncian por megafonía hasta llegar a él.
+- Acordarte de la frase que acabas de leer al empezar la siguiente.
+
+En todos los casos son pocos datos, se necesitan unos segundos y, si nadie los repasa, se pierden. Comprueba si sabes distinguirla de la memoria a largo plazo y de la memoria de trabajo, que guarda los datos y además los transforma.
+
+:::ejercicio 2 minutos
+
+## Calentamiento: ¿qué memoria usas?
+
+Escribe **corto**, **largo** o **trabajo** en cada caso.
+
+:::preguntas
+Repites el código del SMS mientras lo tecleas = corto
+Recuerdas el nombre de tu primera maestra = largo
+Sumas de cabeza el precio de tres cosas en el súper = trabajo
+Te dicen el número de tu mesa al entrar y lo recuerdas hasta sentarte = corto
+Sabes montar en bicicleta aunque lleves años sin hacerlo = largo
+Te dictan una dirección y la vas convirtiendo en giros a izquierda y derecha = trabajo
+:::
+
+:::
 
 ## Cuánto dura y cuánto cabe
 
@@ -175,6 +202,24 @@ Variante más difícil: antes de repetir el recado, hay que decirlo empezando po
 
 :::
 
+:::ejercicio 3 minutos
+
+## 9. Las primeras y las últimas
+
+Memoriza la lista en 30 segundos, sin inventar historias: solo léela. Al ocultarse, escribe enseguida todas las que recuerdes, en cualquier orden.
+
+:::recordar 30
+mesa, río, botón, carta, lápiz, nieve, puerta, sopa, tren, hoja, cuerda, plato
+:::
+
+:::solucion
+Fíjate en qué palabras has recordado. Lo habitual es acordarse mejor de las primeras (mesa, río, botón) y de las últimas (cuerda, plato), y perder las del medio. Es el efecto de primacía y recencia: las primeras se repasan más y pasan antes a la memoria a largo plazo; las últimas siguen en la memoria a corto plazo cuando escribes. Las del medio no tienen ninguna de las dos ventajas.
+
+Aplícalo al estudiar: dedica un repaso extra a la parte central de una lista o de un tema. Para comprobar el papel de la memoria a corto plazo, repite el ejercicio otro día con una lista nueva, pero cuenta hacia atrás de cuatro en cuatro desde 50 durante 20 segundos antes de escribir, y mira si las últimas palabras siguen saliendo igual de bien.
+:::
+
+:::
+
 Si te apetece una prueba visual, el [test de memoria visual](../../herramientas/test-de-memoria/) te pide recordar casillas iluminadas en una cuadrícula, que sube de nivel cuando aciertas.
 
 ## Ejercicios para la memoria a corto plazo en adultos mayores
@@ -183,7 +228,7 @@ Si te cuesta seguir los números en pantalla, empieza por versiones más tranqui
 
 :::ejercicio 5 minutos · con objetos
 
-## 9. La bandeja tapada
+## 10. La bandeja tapada
 
 Se hace mejor con alguien que ayude, aunque también vale en solitario.
 
@@ -207,20 +252,20 @@ leche, tomates, pan, jabón
 | Lunes | Amplitud de dígitos (1) y nueve dígitos en bloques (3) |
 | Martes | Siglas (2) y lista con historia (5) |
 | Miércoles | Nombres con un detalle (6) y cálculo sin papel (7) |
-| Jueves | Repetir o no repetir (4) y dígitos al revés (1, modo Al revés) |
-| Viernes | Recado encadenado en pareja (8) o bandeja tapada (9) |
+| Jueves | Repetir o no repetir (4) y las primeras y las últimas (9) |
+| Viernes | Recado encadenado en pareja (8) o bandeja tapada (10) |
 
-Cambia las listas cada semana para no memorizar siempre lo mismo. Puedes inventar las tuyas con palabras de una revista o pedirle a alguien que te dicte series de números.
+Cambia las listas cada semana: inventa las tuyas con palabras de una revista o pide a alguien que te dicte series de números.
 
 ## Memoria a corto plazo y memoria de trabajo
 
-Se suelen confundir. La memoria a corto plazo **guarda** información un momento; la memoria de trabajo la guarda **y la manipula** a la vez, como cuando repites una serie al revés o haces una cuenta de cabeza. Los ejercicios 1 en modo Al revés y 7 ya trabajan la memoria de trabajo. Si quieres un reto más exigente, prueba el [N-back](../n-back/). Y si quieres practicarla a fondo, tienes una guía de [ejercicios de memoria de trabajo](../memoria-de-trabajo-ejercicios/).
+La memoria a corto plazo **guarda** información un momento; la memoria de trabajo la guarda **y la manipula**, como cuando repites una serie al revés o haces una cuenta de cabeza. Para practicarla a fondo tienes los [ejercicios de memoria de trabajo](../memoria-de-trabajo-ejercicios/) y el [N-back](../n-back/).
 
 ## Preguntas frecuentes
 
 ### ¿Estos ejercicios aumentan la capacidad de la memoria?
 
-Lo que mejora con la práctica es sobre todo la tarea que practicas y tu forma de usar la memoria: agrupar, repetir y crear imágenes. La capacidad básica, esos cuatro bloques, cambia poco. Por eso los trucos de este artículo son tan útiles: te permiten meter más información en el mismo espacio.
+Lo que mejora con la práctica es sobre todo la tarea que practicas y tu forma de usar la memoria: agrupar, repetir y crear imágenes. La capacidad básica, esos cuatro bloques, cambia poco; los trucos te permiten meter más información en el mismo espacio.
 
 ### ¿Cuánto tiempo hay que practicar?
 
@@ -230,10 +275,6 @@ Con diez minutos al día es suficiente; mejor un rato corto a diario que una ses
 
 Dándole sentido y repasándolo en días distintos. En los [ejercicios para la memoria en adultos](../ejercicios-para-la-memoria-adultos/) tienes un calendario de repasos y la técnica de recordar antes de releer.
 
-### ¿Se puede recuperar la memoria a corto plazo?
+### ¿Es normal olvidar lo que acabo de oír? ¿Se puede recuperar?
 
-Depende de la causa. El cansancio, el estrés, dormir poco o hacer varias cosas a la vez empeoran mucho estos olvidos, y suelen mejorar al corregirlos. Si el problema viene de una enfermedad, una lesión o un medicamento, quien debe valorarlo es un profesional sanitario. Los ejercicios de esta página sirven para practicar, no como tratamiento.
-
-### ¿Es normal olvidar lo que acabo de oír?
-
-Sí, sobre todo si estabas distraído, cansado o haciendo otra cosa a la vez. Si los olvidos son cada vez más frecuentes, afectan a tu día a día o alguien cercano te nota cambios, consulta con tu médico. Estos ejercicios son una práctica útil, pero no sustituyen una valoración profesional.
+Olvidar algo que acabas de oír es normal, sobre todo si estabas distraído, cansado o haciendo otra cosa a la vez. El estrés y dormir poco empeoran mucho estos olvidos, y suelen mejorar al corregirlos. Si los olvidos son cada vez más frecuentes, afectan a tu día a día o alguien cercano te nota cambios, consulta con tu médico: si hay una enfermedad, una lesión o un medicamento detrás, quien debe valorarlo es un profesional. Los ejercicios de esta página sirven para practicar, no como tratamiento.
