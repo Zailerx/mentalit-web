@@ -1,8 +1,8 @@
 ---
-titulo: Cómo memorizar las tablas de multiplicar: trucos por tabla y 7 ejercicios
-seo_titulo: Cómo memorizar las tablas de multiplicar: trucos y ejercicios
-descripcion: Memoriza las tablas de multiplicar en el orden fácil, con un truco para cada tabla y 7 ejercicios con solución para practicar aquí, solo o con niños.
-entradilla: Para memorizar las tablas de multiplicar no hace falta recitarlas de corrido: aprende primero las fáciles (1, 2, 5, 10 y 9), usa que 3 × 7 es lo mismo que 7 × 3 y solo te quedarán 15 resultados difíciles. Después practícalos diciendo el resultado sin mirar, en ratos cortos repartidos en varios días. Abajo tienes un truco para cada tabla, 7 ejercicios con solución y un plan de dos semanas.
+titulo: Cómo memorizar las tablas de multiplicar: trucos por tabla, con las manos y 8 ejercicios
+seo_titulo: Cómo memorizar las tablas de multiplicar: trucos y 8 ejercicios
+descripcion: Memoriza las tablas en el orden fácil: un truco por tabla, el de las manos del 6 al 10 y 8 ejercicios con solución para hacer aquí, solo o con niños.
+entradilla: Para memorizar las tablas de multiplicar no hace falta recitarlas de corrido: aprende primero las fáciles (1, 2, 5, 10 y 9), usa que 3 × 7 es lo mismo que 7 × 3 y solo te quedarán 15 resultados difíciles. Para esos, el truco de las manos te da el resultado mientras los aprendes; después practícalos diciendo el resultado sin mirar, en ratos cortos repartidos en varios días. Abajo tienes un truco para cada tabla, 8 ejercicios con solución y un plan de dos semanas.
 fecha: 2026-12-19
 categoria: Cálculo mental
 relacionadas: ejercicios-calculo-mental, repeticion-espaciada, calcular-porcentajes-de-cabeza
@@ -88,9 +88,36 @@ Otra comprobación: en la tabla del 9 (hasta 9 × 10), las cifras del resultado 
 
 :::
 
+:::ejercicio 4 minutos
+
+## 3. Del 6 al 10 con las manos
+
+Este truco multiplica dos números entre 6 y 10, justo la zona de las difíciles. Es una muleta para el principio: te da el resultado mientras lo vas memorizando.
+
+1. Pon las manos delante, con las palmas hacia ti y las puntas de los dedos enfrentadas. En cada mano, el meñique es el 6, el anular el 7, el corazón el 8, el índice el 9 y el pulgar el 10.
+2. Para 7 × 8, junta el anular (7) de una mano con el corazón (8) de la otra.
+3. Cuenta los dedos que se tocan más los que quedan por debajo: 2 en una mano y 3 en la otra. Son 5 decenas: **50**.
+4. Multiplica los dedos que quedan por encima: 3 en una mano y 2 en la otra, 3 × 2 = **6**.
+5. Suma: 50 + 6 = **56**.
+
+Si las unidades pasan de 10, súmalas igual: en 6 × 6 tienes 2 decenas (20) y por encima 4 × 4 = 16, así que 20 + 16 = 36. Prueba con tus manos:
+
+:::preguntas
+7 × 9 = 63
+8 × 6 = 48
+6 × 7 = 42
+8 × 8 = 64
+:::
+
+:::solucion
+7 × 9: abajo 2 + 4 = 6 decenas (60); arriba 3 × 1 = 3; total 63. 8 × 6: abajo 3 + 1 = 4 decenas (40); arriba 2 × 4 = 8; total 48. 6 × 7: abajo 1 + 2 = 3 decenas (30); arriba 4 × 3 = 12; total 42. 8 × 8: abajo 3 + 3 = 6 decenas (60); arriba 2 × 2 = 4; total 64.
+:::
+
+:::
+
 :::ejercicio 3 minutos
 
-## 3. Doble del doble
+## 4. Doble del doble
 
 Para la tabla del 4, dobla dos veces. Para la del 8, tres veces. Hazlo de cabeza y escribe solo el resultado final.
 
@@ -113,7 +140,7 @@ Para la tabla del 4, dobla dos veces. Para la del 8, tres veces. Hazlo de cabeza
 
 :::ejercicio 3 minutos
 
-## 4. Las 15 difíciles, mezcladas
+## 5. Las 15 difíciles, mezcladas
 
 Este es el núcleo. Están desordenadas a propósito: si las practicas siempre en el mismo orden, aprendes la secuencia, no los resultados. Apunta cuántas aciertas sin dudar y repite otro día.
 
@@ -135,13 +162,13 @@ Este es el núcleo. Están desordenadas a propósito: si las practicas siempre e
 3 × 4 = 12
 :::
 
-Las que hayas fallado o te hayan costado más de tres segundos, cópialas en un papel: son tu lista para el ejercicio 5.
+Las que hayas fallado o te hayan costado más de tres segundos, cópialas en un papel: son tu lista para el ejercicio 6.
 
 :::
 
 :::ejercicio 5 minutos · en papel
 
-## 5. Tarjetas con tres cajas
+## 6. Tarjetas con tres cajas
 
 Recordar el resultado sin mirarlo funciona mejor que leer o canturrear la tabla. En un estudio con 48 alumnos de segundo de primaria, practicar con tarjetas que obligaban a recordar el resultado dio más fluidez que repetir las tablas en voz alta, tanto a los cinco minutos como una semana después.
 
@@ -156,7 +183,7 @@ Es una versión sencilla de la repetición espaciada. Si quieres entender por qu
 
 :::ejercicio 3 minutos
 
-## 6. Al revés: ¿qué multiplicación es?
+## 7. Al revés: ¿qué multiplicación es?
 
 Conocer la tabla también es reconocer el resultado. Esto ayuda luego con las divisiones.
 
@@ -172,7 +199,7 @@ Conocer la tabla también es reconocer el resultado. Esto ayuda luego con las di
 
 :::ejercicio 10 minutos · en familia
 
-## 7. La guerra de multiplicaciones
+## 8. La guerra de multiplicaciones
 
 Un juego de cartas para jugar con niños (o entre adultos). Usa una baraja francesa (de póquer) quitando las figuras: quedan los números del 1 (el as) al 10.
 
@@ -190,11 +217,11 @@ Para equilibrar la partida entre un adulto y un niño, el adulto solo puede resp
 | Días | Qué hacer |
 |---|---|
 | 1-2 | Tablas del 1, 2, 5 y 10. Ejercicio 1. |
-| 3-4 | Tabla del 9 con los dedos (ejercicio 2) y repaso de las fáciles. |
-| 5-7 | Tablas del 4 y el 8 (ejercicio 3). Empieza las tarjetas (ejercicio 5). |
-| 8-10 | Tablas del 3 y el 6 con su truco. Ejercicio 4 y tarjetas. |
-| 11-12 | 7 × 7 y todas las del 7. Ejercicio 6. |
-| 13-14 | Mezcla: ejercicio 4 sin trucos y una partida del ejercicio 7. |
+| 3-4 | Tabla del 9 con los dedos (ejercicio 2), truco de las manos (ejercicio 3) y repaso de las fáciles. |
+| 5-7 | Tablas del 4 y el 8 (ejercicio 4). Empieza las tarjetas (ejercicio 6). |
+| 8-10 | Tablas del 3 y el 6 con su truco. Ejercicio 5 y tarjetas. |
+| 11-12 | 7 × 7 y todas las del 7. Ejercicio 7. |
+| 13-14 | Mezcla: ejercicio 5 sin trucos y una partida del ejercicio 8. |
 
 Cada persona va a su ritmo: si una fase cuesta, alárgala un par de días. Lo importante es el rato corto y diario, no correr.
 
@@ -215,6 +242,10 @@ Ayuda mucho. Si sabes que 6 × 7 son seis grupos de siete, puedes reconstruir el
 
 Depende de cada persona y de cuánto practique. Con el plan de arriba, en dos semanas se suelen tener las fáciles y buena parte de las difíciles; las que se resistan siguen en las tarjetas hasta que se queden.
 
+### ¿Se pueden aprender en un día o en cinco minutos?
+
+En un día puedes aprender los trucos de esta guía, y con ellos sacar cualquier resultado. Que salgan sin pensar es otra cosa: eso llega con unos minutos de práctica repartidos en varios días, como en el plan de arriba.
+
 ### Soy adulto y las tengo oxidadas, ¿sirve igual?
 
-Sí. Empieza directamente por el ejercicio 4 para ver cuáles fallas y trabaja solo esas con tarjetas. Si quieres medir tu soltura con operaciones rápidas, prueba el [test de agilidad mental](../../herramientas/test-agilidad-mental/), y para dar el siguiente paso tienes los [ejercicios de cálculo mental para adultos](../ejercicios-calculo-mental/).
+Sí. Empieza directamente por el ejercicio 5 para ver cuáles fallas y trabaja solo esas con tarjetas. Si quieres medir tu soltura con operaciones rápidas, prueba el [test de agilidad mental](../../herramientas/test-agilidad-mental/), y para dar el siguiente paso tienes los [ejercicios de cálculo mental para adultos](../ejercicios-calculo-mental/).
