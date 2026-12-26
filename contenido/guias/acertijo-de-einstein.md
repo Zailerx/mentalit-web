@@ -1,8 +1,8 @@
 ---
-titulo: Acertijo de Einstein: resuélvelo aquí con pistas y 2 variantes para practicar
-seo_titulo: Acertijo de Einstein: las 5 casas, con pistas y solución
-descripcion: Resuelve aquí el acertijo de Einstein de las 5 casas: enunciado, tabla, ayudas por pasos y solución oculta. Con versión para niños y otro reto.
-entradilla: El acertijo de Einstein se resuelve con una tabla de cinco casas: colocas primero las pistas de posición fija y después vas descartando hasta saber quién tiene el pez. Abajo tienes el enunciado con sus 15 pistas, ayudas que abres solo si te atascas, la solución explicada y dos variantes: una para niños y otra de cinco tiendas.
+titulo: Acertijo de Einstein: resuélvelo aquí con pistas y 3 variantes para practicar
+seo_titulo: Acertijo de Einstein (5 casas): resuélvelo con pistas y solución
+descripcion: Resuelve aquí el acertijo de Einstein de las 5 casas: tabla, ayudas por pasos y solución oculta. Con un método y 3 variantes, una para niños.
+entradilla: El acertijo de Einstein se resuelve con una tabla de cinco casas: colocas primero las pistas de posición fija y después vas descartando hasta saber quién tiene el pez. Abajo tienes el enunciado con sus 15 pistas, ayudas que abres solo si te atascas, la solución explicada, un método que sirve para cualquier acertijo de este tipo y tres variantes de menos a más: tres casas para niños, cuatro amigos y cinco tiendas.
 fecha: 2026-12-21
 categoria: Lógica
 relacionadas: problemas-de-logica-con-tabla, ejercicios-de-logica-para-adultos, juegos-mentales-para-adultos
@@ -62,7 +62,7 @@ Copia esta tabla en un papel. Ya están puestas las tres pistas que se colocan s
 | Deporte | | | | | |
 | Mascota | | | | | |
 
-Escribe a lápiz y tacha cada pista cuando la hayas usado del todo. Las que dicen «al lado de» casi nunca se gastan a la primera: déjalas a la vista.
+Escribe a lápiz y tacha cada pista cuando la hayas usado del todo.
 
 ## ¿Atascado? Ayudas de menos a más
 
@@ -107,15 +107,37 @@ Ya sabes su color, su habitante y su deporte. Repasa las cinco bebidas y descart
 
 ## Si no te sale, revisa esto
 
-- **«Justo a la izquierda» no es «a la izquierda».** Algunas versiones omiten el «justo». Lo hemos comprobado por ordenador con estas pistas: si la verde puede estar en cualquier sitio a la izquierda de la blanca, hay siete soluciones válidas y el pez puede ser del alemán, del danés o del noruego.
+- **«Justo a la izquierda» no es «a la izquierda».** Sin el «justo», estas pistas admiten siete soluciones (lo hemos comprobado por ordenador) y el pez puede ser de tres personas distintas.
 - **«Al lado» vale para los dos lados.** Es fácil colocar al vecino a la derecha y olvidar la otra opción.
 - **El pez no sale en ninguna pista.** Es normal: se deduce al final, por descarte.
 
+## Método para resolver cualquier acertijo tipo Einstein
+
+1. **Haz la tabla:** una columna por posición y una fila por tipo de dato.
+2. **Coloca las pistas fijas:** «en la primera», «en el centro», «en la casa 2».
+3. **Encaja las parejas:** «justo a la izquierda» deja pocos huecos; tacha los que chocan.
+4. **Prueba hipótesis a lápiz:** si una opción lleva a contradicción, era la otra.
+5. **Repasa todas las pistas al final:** si una falla, hay un error antes.
+
+:::ejercicio 2 minutos
+
+## Calienta con las pistas de posición
+
+Imagina cinco casas en fila, numeradas de izquierda a derecha.
+
+:::preguntas
+Si la verde está justo a la izquierda de la blanca, ¿en cuántas casas distintas puede estar la verde? = 4
+Si el noruego vive en la casa 1 y la azul está a su lado, ¿en qué casa está la azul? = 2
+Si el gato vive al lado de la casa 3, ¿cuántas casas son posibles para el gato? = 2
+:::
+
+:::
+
 {{cta logica}}
 
-## Dos variantes para practicar
+## Tres variantes para practicar
 
-Son originales y tienen una única solución. Entre una y otra puedes hacer [problemas de lógica con tabla](../problemas-de-logica-con-tabla/), que suben poco a poco e incluyen uno de cuatro casas.
+Son originales, tienen una única solución (comprobada por ordenador) y van de menos a más. Si quieres más, los [problemas de lógica con tabla](../problemas-de-logica-con-tabla/) suben de dificultad poco a poco.
 
 :::ejercicio 3 minutos · desde 7 u 8 años
 
@@ -143,9 +165,38 @@ Leo, Mía y Hugo viven en tres casas en fila: una roja, una azul y una amarilla.
 
 :::
 
+:::ejercicio 8-10 minutos
+
+## 2. Nivel intermedio: cuatro amigos en un banco
+
+Clara, Dani, Bruno y Ana están sentados en un banco con cuatro asientos, numerados del 1 al 4 de izquierda a derecha. Cada uno bebe algo distinto (zumo, agua, té o batido) y tiene una afición (leer, dibujar, correr o cantar). **¿Quién bebe batido?**
+
+1. Clara se sienta en un extremo.
+2. Quien lee está justo a la derecha de Bruno.
+3. Ana bebe té.
+4. Quien bebe agua está en el asiento 2.
+5. Dani sale a correr.
+6. Quien dibuja está al lado de quien bebe té.
+7. Quien canta bebe zumo.
+8. Quien bebe batido está justo a la izquierda de quien bebe té.
+
+:::preguntas
+¿Quién bebe batido? = Bruno
+¿En qué asiento está Ana? = 4
+¿Qué afición tiene Clara? = cantar
+:::
+
+:::solucion
+- La pareja batido-té (8) no puede usar el asiento 2, que es del agua: va en **3-4**. Ana (té) está en el **4** y Clara, en un extremo, en el **1**.
+- Si Bruno estuviera en el 2, leería Dani, en el 3, pero Dani corre. Así que **Bruno está en el 3 y bebe batido**, Dani en el 2 y Ana lee.
+- Clara tiene el zumo y canta (7). Bruno, al lado del té, dibuja (6).
+:::
+
+:::
+
 :::ejercicio 15-20 minutos
 
-## 2. Las cinco tiendas
+## 3. Las cinco tiendas
 
 Cinco locales en fila: panadería, floristería, librería, juguetería y cafetería. Los llevan Aina, Biel, Carla, Diego y Elsa. Cada uno llega de una forma (bici, moto, autobús, metro o a pie) y lleva una prenda o accesorio (reloj, gorra, bufanda, gafas o mochila). **¿Quién lleva la mochila?**
 
@@ -191,7 +242,3 @@ No hay pruebas. La versión más antigua conocida salió en la revista *Life Int
 ### ¿Es cierto que solo lo resuelve el 2 % de la gente?
 
 Es una frase que se repite sin fuente, y no hemos encontrado ningún estudio que la respalde. Con una tabla y tiempo, está al alcance de mucha gente. Tardar o necesitar una ayuda no dice nada de tu inteligencia.
-
-### ¿Puedo imprimirlo?
-
-Sí, imprime esta página o copia las pistas y la tabla en una hoja. Las soluciones no se ven mientras no las abras.
