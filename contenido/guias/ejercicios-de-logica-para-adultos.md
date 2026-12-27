@@ -1,8 +1,8 @@
 ---
-titulo: Ejercicios de lógica y razonamiento para adultos: 11 con respuestas
-seo_titulo: Ejercicios de lógica y razonamiento para adultos, con respuestas
-descripcion: 11 ejercicios de lógica y razonamiento para adultos con respuestas: deducciones, «si… entonces», tablas lógicas, problemas con trampa y un sudoku.
-entradilla: Un ejercicio de lógica y razonamiento te pide sacar conclusiones solo de lo que dicen los datos, sin suponer nada más. Los más útiles para adultos son las deducciones, las frases «si…, entonces», los problemas de verdad o mentira, las tablas lógicas, los problemas numéricos con trampa y las series. Abajo tienes 11 para resolver aquí mismo, con la respuesta oculta y una rutina de 10 minutos para practicar.
+titulo: Ejercicios de lógica para adultos: 12 con respuestas, por niveles
+seo_titulo: Ejercicios de lógica para adultos: 12 con respuestas y niveles
+descripcion: 12 ejercicios de lógica para adultos que resuelves aquí y compruebas al momento: deducciones, verdad o mentira, tablas, problemas de lógica y sudoku.
+entradilla: Los mejores ejercicios de lógica para adultos son los que te obligan a sacar conclusiones solo de los datos: deducciones, frases «si…, entonces», problemas de verdad o mentira, tablas lógicas, problemas numéricos con trampa y series. Abajo tienes 12, ordenados por nivel, para escribir tu respuesta y comprobarla al momento, más una rutina de 10 minutos.
 fecha: 2026-11-14
 categoria: Lógica
 relacionadas: juegos-mentales-para-adultos, sudoku-para-principiantes, rotacion-mental-ejercicios
@@ -14,9 +14,19 @@ fuentes:
 
 Ten papel y lápiz a mano: apuntar los datos es la mitad del método. Escribe tu respuesta y pulsa Comprobar, o abre la solución.
 
+## Por dónde empezar según tu nivel
+
+| Nivel | Ejercicios | Para quién |
+|---|---|---|
+| Fácil | 8, 9 y 1 | Para empezar o calentar |
+| Medio | 3, 5, 7 y 10 | Si ya haces pasatiempos |
+| Difícil | 2, 4, 6, 11 y 12 | Retos y psicotécnicos |
+
+Si los haces con una persona mayor, empezad por el nivel fácil y leed el enunciado en voz alta, sin prisa: lo importante es pasar un buen rato, no acertar a la primera.
+
 ## La regla de oro: solo vale lo que dicen los datos
 
-Casi todos los errores en lógica vienen de añadir algo que el enunciado no dice. Antes de contestar, pregúntate: ¿esto se deduce **seguro** o solo me parece probable?
+Casi todos los errores vienen de añadir algo que el enunciado no dice. Pregúntate: ¿esto se deduce **seguro** o solo me parece probable?
 
 :::ejercicio 3 minutos
 
@@ -55,17 +65,16 @@ Alguien dice: «Si una carta tiene una vocal en una cara, tiene un número par e
 
 - La **A** es vocal: si detrás hay un impar, la regla falla.
 - El **7** es impar: si detrás hay una vocal, la regla falla.
-- La **K** no importa: la regla no dice nada de las consonantes.
-- El **4** tampoco: la regla no dice que detrás de un par tenga que haber una vocal.
+- La **K** y el **4** no importan: la regla no habla de consonantes ni exige una vocal detrás de un par.
 
-Es la tarea de selección que publicó Peter Wason en 1968, y la mayoría la falla: casi todos giran el 4 y olvidan el 7. Buscamos lo que confirma la regla y se nos pasa lo que podría desmentirla.
+Es la tarea de selección que publicó Peter Wason en 1968, y la mayoría la falla: casi todos giran el 4 y olvidan el 7, porque buscamos lo que confirma la regla y no lo que podría desmentirla.
 :::
 
 :::
 
 ## Problemas de verdad o mentira
 
-Hay **sinceros**, que siempre dicen la verdad, y **mentirosos**, que siempre mienten. Prueba una hipótesis («supongamos que es sincero») y mira si lleva a una contradicción.
+Los **sinceros** siempre dicen la verdad y los **mentirosos** siempre mienten. Supón que alguien es sincero y mira si llegas a una contradicción.
 
 :::ejercicio 4 minutos
 
@@ -131,7 +140,7 @@ Hoy no llueve. ¿Marta no lleva paraguas, seguro? = no
 
 ## Razonamiento numérico: problemas con trampa
 
-Aquí la respuesta que salta a la vista suele ser incorrecta. Escribe la cuenta y comprueba el resultado con el enunciado.
+La respuesta que salta a la vista suele fallar. Escribe la cuenta y compruébala con el enunciado.
 
 :::ejercicio 5 minutos
 
@@ -157,7 +166,7 @@ Para más problemas de este tipo, con porcentajes y proporciones, tienes los [ps
 
 ## Tablas lógicas: ordena los datos en una cuadrícula
 
-Son los pasatiempos de «quién hace qué». Dibuja una cuadrícula con las personas en filas y las opciones en columnas, y tacha cada casilla que una pista descarta. Si te gustan, tienes el método paso a paso y seis más en [problemas de lógica con tabla](../problemas-de-logica-con-tabla/).
+Son los pasatiempos de «quién hace qué». Pon las personas en filas y las opciones en columnas, y tacha cada casilla que una pista descarta. Si te gustan, tienes el método paso a paso y seis más en [problemas de lógica con tabla](../problemas-de-logica-con-tabla/).
 
 :::ejercicio 6 minutos
 
@@ -205,7 +214,7 @@ El orden es **Diana, Ana, Berta, Carmen**.
 
 ## Series, analogías y patrones
 
-Busca la regla oculta: prueba sumas y restas, luego multiplicaciones y, en las letras, cuenta posiciones en el abecedario (sin la Ñ).
+Prueba sumas y restas, luego multiplicaciones y, en las letras, cuenta posiciones en el abecedario (sin la Ñ).
 
 :::ejercicio 4 minutos
 
@@ -286,18 +295,42 @@ Si te atascas, la guía de [sudoku para principiantes](../sudoku-para-principian
 
 :::
 
+## Problemas de lógica matemática
+
+Son problemas cortos donde no basta con calcular: hay que pensar en el peor caso, contar sin repetir o fijarse en el último paso. Haz un dibujo o una lista antes de responder.
+
+:::ejercicio 6 minutos
+
+## 12. Cuatro problemas de lógica resueltos
+
+:::preguntas
+En un cajón a oscuras hay calcetines sueltos, negros y blancos. ¿Cuántos tienes que sacar, como mínimo, para tener seguro dos del mismo color? = 3
+En una reunión hay 6 personas y cada una da la mano una sola vez a cada una de las demás. ¿Cuántos apretones de manos hay? = 15
+Un caracol está en el fondo de un pozo de 10 metros. Cada día sube 3 metros y cada noche resbala 2. ¿En qué día sale del pozo? = 8
+¿Qué frase dice lo mismo que «No es verdad que Luis y Eva vinieran»? a) Ni Luis ni Eva vinieron. b) Luis no vino o Eva no vino. = b
+:::
+
+:::solucion
+- **3.** Con 2 calcetines podrías tener uno de cada color, pero el tercero coincide por fuerza con uno de los dos.
+- **15.** Cada persona da 5 apretones: 6 × 5 = 30, pero así cuentas cada apretón dos veces (el de Ana con Luis y el de Luis con Ana). 30 ÷ 2 = 15.
+- **El día 8.** Cada día completo avanza 1 metro neto, así que al terminar el día 7 está a 7 metros. El día 8 sube 3 y llega a 10: sale antes de resbalar. La respuesta rápida, 10 días, olvida ese último paso.
+- **b.** Para que sea falso que vinieron los dos, basta con que falte uno. La a dice algo más fuerte (que no vino ninguno). En lógica proposicional es una de las leyes de De Morgan.
+:::
+
+:::
+
 ## Rutina de 10 minutos para practicar lógica
 
 :::ejercicio 10 minutos
 
 ## Tu plan semanal, en papel
 
-1. **Lunes y jueves:** dos deducciones, frases «si…, entonces» o problemas de verdad o mentira. Escribe por qué es correcta tu respuesta.
-2. **Martes y viernes:** una tabla lógica. Dibuja siempre la cuadrícula, aunque parezca fácil.
-3. **Miércoles y sábado:** cinco series o analogías, un problema numérico con trampa y un sudoku pequeño.
+1. **Lunes y jueves:** dos deducciones o problemas de verdad o mentira. Escribe por qué es correcta tu respuesta.
+2. **Martes y viernes:** una tabla lógica, siempre con la cuadrícula dibujada.
+3. **Miércoles y sábado:** cinco series, un problema con trampa y un sudoku pequeño.
 4. **Domingo:** inventa un problema para alguien de casa y comprueba que solo tiene una solución.
 
-Apunta cuánto tardas en cada tipo para ver cuáles te siguen costando.
+Apunta cuánto tardas en cada tipo para ver cuáles te cuestan más.
 
 :::
 
@@ -305,11 +338,7 @@ Apunta cuánto tardas en cada tipo para ver cuáles te siguen costando.
 
 ### ¿Los ejercicios de lógica te hacen más inteligente?
 
-No hay pruebas de eso. Una revisión de 2016 en *Psychological Science in the Public Interest* concluyó que entrenar una tarea mejora sobre todo esa tarea, con pocas pruebas de que se traslade a la vida diaria. Lo que sí ganas es soltura con este tipo de problemas, útil para preparar psicotécnicos, además de un rato entretenido.
-
-### ¿Por dónde empiezo si nunca he hecho ejercicios de lógica?
-
-Por las series y las analogías (ejercicio 9), que se resuelven en segundos. Después, las tablas lógicas pequeñas, como la del ejercicio 7, y las frases «si…, entonces» del ejercicio 5. Los problemas de verdad o mentira son los que más cuestan al principio.
+No hay pruebas de eso. Una revisión de 2016 en *Psychological Science in the Public Interest* concluyó que entrenar una tarea mejora sobre todo esa tarea, con pocas pruebas de que se traslade a la vida diaria. Lo que sí ganas es soltura con este tipo de problemas, útil para los psicotécnicos.
 
 ### ¿Dónde encuentro más?
 
