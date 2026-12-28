@@ -4,6 +4,7 @@ seo_titulo: Meditación para principiantes: guía de 5 y 10 minutos en casa
 descripcion: Meditación para principiantes en casa: pasos, una sesión guiada de 5 minutos, otra de 10, ejercicios para practicar y un plan de 4 semanas para empezar.
 entradilla: Para empezar a meditar basta con sentarte cinco minutos, fijar la atención en la respiración y volver a ella cada vez que te distraigas; no hace falta dejar la mente en blanco. Abajo tienes los pasos, una meditación guiada de 5 minutos, otra de 10, dos ejercicios para practicar lo esencial y un plan de 4 semanas.
 fecha: 2026-10-22
+actualizado: 2026-11-24
 categoria: Meditación
 relacionadas: ejercicios-mindfulness, meditacion-para-dormir, como-mejorar-la-concentracion-al-estudiar
 fuentes:

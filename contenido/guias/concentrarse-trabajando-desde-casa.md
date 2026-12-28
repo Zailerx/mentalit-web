@@ -4,6 +4,7 @@ seo_titulo: Cómo concentrarse en el trabajo desde casa: 8 pasos y ejercicios
 descripcion: Cómo concentrarse en el trabajo desde casa: 8 pasos, ejercicios de atención para hacer aquí, un temporizador de bloques y un ritual de cierre.
 entradilla: Para concentrarte en el trabajo desde casa, quita las distracciones antes de empezar (el móvil fuera de la vista, un sitio fijo, el correo agrupado) y trabaja en bloques de una sola tarea con pausas cortas. Abajo tienes un plan de 8 pasos, ejercicios de atención para hacer aquí mismo, un temporizador de bloques y un ritual para cerrar la jornada.
 fecha: 2026-10-29
+actualizado: 2026-12-14
 categoria: Concentración
 relacionadas: tecnica-pomodoro, ejercicios-atencion-concentracion-adultos, como-mejorar-la-concentracion-al-estudiar
 fuentes:

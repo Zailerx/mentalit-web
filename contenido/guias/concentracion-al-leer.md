@@ -4,6 +4,7 @@ seo_titulo: Cómo concentrarse para leer: 8 ejercicios para hacer aquí
 descripcion: Cómo concentrarse para leer sin perder el hilo: 8 ejercicios con textos y preguntas para hacer aquí, una prueba final y un plan de 10 minutos al día.
 entradilla: Para concentrarte al leer, lee con un objetivo, para cada pocos párrafos a comprobar que entiendes y date cuenta pronto de cuándo tu mente se ha ido para volver al texto. Eso se practica. Abajo tienes 8 ejercicios con textos y preguntas para hacer aquí mismo, una prueba de partida, otra final para ver tu avance y un plan de 10 minutos al día.
 fecha: 2026-10-26
+actualizado: 2026-12-08
 categoria: Concentración
 relacionadas: como-mejorar-la-concentracion-al-estudiar, tecnica-pomodoro, test-de-stroop
 fuentes:

@@ -4,6 +4,7 @@ seo_titulo: Memorizar rápido para un examen: haz un examen rápido en 10 min
 descripcion: Cómo hacer un examen rápido para clase o para ti en 10 minutos, qué repasar si solo tienes 10 minutos y 7 técnicas para memorizar rápido con ejercicios.
 entradilla: Para hacer un examen rápido para clase o para estudiar, convierte cada dato importante del tema en una pregunta corta, mezcla formatos y respóndelas sin mirar los apuntes: es la forma más eficaz de memorizar rápido, mucho más que releer. Abajo tienes los pasos y una plantilla para montarlo en 10 minutos, qué hacer si solo te quedan 10 minutos antes del examen, 7 técnicas con ejercicios para probar aquí y un plan de repasos.
 fecha: 2026-11-06
+actualizado: 2026-12-25
 categoria: Memoria
 relacionadas: palacio-de-la-memoria, como-mejorar-la-concentracion-al-estudiar, memoria-a-corto-plazo-ejercicios
 fuentes:

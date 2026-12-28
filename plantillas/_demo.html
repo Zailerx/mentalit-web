@@ -130,6 +130,52 @@
     <span class="demo-hint" data-role="hint">Cada nivel añade una casilla. Un fallo te quita una vida.</span>
   </div>
 </div>
+{% elif demo == "gonogo" %}
+<div class="demo demo-gng" data-demo="gonogo">
+  <div class="demo-top">
+    <p class="demo-name">Test Go/No-Go</p>
+    <p class="demo-meta" data-role="meta">40 figuras · 1 minuto</p>
+  </div>
+  <p class="demo-ask">Toca con cada <b class="gng-si">círculo</b>. Con el <b class="gng-no">cuadrado</b>, quieto.</p>
+  <button type="button" class="gng-pad" data-role="pad" aria-label="Zona para tocar">
+    <span class="gng-fig" data-role="fig" data-fig="muestra"><i></i><i></i></span>
+    <span class="gng-txt" data-role="txt">Toca este recuadro o usa la barra espaciadora</span>
+  </button>
+  <div class="demo-result" data-role="result" hidden></div>
+  <div class="demo-foot" data-role="foot">
+    <button type="button" class="btn btn-small" data-role="start">Empezar</button>
+    <div class="seg" role="group" aria-label="Ritmo">
+      <button type="button" data-ritmo="normal" aria-pressed="true">Normal</button>
+      <button type="button" data-ritmo="rapido">Rápido</button>
+    </div>
+    <span class="demo-hint">Ve deprisa: si vas despacio, no hay nada que frenar.</span>
+  </div>
+</div>
+{% elif demo == "digitos" %}
+<div class="demo demo-dig" data-demo="digitos">
+  <div class="demo-top">
+    <p class="demo-name">Memoria de números</p>
+    <p class="demo-meta" data-role="meta">Desde 3 cifras</p>
+  </div>
+  <div class="seg seg-ancho" role="group" aria-label="Modo">
+    <button type="button" data-modo="orden" aria-pressed="true">En orden</button>
+    <button type="button" data-modo="reves">Al revés</button>
+  </div>
+  <p class="demo-ask" data-role="ask">Mira los números, que salen de uno en uno, y escríbelos en el mismo orden.</p>
+  <div class="digit-stage" data-role="stage" aria-live="off"><span class="digit-big" data-role="big">4 7 2</span></div>
+  <div class="series-answer" data-role="answer" hidden>
+    <label class="calc-label" for="digitos-input">Escribe la serie</label>
+    <div class="series-inputs">
+      <input id="digitos-input" class="calc-input" data-role="input" inputmode="numeric" autocomplete="off" enterkeyhint="done">
+      <button type="button" class="key key-wide" data-role="check">Comprobar</button>
+    </div>
+  </div>
+  <div class="demo-result" data-role="result" hidden></div>
+  <div class="demo-foot" data-role="foot">
+    <button type="button" class="btn btn-small" data-role="start">Empezar</button>
+    <span class="demo-hint">Cada acierto añade una cifra. Con dos fallos seguidos en la misma longitud, termina.</span>
+  </div>
+</div>
 {% elif demo == "agilidad" %}
 <div class="demo demo-calc" data-demo="agilidad">
   <div class="demo-top">

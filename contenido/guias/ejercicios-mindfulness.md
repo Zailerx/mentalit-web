@@ -4,6 +4,7 @@ seo_titulo: Ejercicios de mindfulness: 10 de 5 minutos para hacer hoy
 descripcion: 10 ejercicios de mindfulness para adultos, de 1 a 5 minutos y con pasos: respiración, 5-4-3-2-1, escaneo corporal, pausa STOP y plan de 7 días.
 entradilla: Los ejercicios de mindfulness más sencillos consisten en fijar la atención en algo del momento presente (la respiración, un sonido, los pies al caminar), darte cuenta de cuándo te distraes y volver sin juzgarte. Abajo tienes 10, de 1 a 5 minutos y paso a paso, dos prácticas para hacer en esta página y un plan de 7 días.
 fecha: 2026-11-10
+actualizado: 2026-12-09
 categoria: Meditación
 relacionadas: meditar-para-principiantes, meditacion-para-la-ansiedad, ejercicios-atencion-concentracion-adultos
 fuentes:

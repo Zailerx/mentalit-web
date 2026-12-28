@@ -3,6 +3,8 @@ titulo: Series numéricas: test online con soluciones
 seo_titulo: Series numéricas psicotécnicos: test online con soluciones
 descripcion: Practica series numéricas como las de los psicotécnicos: 10 series de dificultad creciente con la solución explicada. Gratis y sin registro.
 entradilla: Diez series de dificultad creciente, como las de los test psicotécnicos. Escribe el número que falta y, después de cada respuesta, verás la regla explicada. Cada vez que juegues, las series son distintas.
+corta: Escribe el número que falta. Verás la regla después de cada respuesta.
+actualizado: 2026-12-28
 fecha: 2026-10-22
 categoria: Lógica
 orden: 4

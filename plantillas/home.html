@@ -17,7 +17,7 @@
       <h1>Entrena la mente con retos de dos minutos</h1>
       <p class="lead">Mentalit reúne {{ c.num_juegos }} juegos de memoria, atención, cálculo mental y lógica, un entrenamiento diario de cuatro retos, un temporizador para concentrarte y meditaciones cortas. Para iPhone, iPad y Android.</p>
       <div class="hero-actions">
-        <a class="btn" href="{{ u('app/') }}?de=web" data-cta="hero">Descargar Mentalit</a>
+        <a class="btn" href="{{ u('app/') }}?de={{ origen }}" data-cta="hero">Descargar Mentalit</a>
         <a class="link-quiet" href="{{ u('guias/') }}">Leer las guías</a>
       </div>
       <p class="fine">Empiezas con un test inicial que ajusta la dificultad. Los juegos requieren suscripción.</p>
@@ -90,7 +90,7 @@
     <a class="link-quiet" href="{{ u('guias/') }}">Ver todas</a>
   </div>
   <ul class="guide-list">
-    {% for g in guides[:6] %}
+    {% for g in destacadas %}
     <li>
       <a href="{{ u(g.path) }}">
         <span class="guide-cat">{{ ico.icono(g.categoria) }}{{ g.categoria }}</span>

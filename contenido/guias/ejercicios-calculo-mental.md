@@ -4,6 +4,7 @@ seo_titulo: Ejercicios de cálculo mental para adultos, con soluciones
 descripcion: 9 ejercicios de cálculo mental para adultos para hacer aquí, con truco y solución, 3 juegos para practicar en casa y una rutina de 10 minutos.
 entradilla: Para mejorar el cálculo mental de adulto no hace falta volver a las fichas del colegio: basta con aprender cuatro o cinco estrategias (descomponer, redondear y compensar, contar hacia arriba, dobles y mitades) y practicarlas unos minutos al día. Abajo tienes 9 ejercicios para resolver aquí, cada uno con su truco y la solución oculta, 3 juegos de cálculo para practicar con otras personas y una rutina de 10 minutos.
 fecha: 2026-11-27
+actualizado: 2026-12-05
 categoria: Cálculo mental
 relacionadas: calcular-porcentajes-de-cabeza, problemas-regla-de-tres, memoria-de-trabajo-ejercicios
 fuentes:

@@ -3,6 +3,8 @@ titulo: Test de memoria visual online
 seo_titulo: Test de memoria online gratis con resultados: memoria visual
 descripcion: Test de memoria visual gratis y con resultado al momento: recuerda las casillas iluminadas y sube de nivel. Sin registro. Te explicamos qué mide.
 entradilla: Se iluminarán unas casillas durante un segundo. Tu trabajo es tocar las mismas. Cada nivel añade una casilla más y tienes tres vidas. ¿Hasta dónde llegas?
+corta: Memoriza las casillas que se iluminan y tócalas.
+actualizado: 2026-12-28
 fecha: 2026-10-22
 categoria: Memoria
 orden: 2
@@ -44,6 +46,8 @@ Tu resultado cambiará de un día a otro según el cansancio, la concentración 
 Este test es un ejercicio para practicar. **No es una prueba médica** y no sirve para detectar problemas de memoria. Si a ti o a alguien cercano le preocupan los olvidos, por ejemplo en una persona mayor, lo adecuado es hablar con el médico de cabecera.
 
 {{cta memoria}}
+
+Si prefieres números, tienes el [test de memoria a corto plazo](../test-memoria-a-corto-plazo/), con medias por edad.
 
 ## Trucos para recordar más casillas
 

@@ -4,6 +4,8 @@ seo_titulo: Efecto Stroop: 9 ejercicios con solución y test online
 descripcion: Ejercicios del efecto Stroop para hacer aquí: lámina de colores, Stroop numérico, espacial y de tamaño, con soluciones, test online y plan de 8 días.
 entradilla: Los ejercicios del efecto Stroop consisten en decir el color de la tinta de una palabra que nombra otro color: leer es automático y tienes que frenarlo para acertar. Abajo tienes un test online de 24 palabras, 9 ejercicios con solución (colores, números, posiciones y tamaños) y un plan de 8 días para ver cuánto mejora tu tiempo.
 fecha: 2026-10-22
+actualizado: 2026-12-28
+corta: Pulsa el color de la tinta, no lo que pone la palabra.
 categoria: Atención
 relacionadas: n-back, como-mejorar-la-concentracion-al-estudiar, ejercicios-para-la-memoria-adultos
 fuentes:
@@ -12,11 +14,11 @@ fuentes:
   - Navon, D. (1977). Forest before trees: The precedence of global features in visual perception. Cognitive Psychology | https://doi.org/10.1016/0010-0285(77)90012-3
 ---
 
+{{demo stroop}}
+
 ## Test de Stroop online: mide tu punto de partida
 
 Aparecerán 24 palabras de colores. Pulsa el botón del **color de la tinta**, sin hacer caso a lo que pone. En la mitad de las palabras el color y el texto coinciden; en la otra mitad, no. Al final verás tu tiempo medio en cada caso.
-
-{{demo stroop}}
 
 Esta versión es un juego para entender el efecto. No es una prueba clínica ni sirve para diagnosticar nada.
 

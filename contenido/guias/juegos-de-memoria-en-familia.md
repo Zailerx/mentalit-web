@@ -4,6 +4,7 @@ seo_titulo: Juegos de memoria en familia: 12 para niños y adultos
 descripcion: 12 juegos de memoria para niños y adultos: sin material, con cartas y para jugar aquí por turnos. Reglas paso a paso, edades y trucos para igualar.
 entradilla: Los juegos de memoria que mejor funcionan en familia son los que se explican en un minuto: «Fui al mercado y compré…», el juego de Kim o las parejas con una baraja. Abajo tienes 12 para niños y adultos, con reglas paso a paso: unos sin material, otros con cosas de casa y cuatro para jugar aquí por turnos y comparar puntos.
 fecha: 2026-11-05
+actualizado: 2026-12-16
 categoria: Memoria
 relacionadas: ejercicios-memoria-personas-mayores, juegos-mentales-para-adultos, memoria-a-corto-plazo-ejercicios
 fuentes:
@@ -22,6 +23,8 @@ fuentes:
 | Con un solo móvil o tableta | Los cuatro juegos de pantalla (9 a 12) |
 
 Para una tarde completa, combinad uno de cada tipo y apuntad los puntos en un papel. Con diez minutos por juego suele bastar.
+
+¿Un viaje o una tarde sin pantallas? Llevad impresas las [fichas de memoria y atención para niños](../../fichas/): traen laberinto, mensaje secreto y soluciones.
 
 ## Juegos de memoria sin material
 

@@ -4,6 +4,7 @@ seo_titulo: Brain training: 10 ejercicios gratis y qué dice la ciencia
 descripcion: Brain training gratis: 10 ejercicios para jugar aquí, con los clásicos de consola (cálculo, sílabas, relojes), y lo que dicen los estudios.
 entradilla: El brain training funciona sobre todo para lo que entrenas: quien practica un juego mejora mucho en ese juego, algo en tareas muy parecidas y, según las revisiones científicas, casi nada demostrado en la vida diaria. Abajo tienes 10 ejercicios para jugar aquí, entre ellos los clásicos del Brain Training de consola, y un experimento de dos semanas para comprobar en ti mismo hasta dónde llega la mejora.
 fecha: 2026-11-17
+actualizado: 2026-12-10
 categoria: Memoria
 relacionadas: juegos-mentales-para-adultos, n-back, memoria-de-trabajo-ejercicios
 fuentes:
@@ -270,7 +271,7 @@ No hay una cifra mágica. Entre 10 y 15 minutos al día son suficientes para man
 
 ### ¿Dónde hacer brain training gratis?
 
-Aquí mismo: los 10 ejercicios de esta guía se juegan en la página. Para medir algo concreto tienes además el [test de agilidad mental](../../herramientas/test-agilidad-mental/), con cálculo contrarreloj, y el [test de memoria visual](../../herramientas/test-de-memoria/).
+Aquí mismo: los 10 ejercicios de esta guía se juegan en la página. Para medir algo concreto tienes además el [test de agilidad mental](../../herramientas/test-agilidad-mental/), con cálculo contrarreloj, el [test de memoria visual](../../herramientas/test-de-memoria/) y el [test de memoria a corto plazo](../../herramientas/test-memoria-a-corto-plazo/), con números. Y para entrenar guardando y transformando a la vez, los [ejercicios de memoria de trabajo](../memoria-de-trabajo-ejercicios/).
 
 ### ¿Mide el brain training la inteligencia?
 

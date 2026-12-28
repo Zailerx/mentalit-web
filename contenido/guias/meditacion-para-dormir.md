@@ -4,6 +4,7 @@ seo_titulo: Cómo meditar para dormir: pasos, 7 ejercicios y rutina
 descripcion: Cómo meditar para dormir paso a paso, tumbado en la cama: respiración guiada para probar aquí, 7 ejercicios, versión de 3 minutos y guion para grabar.
 entradilla: Para meditar para dormir, túmbate con la luz apagada, alarga la salida del aire y lleva la atención al cuerpo cada vez que la cabeza se vaya a los planes de mañana. No se trata de obligarte a dormir, sino de dejar de alimentar los pensamientos que te mantienen despierto. Abajo tienes una respiración guiada para probar ahora, los pasos para hacerlo acostado, 7 ejercicios, una versión de 3 minutos y una rutina para cada noche.
 fecha: 2026-11-13
+actualizado: 2026-12-06
 categoria: Meditación
 relacionadas: meditar-para-principiantes, ejercicios-mindfulness, meditacion-para-la-ansiedad
 fuentes:

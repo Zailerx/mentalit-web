@@ -4,6 +4,7 @@ seo_titulo: Ejercicios para ejercitar la mente para adultos: 12 con solución
 descripcion: 12 ejercicios para ejercitar la mente para adultos, gratis y con solución: atención, concentración, memoria, cálculo y lógica, con un plan de 10 minutos.
 entradilla: Los mejores ejercicios para ejercitar la mente en adultos son cortos, variados y cuestan un poco: buscar un detalle entre distracciones, seguir una cuenta de cabeza, recordar una lista o resolver un problema de lógica. Abajo tienes 12 para hacer aquí mismo, con solución, y un plan de 10 minutos al día para repartirlos en la semana.
 fecha: 2026-10-28
+actualizado: 2026-12-15
 categoria: Atención
 relacionadas: test-de-atencion, concentracion-al-leer, juegos-mentales-para-adultos
 fuentes:

@@ -16,13 +16,13 @@
 </script>
 {% endblock %}
 {% block main %}
-<article class="article">
+<article class="article{% if g.corta %} tool{% endif %}">
   <header class="wrap article-head">
     <nav class="crumbs" aria-label="Ruta">
       <a href="{{ u('') }}">Inicio</a><span aria-hidden="true">/</span><a href="{{ u(seccion.path) }}">{{ seccion.nombre }}</a><span aria-hidden="true">/</span><span>{{ g.categoria }}</span>
     </nav>
     <h1>{{ g.titulo }}</h1>
-    <p class="lead">{{ g.entradilla }}</p>
+    <p class="lead">{{ g.corta or g.entradilla }}</p>
     <p class="byline">{{ c.autor }}. Actualizado el <time datetime="{{ g.actualizado }}">{{ fecha_larga(g.actualizado) }}</time>.{% if g.seccion != "herramientas" %} {{ g.lectura }} min de lectura.{% else %} Gratis y sin registro.{% endif %}</p>
   </header>
   <div class="wrap prose">
@@ -60,7 +60,7 @@
 <div class="sticky-cta" data-role="sticky" hidden>
   <img src="{{ u('img/icon-96.webp') }}" width="36" height="36" alt="">
   <p><strong>Mentalit</strong><span>Juegos para entrenar la mente</span></p>
-  <a class="btn btn-small" href="{{ u('app/') }}?de=web" data-cta="barra">Descargar</a>
+  <a class="btn btn-small" href="{{ u('app/') }}?de={{ origen }}" data-cta="barra">Descargar</a>
   <button type="button" class="sticky-close" aria-label="Cerrar">×</button>
 </div>
 {% endblock %}

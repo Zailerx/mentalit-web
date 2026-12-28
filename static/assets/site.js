@@ -37,6 +37,43 @@
     group.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
   }
 
+  /* ---------- Al terminar un test: récord, compartir y siguiente ----------
+     El récord se guarda solo en este navegador (localStorage); no se envía a ningún sitio. */
+  var SIGUIENTE = {
+    agilidad: ["Series numéricas", "/herramientas/series-numericas/"],
+    series: ["Memoria visual", "/herramientas/test-de-memoria/"],
+    memoria: ["Memoria de números", "/herramientas/test-memoria-a-corto-plazo/"],
+    digitos: ["Tiempo de reacción", "/herramientas/test-tiempo-de-reaccion/"],
+    reaccion: ["Go/No-Go", "/guias/test-go-no-go/"],
+    gonogo: ["Test de Stroop", "/guias/test-de-stroop/"],
+    stroop: ["N-back", "/guias/n-back/"],
+    nback: ["Agilidad mental", "/herramientas/test-agilidad-mental/"]
+  };
+  function marcas() { try { return JSON.parse(localStorage.getItem("mentalit-marcas")) || {}; } catch (e) { return {}; } }
+  // o: { test, clave, valor, texto(valor), reto, menor (true si gana el número más bajo) }
+  function cierre(root, o) {
+    var todas = marcas(), antes = todas[o.clave], nuevo = typeof antes !== "number" || (o.menor ? o.valor < antes : o.valor > antes);
+    var guardado = false;
+    if (!o.valor) nuevo = false; // un cero no es una marca que guardar ni compartir
+    if (nuevo) { todas[o.clave] = o.valor; try { localStorage.setItem("mentalit-marcas", JSON.stringify(todas)); guardado = true; } catch (e) {} }
+    var linea = typeof antes !== "number" ? (guardado ? "Marca guardada en este navegador. Repite y mira si la superas." : "")
+      : nuevo ? "¡Nuevo récord! Antes: " + o.texto(antes) + "." : "Tu récord: " + o.texto(antes) + ".";
+    var sig = SIGUIENTE[o.test], caja = document.createElement("div");
+    caja.className = "demo-cierre";
+    caja.innerHTML = (linea ? '<p class="cierre-marca' + (nuevo && typeof antes === "number" ? " es-record" : "") + '">' + linea + "</p>" : "") +
+      '<div class="cierre-acciones">' + (o.valor ? '<button type="button" class="key key-wide" data-act="compartir">Compartir resultado</button>' : "") +
+      (sig ? '<a class="key key-wide" href="' + sig[1] + '">Siguiente: ' + sig[0] + "</a>" : "") + "</div>" +
+      '<p class="cierre-app">¿Quieres más? <a href="/app/?de=web-tests" data-cta="resultado">Hay más de 40 juegos en la app</a></p>';
+    if (o.valor) caja.querySelector("[data-act=compartir]").addEventListener("click", function () {
+      var b = this, url = location.origin + location.pathname, txt = o.reto + " ¿Me ganas?";
+      function dicho(t) { b.textContent = t; setTimeout(function () { b.textContent = "Compartir resultado"; }, 2500); }
+      if (navigator.share) { navigator.share({ text: txt, url: url }).catch(function () {}); return; }
+      try { navigator.clipboard.writeText(txt + " " + url).then(function () { dicho("Copiado, pégalo donde quieras"); }, function () { dicho("No se ha podido copiar"); }); }
+      catch (e) { dicho("No se ha podido copiar"); }
+    });
+    return caja;
+  }
+
   /* ---------- Stroop ---------- */
   function stroop(root) {
     var COLORS = ["red", "blue", "green", "yellow"];
@@ -104,6 +141,8 @@
         '<div class="stat"><span>Color y palabra distintos</span><b>' + i + " ms</b></div></div></div>" +
         '<button type="button" class="btn btn-small" data-role="again">Repetir</button>';
       $(root, "again").addEventListener("click", start);
+      foot.querySelector(".demo-result").appendChild(cierre(root, { test: "stroop", clave: "stroop-" + total, valor: hits, texto: function (v) { return v + " de " + total + " aciertos"; },
+        reto: "He acertado " + hits + " de " + total + " en el test de Stroop." }));
     }
     keys.addEventListener("click", function (e) {
       var b = e.target.closest("button[data-color]");
@@ -198,6 +237,8 @@
       result.innerHTML = '<p>' + tip + '</p><div class="stat-row">' +
         '<div class="stat"><span>Coincidencias detectadas</span><b>' + stats.hits + " de " + targets + "</b></div>" +
         '<div class="stat"><span>Falsas alarmas</span><b>' + stats.fa + "</b></div></div>";
+      result.appendChild(cierre(root, { test: "nback", clave: "nback-" + n, valor: acc, texto: function (v) { return v + " % de precisión"; },
+        reto: "He conseguido un " + acc + " % de precisión en el " + n + "-back." }));
       result.hidden = false;
       var sb = $(root, "start"); sb.hidden = false; sb.textContent = "Jugar otra vez";
     }
@@ -388,6 +429,8 @@
       meta.textContent = "Resultado";
       result.innerHTML = "<p>En laboratorio, la referencia para reaccionar a una luz ronda los 220 ms. En una pantalla suele salir algo más alto, porque el ratón, el táctil y la propia pantalla añaden su retraso.</p>" +
         '<div class="stat-row">' + stat("Media", avg + " ms") + stat("Mejor intento", best + " ms") + stat("Intentos", times.join(" · ") + " ms") + "</div>";
+      result.appendChild(cierre(root, { test: "reaccion", clave: "reaccion", valor: avg, menor: true, texto: function (v) { return v + " ms"; },
+        reto: "Mi tiempo de reacción medio es de " + avg + " ms." }));
       result.hidden = false;
     }
     function press() {
@@ -456,6 +499,9 @@
       ask.textContent = "Fin de la partida.";
       result.innerHTML = "<p>Has completado " + best + (best === 1 ? " nivel" : " niveles") + ". Tu mejor marca: recordar " + (best > 0 ? best + 2 : 0) + " casillas a la vez.</p>" +
         '<div class="stat-row">' + stat("Nivel alcanzado", level) + stat("Casillas recordadas", best > 0 ? best + 2 : 0) + "</div>";
+      var cas = best > 0 ? best + 2 : 0;
+      result.appendChild(cierre(root, { test: "memoria", clave: "memoria", valor: cas, texto: function (v) { return v + " casillas"; },
+        reto: "He recordado " + cas + " casillas a la vez en el test de memoria visual." }));
       result.hidden = false;
       startBtn.hidden = false; startBtn.textContent = "Jugar otra vez";
     }
@@ -508,6 +554,8 @@
       op.textContent = ok + (ok === 1 ? " acierto" : " aciertos");
       result.innerHTML = "<p>" + (ok >= 20 ? "Muy buen ritmo. Prueba el nivel siguiente." : ok >= 10 ? "Buen resultado. Repite unas cuantas veces y mira cómo sube tu marca." : "Es normal empezar despacio. Con práctica, las operaciones salen solas.") + "</p>" +
         '<div class="stat-row">' + stat("Aciertos en 60 s", ok) + stat("Saltadas", skipped) + "</div>";
+      result.appendChild(cierre(root, { test: "agilidad", clave: "agilidad-" + lvl, valor: ok, texto: function (v) { return v + (v === 1 ? " acierto" : " aciertos") + " en este nivel"; },
+        reto: "He resuelto " + ok + (ok === 1 ? " operación" : " operaciones") + " en 60 segundos (nivel " + ["", "fácil", "normal", "difícil"][lvl] + ")." }));
       result.hidden = false;
       startBtn.hidden = false; startBtn.textContent = "Repetir";
     }
@@ -530,6 +578,134 @@
       if (!b || running) return;
       segSelect(seg, b); lvl = +b.getAttribute("data-level");
     });
+    startBtn.addEventListener("click", start);
+  }
+
+  /* ---------- Go/No-Go ---------- */
+  function gonogo(root) {
+    var RITMO = { normal: { ver: 700, plazo: 1000 }, rapido: { ver: 450, plazo: 700 } };
+    var TOTAL = 40, NOGO = 10, modo = "normal", lista = [], idx = 0, t0 = 0, activo = false, abierto = false, respondido = false, timers = [], datos;
+    var pad = $(root, "pad"), fig = $(root, "fig"), txt = $(root, "txt"), meta = $(root, "meta"), result = $(root, "result"), startBtn = $(root, "start"), seg = root.querySelector(".seg");
+    function luego(f, ms) { timers.push(setTimeout(f, ms)); }
+    function build() {
+      // 10 «no» repartidos entre 40, nunca en las 3 primeras ni más de dos seguidos.
+      var l;
+      do {
+        l = shuffle(Array.apply(null, Array(TOTAL)).map(function (_, i) { return i < NOGO ? "no" : "go"; }));
+      } while (l.slice(0, 3).indexOf("no") >= 0 || /nonono/.test(l.join("")));
+      return l;
+    }
+    function estado(e) { fig.setAttribute("data-fig", e); }
+    function siguiente() {
+      if (idx >= TOTAL) return finish();
+      estado(""); meta.textContent = (idx + 1) + " de " + TOTAL;
+      luego(function () {
+        respondido = false; abierto = true; estado(lista[idx]); t0 = performance.now();
+        luego(function () { if (!respondido) estado(""); }, RITMO[modo].ver);
+        luego(cerrar, RITMO[modo].plazo);
+      }, 350 + Math.random() * 350);
+    }
+    function cerrar() {
+      abierto = false;
+      if (!respondido) { if (lista[idx] === "go") datos.omis++; else datos.frenos++; }
+      idx++; siguiente();
+    }
+    function responder() {
+      if (!activo || !abierto || respondido) return;
+      respondido = true;
+      if (lista[idx] === "go") { datos.aciertos++; datos.rt.push(performance.now() - t0); estado("bien"); }
+      else { datos.falsas++; estado("mal"); }
+      luego(function () { if (respondido) estado(""); }, 160);
+    }
+    function start() {
+      timers.forEach(clearTimeout); timers = [];
+      lista = build(); idx = 0; datos = { aciertos: 0, omis: 0, falsas: 0, frenos: 0, rt: [] };
+      activo = true; result.hidden = true; startBtn.hidden = true; txt.hidden = true; fig.hidden = false;
+      seg.querySelectorAll("button").forEach(function (b) { b.disabled = true; });
+      pad.classList.add("on"); luego(siguiente, 600);
+    }
+    function finish() {
+      activo = false; pad.classList.remove("on"); estado("");
+      seg.querySelectorAll("button").forEach(function (b) { b.disabled = false; });
+      var bien = datos.aciertos + datos.frenos, pct = Math.round(100 * bien / TOTAL);
+      var media = datos.rt.length ? Math.round(datos.rt.reduce(function (a, b) { return a + b; }, 0) / datos.rt.length) : 0;
+      meta.textContent = "Resultado"; txt.hidden = false; fig.hidden = true; txt.classList.add("grande"); txt.textContent = pct + " % de aciertos";
+      var msg = datos.omis > 8 ? "Se te han pasado bastantes círculos. Toca cada círculo en cuanto lo veas: si vas despacio, no hay nada que frenar."
+        : datos.falsas === 0 ? "No se te ha escapado ningún cuadrado. Prueba el ritmo rápido."
+        : datos.falsas <= 3 ? "Se te han escapado " + (datos.falsas === 1 ? "un cuadrado" : datos.falsas + " cuadrados") + ". Es lo habitual: el dedo se acostumbra a tocar y cuesta pararlo."
+        : "Se te han escapado " + datos.falsas + " cuadrados. Afloja un poco el ritmo y busca el equilibrio entre rapidez y freno.";
+      result.innerHTML = "<p>" + msg + '</p><div class="stat-row">' + stat("Cuadrados que se escaparon", datos.falsas + " de " + NOGO) + stat("Círculos sin tocar", datos.omis + " de " + (TOTAL - NOGO)) + stat("Tiempo medio", media ? media + " ms" : "—") + "</div>";
+      result.appendChild(cierre(root, { test: "gonogo", clave: "gonogo-" + modo, valor: pct, texto: function (v) { return v + " % de aciertos a este ritmo"; },
+        reto: "He conseguido un " + pct + " % de aciertos en el test Go/No-Go." }));
+      result.hidden = false; startBtn.hidden = false; startBtn.textContent = "Repetir";
+    }
+    pad.addEventListener("pointerdown", function (e) {
+      if (e.button > 0) return;
+      if (!activo) { if (!startBtn.hidden && result.hidden) start(); return; } // antes de la primera partida, tocar también empieza
+      e.preventDefault(); responder();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (activo && (e.code === "Space" || e.key === " ")) { e.preventDefault(); if (!e.repeat) responder(); }
+    });
+    seg.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-ritmo]"); if (!b || activo) return;
+      segSelect(seg, b); modo = b.getAttribute("data-ritmo");
+    });
+    startBtn.addEventListener("click", start);
+  }
+
+  /* ---------- Memoria de números (amplitud de dígitos) ---------- */
+  function digitos(root) {
+    var modo = "orden", largo = 3, fallos = 0, mejor = 0, serie = [], activo = false, timer = null;
+    var big = $(root, "big"), meta = $(root, "meta"), ask = $(root, "ask"), stage = $(root, "stage"), answer = $(root, "answer"), input = $(root, "input"), check = $(root, "check"), result = $(root, "result"), startBtn = $(root, "start"), seg = root.querySelector(".seg");
+    var ASK = { orden: "Mira los números, que salen de uno en uno, y escríbelos en el mismo orden.", reves: "Mira los números, que salen de uno en uno, y escríbelos al revés: del último al primero." };
+    function nueva() {
+      serie = [];
+      while (serie.length < largo) { var d = rnd(0, 9); if (d !== serie[serie.length - 1]) serie.push(d); }
+    }
+    function ronda() {
+      nueva(); answer.hidden = true; stage.hidden = false; result.hidden = true;
+      meta.textContent = largo + " cifras"; big.textContent = "…";
+      var i = 0;
+      timer = setTimeout(function paso() {
+        if (i >= serie.length) { big.textContent = ""; preguntar(); return; }
+        big.textContent = serie[i]; i++;
+        timer = setTimeout(function () { big.textContent = ""; timer = setTimeout(paso, 220); }, 780);
+      }, 800);
+    }
+    function preguntar() { stage.hidden = true; answer.hidden = false; input.value = ""; input.disabled = false; input.focus(); }
+    function comprobar() {
+      if (!activo || answer.hidden) return;
+      var dado = input.value.replace(/\D/g, ""); if (!dado) { input.focus(); return; }
+      var bien = (modo === "orden" ? serie : serie.slice().reverse()).join("");
+      input.disabled = true; answer.hidden = true; stage.hidden = false;
+      if (dado === bien) { flash(root, true); mejor = Math.max(mejor, largo); largo++; fallos = 0; big.textContent = "✓"; }
+      else { flash(root, false); fallos++; big.textContent = "Era " + bien; }
+      if (fallos >= 2 || largo > 14) { timer = setTimeout(finish, 1500); return; }
+      if (fallos === 1) meta.textContent = "Un fallo. Otra de " + largo;
+      timer = setTimeout(ronda, dado === bien ? 700 : 1700);
+    }
+    function start() {
+      clearTimeout(timer); largo = 3; fallos = 0; mejor = 0; activo = true; startBtn.hidden = true;
+      seg.querySelectorAll("button").forEach(function (b) { b.disabled = true; });
+      ronda();
+    }
+    function finish() {
+      activo = false; seg.querySelectorAll("button").forEach(function (b) { b.disabled = false; });
+      meta.textContent = "Resultado"; big.textContent = mejor + " cifras"; stage.hidden = false; answer.hidden = true;
+      var msg = modo === "reves" ? "Al revés suelen salir menos cifras que en orden, porque además de guardarlas tienes que darles la vuelta."
+        : mejor >= 7 ? "Por encima de la media de los estudios con adultos, que ronda las 5 cifras. Seguramente las estás agrupando." : mejor >= 4 ? "Dentro de lo habitual: en los estudios con adultos, la media ronda las 5 cifras. Prueba a agruparlas de tres en tres." : "Repítelo con calma y agrupa las cifras de dos en dos. Un despiste cambia mucho el resultado.";
+      result.innerHTML = "<p>" + msg + '</p><div class="stat-row">' + stat("Serie más larga", mejor + " cifras") + stat("Modo", modo === "orden" ? "En orden" : "Al revés") + "</div>";
+      result.appendChild(cierre(root, { test: "digitos", clave: "digitos-" + modo, valor: mejor, texto: function (v) { return v + " cifras " + (modo === "orden" ? "en orden" : "al revés"); },
+        reto: "He recordado " + mejor + " cifras " + (modo === "orden" ? "seguidas" : "al revés") + " en el test de memoria a corto plazo." }));
+      result.hidden = false; startBtn.hidden = false; startBtn.textContent = "Repetir";
+    }
+    seg.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-modo]"); if (!b || activo) return;
+      segSelect(seg, b); modo = b.getAttribute("data-modo"); ask.textContent = ASK[modo];
+    });
+    check.addEventListener("click", comprobar);
+    input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); comprobar(); } });
     startBtn.addEventListener("click", start);
   }
 
@@ -589,6 +765,9 @@
         meta.textContent = "Resultado";
         result.innerHTML = "<p>" + (ok >= 8 ? "Excelente. Las series difíciles son las que más se repiten en los psicotécnicos: sigue practicándolas." : ok >= 5 ? "Buen resultado. Repasa los tipos de serie de abajo y vuelve a intentarlo." : "Las series se aprenden reconociendo patrones. Lee los tipos de abajo y repite: verás cómo mejoras rápido.") + "</p>" +
           '<div class="stat-row">' + stat("Aciertos", ok + " de " + list.length) + "</div>";
+        var de = list.length;
+        result.appendChild(cierre(root, { test: "series", clave: "series", valor: ok, texto: function (v) { return v + " de " + de; },
+          reto: "He resuelto " + ok + " de " + de + " series numéricas." }));
         result.hidden = false; startBtn.hidden = false; startBtn.textContent = "Otras 10 series";
       }
     }
@@ -1048,7 +1227,7 @@
   }
 
   var DEMOS = { stroop: stroop, nback: nback, palabras: palabras, pomodoro: pomodoro, respiracion: respiracion,
-    reaccion: reaccion, memoria: memoria, agilidad: agilidad, series: series,
+    reaccion: reaccion, memoria: memoria, agilidad: agilidad, series: series, gonogo: gonogo, digitos: digitos,
     recordar: recordar, parejas: parejas, numeros: numeros, preguntas: preguntas, sudoku: sudoku, sudoku9: sudoku9, rotacion: rotacion };
   document.querySelectorAll("[data-demo]").forEach(function (el) {
     var fn = DEMOS[el.getAttribute("data-demo")];

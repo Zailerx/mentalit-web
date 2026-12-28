@@ -7,6 +7,7 @@ Web estática con portada, índice de guías y guías con ejercicios jugables. N
 - `public/`: la web terminada. **Esto es lo que se sube.**
 - `contenido/guias/`: una guía por archivo `.md`.
 - `contenido/herramientas/`: los tests online (misma cabecera que las guías, más `orden`).
+- `static/fichas/`: los cuadernos en PDF. Los genera `fichas.py` (con sus soluciones) y se listan en `FICHAS`, dentro de `build.py`.
 - `contenido/ctas.json`: los textos de las llamadas a descargar la app.
 - `plantillas/`: el diseño de las páginas.
 - `static/`: estilos, scripts, fuentes e imágenes.
@@ -36,9 +37,27 @@ y abre http://localhost:8000.
 1. Crea `contenido/guias/mi-guia.md` copiando la cabecera de otra guía.
 2. Escribe el texto en Markdown. Puedes usar:
    - `{{cta memoria}}`, `{{cta foco}}`, `{{cta meditacion}}`, `{{cta stroop}}`, `{{cta nback}}`, `{{cta calculo}}`, `{{cta logica}}`, `{{cta atencion}}`, `{{cta general}}` para una llamada a la app.
-   - `{{demo stroop}}`, `{{demo nback}}`, `{{demo palabras}}`, `{{demo pomodoro}}`, `{{demo respiracion}}`, `{{demo reaccion}}`, `{{demo memoria}}`, `{{demo agilidad}}`, `{{demo series}}`, `{{demo sudoku9}}` (sudoku 9×9 con niveles, se genera en el navegador) para un ejercicio jugable.
+   - `{{demo stroop}}`, `{{demo nback}}`, `{{demo palabras}}`, `{{demo pomodoro}}`, `{{demo respiracion}}`, `{{demo reaccion}}`, `{{demo memoria}}`, `{{demo agilidad}}`, `{{demo series}}`, `{{demo gonogo}}` (test Go/No-Go), `{{demo digitos}}` (memoria de números, en orden y al revés), `{{demo sudoku9}}` (sudoku 9×9 con niveles, se genera en el navegador) para un ejercicio jugable.
+   - `{{pdf mayores}}`, `{{pdf ninos}}`, `{{pdf sudokus}}` para enlazar un cuaderno en PDF.
    - Enlaces a otras guías con `../slug-de-la-guia/` y a herramientas con `../../herramientas/slug/`.
 3. Ejecuta `python build.py`. La portada, el índice y el sitemap se actualizan solos.
+
+## Fechas
+
+- `fecha:` es el día en que se publicó. No se cambia.
+- `actualizado:` es el día de la última mejora de verdad (ejercicios, datos o apartados nuevos). Es la fecha que se ve en la página y en el sitemap. **Al mejorar una guía, ponla al día.** Para una errata o un enlace suelto no se toca.
+
+## Páginas de test
+
+Si la cabecera lleva `corta:` (una frase con las instrucciones), la página pone el juego lo primero: sale la frase corta, luego el `{{demo …}}` (que debe ser lo primero del texto) y debajo la `entradilla` completa. La usan todas las herramientas, el Go/No-Go, el Stroop y el N-back.
+
+Al terminar un test se guarda el récord en el navegador de la persona (`localStorage`, no se envía a ningún sitio) y salen «Compartir resultado», el siguiente test y el enlace a la app. Está en `cierre()` y `SIGUIENTE`, en `static/assets/site.js`.
+
+Las guías que son sobre todo un test se listan en `INTERACTIVAS` (`build.py`) y salen también en Herramientas. `DESTACADAS` son las guías de la portada.
+
+## Medir las descargas
+
+Los botones llevan `/app/?de=web-inicio`, `web-tests` o `web-guias` según la página. En App Store Connect salen como campañas (Analíticas → Fuentes → Campañas) y en Google Play como campaña de la fuente `web`. Son solo tres grupos porque Apple no enseña las campañas con menos de 5 descargas.
 
 ## Ejercicios interactivos dentro de las guías
 

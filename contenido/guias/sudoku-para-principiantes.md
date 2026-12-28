@@ -4,6 +4,7 @@ seo_titulo: Sudoku para principiantes: cómo resolverlo paso a paso
 descripcion: Sudoku para principiantes: cómo se hace paso a paso, 4 técnicas con ejercicios y 4 sudokus de 4×4 y 6×6 para resolver aquí, con pistas.
 entradilla: Para empezar con el sudoku solo necesitas una regla (ningún número se repite en su fila, su columna ni su bloque) y un método: descartar, nunca adivinar. Si eres principiante, empieza por cuadrículas de 4×4 y 6×6 y pasa al 9×9 cuando te salgan solas. Abajo tienes un sudoku resuelto paso a paso contigo, las 4 técnicas básicas con ejercicios, cuatro sudokus para resolver aquí y cómo crear uno tú.
 fecha: 2026-10-30
+actualizado: 2026-12-11
 categoria: Lógica
 relacionadas: juegos-mentales-para-adultos, ejercicios-atencion-concentracion-adultos, memoria-a-corto-plazo-ejercicios
 fuentes:
@@ -326,4 +327,6 @@ Es un buen ejercicio de lógica y atención, pero no hay pruebas de que mejore l
 
 ### ¿Dónde puedo seguir practicando?
 
-En el iPhone o el iPad, Mentalit incluye sudoku entre sus más de 40 juegos, con seis niveles de dificultad, de Suave a Extremo, y un entrenamiento diario de cuatro juegos.
+Aquí mismo, en el [sudoku fácil online](../../herramientas/sudoku-facil/), que crea sudokus de 9×9 sin fin. Si prefieres el papel, tienes [12 sudokus fáciles en PDF](../../fichas/). Y si lo que te gusta es deducir, prueba los [problemas de lógica con tabla](../problemas-de-logica-con-tabla/).
+
+En el móvil, Mentalit incluye sudoku entre sus más de 40 juegos, con seis niveles de dificultad, de Suave a Extremo, y un entrenamiento diario de cuatro juegos.

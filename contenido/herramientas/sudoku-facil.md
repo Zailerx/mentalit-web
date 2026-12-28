@@ -3,6 +3,8 @@ titulo: Sudoku fácil online gratis
 seo_titulo: Sudoku fácil online gratis: muy fácil, fácil y para imprimir
 descripcion: Juega al sudoku fácil online, gratis y sin registro: sudokus de 9×9 muy fáciles, fáciles y de nivel medio, con pistas y para imprimir.
 entradilla: Sudokus de 9×9 nuevos cada vez que pulsas, en tres niveles: muy fácil, fácil y medio. Toca una casilla, elige el número y, si te atascas, pide una pista. También puedes imprimir el que tengas en pantalla.
+corta: Toca una casilla y elige el número. Tienes tres niveles y pistas.
+actualizado: 2026-12-28
 fecha: 2026-12-03
 categoria: Lógica
 orden: 5
@@ -46,7 +48,11 @@ Si nunca has terminado un sudoku, en la guía de [sudoku para principiantes](../
 
 ## Sudoku fácil para imprimir
 
-Pulsa **Imprimir** debajo de la cuadrícula y se imprimirá solo el sudoku que tengas en pantalla, en tamaño grande, sin el resto de la página. Para imprimir varios, pulsa **Nuevo sudoku** e imprime otra vez. Si usas el móvil, el botón abre el menú de impresión del navegador, desde donde también puedes guardarlo como PDF.
+Si quieres varios de una vez, tienes un cuaderno de 12 sudokus: cuatro muy fáciles, cuatro fáciles y cuatro de nivel medio, dos por página, con números grandes y las soluciones al final.
+
+{{pdf sudokus}}
+
+¿Prefieres uno distinto cada vez? Pulsa **Imprimir** debajo de la cuadrícula y se imprimirá solo el sudoku que tengas en pantalla, en tamaño grande, sin el resto de la página. Para imprimir varios, pulsa **Nuevo sudoku** e imprime otra vez. Si usas el móvil, el botón abre el menú de impresión del navegador, desde donde también puedes guardarlo como PDF.
 
 Consejo para el papel: escribe a lápiz los números de los que no estés seguro, o anota en pequeño los posibles en la esquina de la casilla.
 

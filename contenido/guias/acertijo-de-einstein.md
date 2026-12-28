@@ -4,6 +4,7 @@ seo_titulo: Acertijo de Einstein (5 casas): resuélvelo con pistas y solución
 descripcion: Resuelve aquí el acertijo de Einstein de las 5 casas: tabla, ayudas por pasos y solución oculta. Con un método y 3 variantes, una para niños.
 entradilla: El acertijo de Einstein se resuelve con una tabla de cinco casas: colocas primero las pistas de posición fija y después vas descartando hasta saber quién tiene el pez. Abajo tienes el enunciado con sus 15 pistas, ayudas que abres solo si te atascas, la solución explicada, un método que sirve para cualquier acertijo de este tipo y tres variantes de menos a más: tres casas para niños, cuatro amigos y cinco tiendas.
 fecha: 2026-12-21
+actualizado: 2026-12-26
 categoria: Lógica
 relacionadas: problemas-de-logica-con-tabla, ejercicios-de-logica-para-adultos, juegos-mentales-para-adultos
 fuentes:

@@ -4,9 +4,11 @@ seo_titulo: Memoria a corto plazo: ejemplos, test y 10 ejercicios
 descripcion: Memoria a corto plazo: ejemplos del día a día, un test de dígitos para medir la tuya y 10 ejercicios con solución para entrenarla aquí mismo.
 entradilla: La memoria a corto plazo es la que retiene unos pocos datos, unos cuatro bloques, durante segundos, como el número que marcas o el nombre que te acaban de decir. Se aprovecha mejor agrupando, repitiendo y dando sentido. Abajo tienes ejemplos para reconocerla, un test de dígitos para medir la tuya y 10 ejercicios con soluciones, con versión para mayores y una rutina de 10 minutos.
 fecha: 2026-10-25
+actualizado: 2026-12-23
 categoria: Memoria
 relacionadas: n-back, ejercicios-para-la-memoria-adultos, juegos-mentales-para-adultos
 fuentes:
+  - Sebastián, M. V. y Mediavilla, R. (2015). Verbal forward digit span in Spanish population. Psicothema | https://www.psicothema.com/pdf/4240.pdf
   - Miller (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review | https://www.mpi.nl/publications/item2364276/magical-number-seven-plus-or-minus-two-some-limits-our-capacity-processing
   - Cowan (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. Behavioral and Brain Sciences | https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/magical-number-4-in-shortterm-memory-a-reconsideration-of-mental-storage-capacity/44023F1147D4A1D44BDC0AD226838496
   - Simply Psychology. Short-Term Memory in Psychology (resume el experimento de Peterson y Peterson, 1959) | https://www.simplypsychology.org/short-term-memory.html
@@ -51,7 +53,7 @@ De ahí salen los tres trucos que vas a practicar: **agrupar** para que quepa m�
 
 ## Cómo evaluar tu memoria a corto plazo
 
-Antes de entrenar, comprueba cuántos dígitos retienes. Pulsa Empezar y escribe cada serie. La más larga que aciertes es tu amplitud de dígitos; en adultos suele rondar entre cinco y nueve.
+Antes de entrenar, comprueba cuántos dígitos retienes. Pulsa Empezar y escribe cada serie. La más larga que aciertes es tu amplitud de dígitos. En un estudio con 987 españoles de 35 a 90 años, la media bajaba de 5,6 cifras entre los más jóvenes a 4,3 entre los mayores. Si quieres series distintas cada vez, usa el [test de memoria a corto plazo](../../herramientas/test-memoria-a-corto-plazo/), que también trae la tabla por edades.
 
 :::ejercicio 3 minutos
 
@@ -68,7 +70,7 @@ Verás los números de uno en uno. No los escribas mientras salen: solo míralos
 2 9 4 7 1 8 3 6
 :::
 
-Apunta la serie más larga que hayas acertado. Repite la prueba dentro de un mes con series nuevas.
+Apunta la serie más larga que hayas acertado. Repite la prueba dentro de un mes con el [test con series nuevas](../../herramientas/test-memoria-a-corto-plazo/).
 
 :::
 

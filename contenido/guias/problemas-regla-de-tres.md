@@ -4,6 +4,7 @@ seo_titulo: Problemas con la regla de tres: 30 resueltos para practicar
 descripcion: Problemas con la regla de tres simple (directa e inversa) y compuesta: método en 3 pasos y 30 ejercicios para resolver aquí, con solución paso a paso.
 entradilla: Para resolver problemas con la regla de tres, coloca los datos en dos columnas, decide si la proporción es directa (si una magnitud sube, la otra también) o inversa (si una sube, la otra baja) y calcula cuánto corresponde a una unidad. Abajo tienes ese método con ejemplos resueltos y 30 problemas para hacer aquí mismo, de simples a compuestos, con la solución oculta.
 fecha: 2026-11-25
+actualizado: 2026-12-07
 categoria: Cálculo mental
 relacionadas: psicotecnicos-aptitud-numerica, calcular-porcentajes-de-cabeza, ejercicios-de-logica-para-adultos
 fuentes:

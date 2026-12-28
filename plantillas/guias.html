@@ -12,17 +12,24 @@
     </div>
     {{ ico.arte(u) }}
   </div>
+  <ul class="temas" aria-label="Temas">
+    {% for t in temas %}<li><a href="#{{ t.id }}">{{ t.nombre }}</a></li>{% endfor %}
+  </ul>
+  {% for t in temas %}
+  <section class="tema" aria-labelledby="{{ t.id }}">
+  <h2 id="{{ t.id }}">{{ ico.icono(t.nombre) }}{{ t.nombre }}</h2>
   <ul class="guide-list">
-    {% for g in guides %}
+    {% for g in t.guias %}
     <li>
       <a href="{{ u(g.path) }}">
-        <span class="guide-cat">{{ ico.icono(g.categoria) }}{{ g.categoria }}</span>
         <span class="guide-title">{{ g.titulo }}</span>
         <span class="guide-desc">{{ g.descripcion }}</span>
       </a>
     </li>
     {% endfor %}
   </ul>
+  </section>
+  {% endfor %}
 </section>
 {% with cta=ctas.general, inline=false %}{% include "_cta.html" %}{% endwith %}
 {% endblock %}

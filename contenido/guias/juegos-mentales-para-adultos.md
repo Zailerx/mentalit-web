@@ -4,6 +4,7 @@ seo_titulo: Juegos mentales para adultos gratis: 14 con respuesta
 descripcion: 14 juegos mentales para adultos gratis y con respuesta: acertijos de lógica, series, cálculo, palabras y memoria para jugar aquí y comprobar al momento.
 entradilla: Los juegos mentales para adultos son acertijos de lógica, números, palabras y memoria que se resuelven solo pensando, sin material. Abajo tienes 14 gratis para jugar aquí mismo, con la respuesta oculta para que la compruebes al terminar.
 fecha: 2026-10-24
+actualizado: 2026-12-12
 categoria: Lógica
 relacionadas: ejercicios-para-la-memoria-adultos, test-de-stroop, n-back
 fuentes:

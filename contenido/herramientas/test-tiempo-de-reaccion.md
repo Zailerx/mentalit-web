@@ -3,6 +3,8 @@ titulo: Test de tiempo de reacción online
 seo_titulo: Test de tiempo de reacción online: mide tus reflejos en ms
 descripcion: Mide tu tiempo de reacción en milisegundos con 5 intentos. Gratis y sin registro. Te explicamos qué resultado es normal y de qué depende.
 entradilla: Toca en cuanto el recuadro se ponga verde. Son cinco intentos y al final verás tu media en milisegundos. Debajo te explicamos qué resultado es normal y por qué cambia de un día a otro.
+corta: Toca en cuanto el recuadro se ponga verde. Son cinco intentos.
+actualizado: 2026-12-28
 fecha: 2026-10-22
 categoria: Atención
 orden: 1

@@ -4,6 +4,7 @@ seo_titulo: Cómo concentrarse para estudiar: 10 pasos y 7 ejercicios
 descripcion: Cómo concentrarse para estudiar y no distraerse: arranque de 5 minutos, 10 pasos y 7 ejercicios para hacer aquí, con test de atención y plan de sesión.
 entradilla: Para concentrarte al estudiar, saca el móvil de la habitación, decide una tarea concreta que puedas terminar, trabaja en bloques de 25 a 50 minutos con descansos sin pantallas y estudia de forma activa, intentando recordar sin mirar. Abajo tienes un test rápido de atención, un arranque de 5 minutos, los 10 pasos explicados y 7 ejercicios para practicar aquí mismo.
 fecha: 2026-10-22
+actualizado: 2026-12-13
 categoria: Concentración
 relacionadas: tecnica-pomodoro, meditar-para-principiantes, ejercicios-para-la-memoria-adultos
 fuentes:

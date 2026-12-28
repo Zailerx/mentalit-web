@@ -40,10 +40,11 @@
   }
   function playReferrer() {
     if (!source) return '';
-    // Los botones de la propia web llegan con ?de=web; los de las bios, con ?de=tiktok, etc.
-    var medium = source === 'web' ? 'website' : 'bio';
-    var campaign = source === 'web' ? 'web' : 'link_bio';
-    return encodeURIComponent('utm_source=' + source + '&utm_medium=' + medium + '&utm_campaign=' + campaign);
+    // Los botones de la propia web llegan con ?de=web-inicio, web-tests o web-guias; los de las bios, con ?de=tiktok, etc.
+    var propia = source === 'web' || source.indexOf('web-') === 0;
+    var medium = propia ? 'website' : 'bio';
+    var campaign = propia ? source : 'link_bio';
+    return encodeURIComponent('utm_source=' + (propia ? 'web' : source) + '&utm_medium=' + medium + '&utm_campaign=' + campaign);
   }
   function playUrl() {
     var r = playReferrer();

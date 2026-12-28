@@ -168,7 +168,7 @@ Tienes más ideas para el entorno de estudio en [cómo mejorar la concentración
 
 ## Preguntas frecuentes
 
-**¿Cuántos pomodoros al día debería hacer un opositor?** Depende de tu situación: no es lo mismo opositar a jornada completa que compaginarlo con un trabajo. Empieza con un número que puedas cumplir toda la semana y ajústalo con tu hoja de registro.
+**¿Cuántos pomodoros al día debería hacer un opositor?** Depende de tu situación: no es lo mismo opositar a jornada completa que compaginarlo con un trabajo. Empieza con un número que puedas cumplir toda la semana y ajústalo con tu hoja de registro. Para saber de dónde partes, mide [cuánto tiempo puedes concentrarte](../cuanto-tiempo-puede-concentrarse/).
 
 **¿Qué hago si en mitad de un pomodoro me surge una duda del temario?** Apúntala y sigue. Resuélvelas todas juntas en un pomodoro de dudas o en el de corrección.
 

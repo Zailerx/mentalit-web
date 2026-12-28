@@ -1,9 +1,11 @@
 ---
-titulo: Test Go/No-Go: hazlo en papel, puntúate y practica con 8 ejercicios
-seo_titulo: Test Go/No-Go: qué evalúa, cómo hacerlo y 8 ejercicios
-descripcion: Haz el test Go/No-Go en 2 minutos, descubre qué evalúa, puntúa tus falsas alarmas y practica con 8 ejercicios y una versión para niños.
-entradilla: El test Go/No-Go evalúa el control inhibitorio, es decir, tu capacidad para frenar una respuesta que ya tenías preparada: respondes deprisa a casi todos los estímulos y te quedas quieto ante uno concreto y poco frecuente. Abajo puedes hacer una versión de 2 minutos, puntuarte y practicar con 8 ejercicios con solución y una versión para niños.
+titulo: Test Go/No-Go online: hazlo aquí y practica con 8 ejercicios
+seo_titulo: Test Go/No-Go online gratis: qué evalúa y 8 ejercicios
+descripcion: Haz el test Go/No-Go online en un minuto y mira tus falsas alarmas y tu tiempo. Te explicamos qué evalúa, con 8 ejercicios y versión en papel y para niños.
+entradilla: El test Go/No-Go evalúa el control inhibitorio, es decir, tu capacidad para frenar una respuesta que ya tenías preparada: respondes deprisa a casi todos los estímulos y te quedas quieto ante uno concreto y poco frecuente. Aquí tienes el test para hacerlo en pantalla, una versión en papel, 8 ejercicios con solución y otra para niños.
 fecha: 2026-11-08
+actualizado: 2026-12-28
+corta: Toca con cada círculo y quédate quieto con el cuadrado. Dura un minuto.
 categoria: Atención
 relacionadas: test-de-stroop, ejercicios-atencion-concentracion-adultos, n-back
 fuentes:
@@ -12,7 +14,9 @@ fuentes:
   - Robertson, I. H. y otros (1997). 'Oops!': Performance correlates of everyday attentional failures in traumatic brain injured and normal subjects. Neuropsychologia | https://www.mrc-cbu.cam.ac.uk/bibliography/articles/3518/
 ---
 
-Imagina que tienes que tocar la pantalla con cada círculo lleno y no tocarla con los vacíos. Los llenos salen casi siempre, así que el dedo se acostumbra a ir solo, y cuando sale el vacío hay que frenarlo a tiempo. Eso es una tarea Go/No-Go: «go» significa responder y «no-go», no hacerlo.
+{{demo gonogo}}
+
+Los círculos salen tres de cada cuatro veces, así que el dedo se acostumbra a ir solo, y cuando sale el cuadrado hay que frenarlo a tiempo. Eso es una tarea Go/No-Go: «go» significa responder y «no-go», no hacerlo.
 
 ## Cómo funciona el test Go/No-Go
 
@@ -34,6 +38,8 @@ El Go/No-Go evalúa el **control inhibitorio**, una de las funciones ejecutivas 
 Si vas muy rápido, cometerás más falsas alarmas; si vas muy despacio, el test pierde la gracia. Busca tu equilibrio y mira cómo cambia con la práctica o el cansancio.
 
 En el test de señal de stop, parecido, la orden de parar llega cuando ya has empezado a responder. Littman y Takács compararon ambos y vieron que no miden exactamente lo mismo.
+
+**Un ejemplo con el test de arriba:** 28 círculos tocados de 30 y 3 cuadrados que se te escapan de 10 son dos omisiones, tres falsas alarmas y 35 respuestas correctas de 40, un 88 %. Si repites en «Rápido» y suben las falsas alarmas, has encontrado tu límite.
 
 Las versiones de esta página son para practicar y no sirven para diagnosticar nada. Si te preocupa tu impulsividad o la de un familiar, consúltalo con un profesional.
 
@@ -236,14 +242,17 @@ Hay 20 animales y **4 gatos**, así que tocaban **16 palmadas**. El último gato
 
 :::
 
+{{pdf ninos}}
+
 Tienes más juegos de este tipo, ordenados por edades, en [ejercicios de concentración para niños](../ejercicios-concentracion-ninos/). Como con los adultos, estos juegos son para practicar: si te preocupa la impulsividad o la atención de tu hijo, habla con su pediatra o con un profesional.
 
 ## ¿Se puede hacer el test Go/No-Go online o en PDF?
 
 Sí, de varias formas:
 
+- **Online:** el test de arriba dura un minuto, enseña 40 figuras y mide tus falsas alarmas, tus omisiones y tu tiempo medio.
 - **En papel:** el test y los ejercicios de esta página se pueden imprimir desde el navegador (Imprimir → Guardar como PDF) para hacerlos sin pantalla o en clase.
-- **En pantalla:** la versión de laboratorio presenta los estímulos de uno en uno en un ordenador y registra el tiempo de cada respuesta; esas versiones estandarizadas las interpreta un profesional. Si quieres medir solo la rapidez de tu respuesta, prueba el [test de tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/).
+- **En una consulta o un laboratorio:** se usan versiones estandarizadas, que interpreta un profesional. Si quieres medir solo la rapidez de tu respuesta, prueba el [test de tiempo de reacción](../../herramientas/test-tiempo-de-reaccion/).
 - **En el móvil:** en la app Mentalit hay un juego Go / No-Go en el que solo puedes tocar el círculo lleno, con seis niveles de dificultad.
 
 ## Rutina de 5 minutos para una semana
@@ -275,4 +284,4 @@ Practicarlo te hará mejor en la tarea y en otras muy parecidas. Que eso cambie 
 
 ### ¿Qué es un buen resultado en el test Go/No-Go?
 
-No hay una cifra universal: la velocidad, la proporción de no-go y el dispositivo cambian mucho los números. Repite el test en papel de arriba cada dos semanas y fíjate sobre todo en si bajan tus falsas alarmas sin ir más despacio.
+No hay una cifra universal: la velocidad, la proporción de no-go y el dispositivo cambian mucho los números. Repite el test de arriba cada dos semanas, siempre en el mismo dispositivo, y fíjate sobre todo en si bajan tus falsas alarmas sin ir más despacio.

@@ -74,6 +74,8 @@ Si trabajas en casa, en [cómo concentrarse trabajando desde casa](../concentrar
 
 ## Preguntas frecuentes
 
+**¿Por qué 25 minutos?** Es una cifra cómoda, no una ley. Si quieres saber cuánto aguantas tú, mídelo en [cuánto tiempo puede concentrarse una persona](../cuanto-tiempo-puede-concentrarse/) y ajusta los bloques.
+
 **¿Sirve para niños?** Sí, con bloques más cortos. Para niños de primaria, 10 o 15 minutos de trabajo y 5 de descanso suelen funcionar mejor.
 
 **¿Qué hago si termino la tarea antes de que suene?** Usa el tiempo que queda para repasar lo que has hecho o mejorarlo. No empieces otra tarea a mitad de pomodoro.

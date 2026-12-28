@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% import "_iconos.html" as ico %}
+{% block title %}Fichas para imprimir en PDF: memoria, atención y sudokus{% endblock %}
+{% block description %}Fichas gratis en PDF para imprimir: memoria para personas mayores, atención y memoria para niños de primaria y 12 sudokus fáciles. Con soluciones.{% endblock %}
+{% block schema %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"Inicio","item":"{{ site }}/"},
+ {"@type":"ListItem","position":2,"name":"Fichas para imprimir","item":"{{ canonical }}"}]}
+</script>
+{% endblock %}
+{% block main %}
+<section class="wrap section guides-index">
+  <nav class="crumbs" aria-label="Ruta"><a href="{{ u('') }}">Inicio</a><span aria-hidden="true">/</span><span>Fichas para imprimir</span></nav>
+  <h1>Fichas de memoria y atención para imprimir</h1>
+  <p class="lead">Tres cuadernos en PDF, gratis y sin registro, para clase, para casa o para una residencia. En tamaño A4, en blanco y negro y con las soluciones al final.</p>
+  <ul class="fichas">
+    {% for f in fichas %}
+    <li class="ficha" id="{{ f.id }}">
+      <img src="{{ u('fichas/' + f.archivo + '.webp') }}" width="380" height="538" alt="Una página de «{{ f.titulo }}»"{% if not loop.first %} loading="lazy"{% endif %}>
+      <div>
+        <h2>{{ f.titulo }}</h2>
+        <p>{{ f.texto }}</p>
+        <a class="btn btn-small" href="{{ u('fichas/' + f.archivo + '.pdf') }}">Abrir el PDF</a>
+        <p class="fine">{{ f.paginas }} páginas, {{ f.kb }} KB.{% if f.guia %} En pantalla: <a href="{{ u(f.guia[1]) }}">{{ f.guia[0] }}</a>.{% endif %}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+<section class="wrap prose">
+  <h2>¿Se pueden fotocopiar y repartir?</h2>
+  <p>Sí. Puedes imprimirlas, fotocopiarlas y repartirlas en tu clase, tu centro de día o tu asociación sin pedir permiso. Si las compartes en la web de tu centro, enlaza esta página, así tus compañeros encontrarán siempre la última versión.</p>
+  <h2>Cómo aprovecharlas en grupo</h2>
+  <ul>
+    <li><b>Con personas mayores:</b> una o dos fichas por sesión, con alguien que lea en voz alta. La de recuerdos funciona muy bien para terminar, porque da pie a conversar.</li>
+    <li><b>En primaria:</b> una ficha al empezar la mañana o después del recreo. Las palmadas y las flechas se pueden proyectar y hacer de pie, toda la clase a la vez.</li>
+    <li><b>En familia:</b> cada uno hace la suya y comparáis. Para jugar sin papel, tenéis 12 <a href="{{ u('guias/juegos-de-memoria-en-familia/') }}">juegos de memoria en familia</a>.</li>
+  </ul>
+  <p class="note">Son ejercicios para practicar, no pruebas para evaluar a nadie. Si te preocupa la memoria o la atención de alguien, habla con un profesional.</p>
+</section>
+{% with cta=ctas.general, inline=false %}{% include "_cta.html" %}{% endwith %}
+{% endblock %}

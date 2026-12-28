@@ -4,6 +4,7 @@ seo_titulo: Ejercicios de concentración para niños: 12 juegos por edades
 descripcion: 12 ejercicios de concentración para niños de 6 a 12 años: juegos para hacer aquí con solución, otros sin pantalla y una rutina de 10 minutos por edades.
 entradilla: Los ejercicios de concentración que mejor funcionan con niños son juegos cortos que piden fijarse, esperar o frenar a tiempo, y que se van haciendo un poco más difíciles. Abajo tienes 12 para niños de 6 a 12 años: siete para hacer aquí en la pantalla, con la solución oculta, cinco sin pantalla para casa o clase y una rutina de 10 minutos por edades.
 fecha: 2026-12-18
+actualizado: 2026-12-28
 categoria: Concentración
 relacionadas: juegos-de-memoria-en-familia, test-go-no-go, test-de-stroop
 fuentes:
@@ -11,6 +12,8 @@ fuentes:
   - Center on the Developing Child, Universidad de Harvard. Actividades de función ejecutiva de 7 a 12 años (PDF en español) | https://developingchild.harvard.edu/wp-content/uploads/2020/03/EF-Activities-for-7-12-yrs_SP.pdf
   - Center on the Developing Child, Universidad de Harvard. Actividades de función ejecutiva de 5 a 7 años (PDF en español) | https://developingchild.harvard.edu/wp-content/uploads/2024/12/EF-Activities-for-5-7-yrs_SP.pdf
 ---
+
+{{pdf ninos}}
 
 ## Antes de empezar: tres reglas que marcan la diferencia
 
@@ -241,4 +244,4 @@ Es normal que un niño se despiste, sobre todo en tareas largas o aburridas. Si 
 
 ### ¿Se pueden imprimir?
 
-Los ejercicios 1, 2, 3, 6 y 11 se copian en papel en un minuto. Para sudokus en papel, la herramienta de [sudoku fácil](../../herramientas/sudoku-facil/) tiene opción para imprimir.
+Sí. Hemos preparado un cuaderno con [8 fichas para imprimir en PDF](../../fichas/), distintas de los ejercicios de esta página y con las soluciones al final. Además, los ejercicios 1, 2, 3, 6 y 11 se copian en papel en un minuto, y la herramienta de [sudoku fácil](../../herramientas/sudoku-facil/) tiene opción para imprimir.

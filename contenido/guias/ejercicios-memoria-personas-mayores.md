@@ -4,6 +4,7 @@ seo_titulo: Ejercicios de memoria para personas mayores: 10 con soluciones
 descripcion: Diez ejercicios de memoria para personas mayores, con ejemplos y soluciones, para hacer en casa con papel y lápiz, y una rutina semanal de 15 minutos.
 entradilla: Los mejores ejercicios de memoria para personas mayores son cortos, variados y se parecen a la vida diaria: recordar la compra, un recado, un nombre o una cuenta. Abajo tienes 10 ejercicios con ejemplos y soluciones, una prueba de palabras para empezar y una rutina semanal de 15 minutos al día.
 fecha: 2026-10-23
+actualizado: 2026-12-28
 categoria: Memoria
 relacionadas: ejercicios-para-la-memoria-adultos, meditar-para-principiantes, test-de-stroop
 fuentes:
@@ -12,6 +13,8 @@ fuentes:
 ---
 
 Estos ejercicios están pensados para hacerlos en casa, solo o acompañado, con un papel y un lápiz. Ninguno necesita material especial. Si ayudas a un familiar, al final tienes consejos para que la práctica sea agradable y no parezca un examen.
+
+{{pdf mayores}}
 
 ## Antes de empezar: qué puedes esperar
 

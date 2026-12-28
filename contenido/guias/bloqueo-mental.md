@@ -4,6 +4,7 @@ seo_titulo: Ejercicios para eliminar bloqueos mentales: 9 para hacer aquí
 descripcion: 9 ejercicios para eliminar bloqueos mentales aquí mismo: plan de rescate de 10 minutos, acertijos, respiración y qué hacer si te quedas en blanco.
 entradilla: Los ejercicios que mejor funcionan para salir de un bloqueo mental son sencillos: vaciar en un papel lo que te ocupa la cabeza, respirar despacio, moverte unos minutos, dejar aparcado el problema y volver con un paso diminuto. Insistir a la fuerza casi nunca sirve. Abajo tienes un plan de rescate de 10 minutos y 9 ejercicios para hacer aquí mismo, incluido qué hacer si te quedas en blanco en un examen.
 fecha: 2026-11-15
+actualizado: 2026-12-04
 categoria: Concentración
 relacionadas: como-mejorar-la-concentracion-al-estudiar, dejar-de-procrastinar-al-estudiar, cuanto-tiempo-puede-concentrarse
 fuentes:

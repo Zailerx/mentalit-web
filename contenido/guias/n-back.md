@@ -4,6 +4,8 @@ seo_titulo: N-back online: qué es, cómo se juega y si mejora la memoria
 descripcion: Qué es el N-back, cómo se juega en sus niveles 1, 2 y 3, qué dice la investigación sobre el dual N-back y una versión para jugar online.
 entradilla: El N-back es uno de los ejercicios más usados en los laboratorios para estudiar la memoria de trabajo. Aquí puedes jugarlo con letras, entender por qué cuesta tanto y saber qué puedes esperar si lo practicas.
 fecha: 2026-10-22
+actualizado: 2026-12-28
+corta: Pulsa cuando la letra sea la misma que salió hace dos turnos.
 categoria: Memoria
 relacionadas: ejercicios-para-la-memoria-adultos, test-de-stroop, como-mejorar-la-concentracion-al-estudiar
 fuentes:
@@ -12,11 +14,11 @@ fuentes:
   - Melby-Lervåg, Redick y Hulme (2016). Working memory training does not improve performance on measures of intelligence or other measures of far transfer | https://pmc.ncbi.nlm.nih.gov/articles/PMC4968033/
 ---
 
+{{demo nback}}
+
 ## Juega al N-back
 
 Verás una letra cada dos segundos y medio. Pulsa **Coincide** (o la barra espaciadora) cuando la letra sea la misma que apareció **N turnos antes**. Si no coincide, no hagas nada. Empieza por 2-back; si se te hace muy difícil, baja a 1-back.
-
-{{demo nback}}
 
 ## Cómo funciona, con un ejemplo
 

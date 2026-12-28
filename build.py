@@ -15,6 +15,7 @@ import math
 import re
 import shutil
 import sys
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -41,6 +42,42 @@ LEGAL = [
      "descripcion": "Condiciones de uso de Mentalit: cuenta, suscripciones, cancelación, reembolsos y derechos aplicables.",
      "actualizado": "2026-10-05"},
 ]
+
+
+# Fichas en PDF. Los archivos los genera fichas.py en static/fichas/.
+FICHAS = [
+    {"id": "mayores", "archivo": "fichas-memoria-personas-mayores", "titulo": "Fichas de memoria para personas mayores", "paginas": 10,
+     "texto": "Ocho fichas con letra grande: la lista de la compra, refranes a medias, el intruso, cuentas sencillas, busca la letra, parejas, qué viene después y recuerdos para compartir.",
+     "guia": ("ejercicios de memoria para personas mayores", "guias/ejercicios-memoria-personas-mayores/")},
+    {"id": "ninos", "archivo": "fichas-atencion-ninos", "titulo": "Fichas de atención y memoria para niños", "paginas": 10,
+     "texto": "Ocho fichas para primaria, de 6 a 12 años: caza la b, palmadas, flechas al revés, el robot en el espejo, mensaje secreto, sudokus de 4 × 4, un laberinto y la mochila de la excursión.",
+     "guia": ("ejercicios de concentración para niños", "guias/ejercicios-concentracion-ninos/")},
+    {"id": "sudokus", "archivo": "sudokus-faciles-para-imprimir", "titulo": "12 sudokus fáciles para imprimir", "paginas": 7,
+     "texto": "Cuatro muy fáciles, cuatro fáciles y cuatro de nivel medio, dos por página y con números grandes. Todos tienen una sola solución y se resuelven sin adivinar.",
+     "guia": ("sudoku fácil online", "herramientas/sudoku-facil/")},
+]
+for _f in FICHAS:
+    _pdf = ROOT / "static" / "fichas" / (_f["archivo"] + ".pdf")
+    _f["kb"] = round(_pdf.stat().st_size / 1024)
+
+
+# Orden de los temas en el índice de guías. Un tema nuevo sale al final.
+TEMAS = ["Memoria", "Concentración", "Atención", "Lógica", "Cálculo mental", "Meditación"]
+
+# Guías que son, sobre todo, un test: salen también en Herramientas.
+INTERACTIVAS = ("test-go-no-go", "test-de-stroop", "n-back", "tecnica-pomodoro")
+
+# Guías que se enseñan en la portada (la página con más fuerza para Google).
+DESTACADAS = ("juegos-de-memoria-en-familia", "memoria-de-trabajo-ejercicios", "meditacion-para-dormir",
+              "cuanto-tiempo-puede-concentrarse", "problemas-de-logica-con-tabla", "memorizar-rapido-examen")
+
+
+def origen(path):
+    """Grupo de la página para medir descargas (campaña de App Store y Google Play).
+    Son solo tres porque Apple oculta las campañas con menos de 5 descargas."""
+    if path.startswith("herramientas/") or path in {f"guias/{s}/" for s in INTERACTIVAS}:
+        return "web-tests"
+    return "web-guias" if path.startswith(("guias/", "fichas/")) else "web-inicio"
 
 
 def fecha_larga(iso):
@@ -307,11 +344,18 @@ def render_shortcodes(html, env, depth, guia=None):
         key = m.group(1)
         data = CTAS[key]
         return env.get_template("_cta.html").render(cta=data, c=CONFIG, inline=True,
-                                                     guia=guia)
+                                                     guia=guia, origen=origen(guia["path"]))
 
     def demo(m):
         return env.get_template("_demo.html").render(demo=m.group(1), c=CONFIG)
 
+    def pdf(m):
+        f = next(x for x in FICHAS if x["id"] == m.group(1))
+        return (f'<div class="pdf-linea"><p>Para hacerlo en papel: {f["titulo"]}, {f["paginas"]} páginas en PDF con soluciones.</p>'
+                f'<a class="btn btn-small" href="../../fichas/{f["archivo"]}.pdf">Abrir el PDF</a>'
+                f'<a class="link-quiet" href="../../fichas/">Ver todas las fichas</a></div>')
+
+    html = re.sub(r"<p>\{\{pdf ([a-z]+)\}\}</p>", pdf, html)
     html = re.sub(r"<p>\{\{cta ([a-z0-9-]+)\}\}</p>", cta, html)
     html = re.sub(r"<p>\{\{demo ([a-z0-9-]+)\}\}</p>", demo, html)
     # Tablas con scroll propio en móvil
@@ -334,6 +378,12 @@ def load_guides(env, folder="guias"):
         html = restore_blocks(md.convert(body_md), blocks)
         if "{{IX" in html:
             raise ValueError(f"{f.name}: un bloque interactivo no se ha podido colocar (deja líneas en blanco alrededor)")
+        # Páginas de test: el juego va lo primero y la entradilla completa, justo debajo.
+        if meta.get("corta"):
+            html, n = re.subn(r"^(<p>\{\{demo [a-z0-9-]+\}\}</p>)",
+                              lambda m: m.group(1) + '\n<p class="tool-intro">' + esc(meta["entradilla"]) + "</p>", html.lstrip())
+            if not n:
+                raise ValueError(f"{f.name}: con 'corta', la página debe empezar por {{{{demo …}}}}")
         words = len(re.findall(r"\w+", body))
         fuentes = []
         for item in meta.get("fuentes", []):
@@ -355,6 +405,7 @@ def load_guides(env, folder="guias"):
             "fuentes": fuentes,
             "lectura": max(1, math.ceil(words / 220)),
             "orden": meta.get("orden", "9"),
+            "corta": meta.get("corta", ""),
             "body_raw": html,
         })
     guides.sort(key=lambda g: g["fecha"], reverse=True)
@@ -388,7 +439,7 @@ def main():
 
     def ctx(path, depth):
         return {"u": lambda p: page_url(p, depth), "canonical": f"{SITE}/{path}",
-                "depth": depth, "path": path}
+                "depth": depth, "path": path, "origen": origen(path)}
 
     # Guías y herramientas
     for g in guides + tools:
@@ -400,11 +451,18 @@ def main():
             g=g, relacionadas=rel[:3], seccion=secciones[g["seccion"]], **ctx(g["path"], depth)))
 
     # Índices
-    write("guias/", env.get_template("guias.html").render(guides=guides, **ctx("guias/", 1)))
-    interactivas = [by_slug[s] for s in ("test-de-stroop", "n-back", "tecnica-pomodoro") if s in by_slug]
+    nombres = TEMAS + sorted({g["categoria"] for g in guides} - set(TEMAS))
+    temas = [{"nombre": n, "id": re.sub(r"[^a-z]+", "-", unicodedata.normalize("NFD", n.lower()).encode("ascii", "ignore").decode()),
+              "guias": sorted([g for g in guides if g["categoria"] == n], key=lambda g: g["actualizado"], reverse=True)}
+             for n in nombres]
+    write("guias/", env.get_template("guias.html").render(temas=[t for t in temas if t["guias"]], **ctx("guias/", 1)))
+    interactivas = [by_slug[s] for s in INTERACTIVAS if s in by_slug]
+    destacadas = [by_slug[s] for s in DESTACADAS if s in by_slug]
     if tools:
         write("herramientas/", env.get_template("herramientas.html").render(
             tools=tools, interactivas=interactivas, **ctx("herramientas/", 1)))
+
+    write("fichas/", env.get_template("fichas.html").render(fichas=FICHAS, **ctx("fichas/", 1)))
 
     # Páginas legales (contenido en contenido/legal/*.html, sin tocar el texto)
     for doc in LEGAL:
@@ -415,7 +473,7 @@ def main():
             doc={**doc, "body": body}, **ctx(doc["path"], depth)))
 
     # Portada
-    write("", env.get_template("home.html").render(guides=guides, tools=tools, **ctx("", 0)))
+    write("", env.get_template("home.html").render(guides=guides, tools=tools, destacadas=destacadas, **ctx("", 0)))
 
     # 404
     (OUT / "404.html").write_text(
@@ -423,10 +481,11 @@ def main():
         encoding="utf-8")
 
     # sitemap y robots
-    urls = [("", date.today().isoformat()), ("guias/", guides[0]["actualizado"] if guides else date.today().isoformat())]
+    urls = [("", date.today().isoformat()), ("guias/", max(g["actualizado"] for g in guides))]
     if tools:
         urls.append(("herramientas/", max(t["actualizado"] for t in tools)))
     urls += [(g["path"], g["actualizado"]) for g in guides + tools]
+    urls.append(("fichas/", "2026-12-28"))  # cámbiala cuando cambien las fichas
     urls += [(d["path"], d["actualizado"]) for d in LEGAL]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

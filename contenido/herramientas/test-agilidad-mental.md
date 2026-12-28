@@ -3,6 +3,8 @@ titulo: Test de agilidad mental: cálculo mental en 60 segundos
 seo_titulo: Test de agilidad mental online: cálculo mental en 60 segundos
 descripcion: ¿Cuántas operaciones resuelves en un minuto? Test de agilidad mental gratis con tres niveles y trucos de cálculo mental para mejorar tu marca.
 entradilla: Tienes un minuto para resolver todas las operaciones que puedas. Elige el nivel, escribe el resultado y pasa a la siguiente. Debajo tienes los trucos de cálculo mental que más tiempo ahorran.
+corta: Resuelve todas las operaciones que puedas en un minuto.
+actualizado: 2026-12-28
 fecha: 2026-10-22
 categoria: Cálculo mental
 orden: 3

@@ -4,6 +4,7 @@ seo_titulo: Cómo memorizar las tablas de multiplicar: trucos y 8 ejercicios
 descripcion: Memoriza las tablas en el orden fácil: un truco por tabla, el de las manos del 6 al 10 y 8 ejercicios con solución para hacer aquí, solo o con niños.
 entradilla: Para memorizar las tablas de multiplicar no hace falta recitarlas de corrido: aprende primero las fáciles (1, 2, 5, 10 y 9), usa que 3 × 7 es lo mismo que 7 × 3 y solo te quedarán 15 resultados difíciles. Para esos, el truco de las manos te da el resultado mientras los aprendes; después practícalos diciendo el resultado sin mirar, en ratos cortos repartidos en varios días. Abajo tienes un truco para cada tabla, 8 ejercicios con solución y un plan de dos semanas.
 fecha: 2026-12-19
+actualizado: 2026-12-24
 categoria: Cálculo mental
 relacionadas: ejercicios-calculo-mental, repeticion-espaciada, calcular-porcentajes-de-cabeza
 fuentes:

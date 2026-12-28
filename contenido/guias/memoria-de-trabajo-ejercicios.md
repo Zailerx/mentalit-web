@@ -4,9 +4,11 @@ seo_titulo: Memoria de trabajo: 8 ejercicios y un test para medirla
 descripcion: Ejercicios de memoria de trabajo para hacer aquí: test de dígitos al revés para medirla, cálculo encadenado, cuadrícula mental y rutina de 10 minutos.
 entradilla: La memoria de trabajo es la que mantiene unos pocos datos en la cabeza mientras haces algo con ellos, como una cuenta sin papel o seguir unas indicaciones. Se entrena con ejercicios que obligan a guardar y transformar a la vez. Abajo tienes un test de dígitos al revés para medir la tuya, 7 ejercicios con soluciones y una rutina de 10 minutos.
 fecha: 2026-11-01
+actualizado: 2026-12-28
 categoria: Memoria
 relacionadas: n-back, memoria-a-corto-plazo-ejercicios, ejercicios-atencion-concentracion-adultos
 fuentes:
+  - Regression-Based Normative Data for Independent and Cognitively Active Spanish Older Adults: Digit Span (2021). International Journal of Environmental Research and Public Health | https://pmc.ncbi.nlm.nih.gov/articles/PMC8507906
   - Baddeley, A. (2012). Working Memory: Theories, Models, and Controversies. Annual Review of Psychology | https://annualreviews.org/doi/pdf/10.1146/annurev-psych-120710-100422
   - Melby-Lervåg, Redick y Hulme (2016). Working memory training does not improve performance on measures of intelligence or other measures of «far transfer». Perspectives on Psychological Science | https://ora.ox.ac.uk/objects/uuid:daa9a729-f17b-4e45-97c0-cff5075ea404
 ---
@@ -48,6 +50,8 @@ Hazla primero en el modo **En orden** y después en el modo **Al revés**. No es
 Apunta la serie más larga que hayas acertado en cada modo. Lo normal es que al revés retengas menos: esa diferencia es el coste de manipular la información, y es justo lo que vas a entrenar.
 
 :::
+
+**¿Cuánto es lo normal?** En un estudio de 2021 con 103 españoles de 55 años o más, la media fue de 5,4 cifras en orden y 3,9 al revés. Perder una o dos cifras al darles la vuelta es, por tanto, lo esperable. Para repetir la prueba con números distintos cada vez, usa el [test de memoria a corto plazo](../../herramientas/test-memoria-a-corto-plazo/) en modo «Al revés»: guarda tu récord y puedes ver si mejoras.
 
 Si prefieres una medida visual, el [test de memoria visual](../../herramientas/test-de-memoria/) te pide recordar casillas en una cuadrícula que crece cuando aciertas. Y si quieres la prueba más usada en los laboratorios, tienes el [N-back](../n-back/) para jugarlo online.
 

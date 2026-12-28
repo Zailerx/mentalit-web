@@ -471,3 +471,68 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* Dentro de la app: solo el contenido */
 .embebida .site-head,.embebida .site-foot,.embebida .skip,.embebida .sticky-cta,.embebida .crumbs{display:none!important}
+
+/* Cierre de los tests: récord, compartir y siguiente */
+.demo-cierre{display:grid;gap:12px;margin-top:10px}
+.cierre-marca{font-weight:800;color:var(--ink-2)}
+.cierre-marca.es-record{color:var(--ok)}
+.cierre-acciones{display:flex;flex-wrap:wrap;gap:10px}
+.cierre-acciones a.key{text-decoration:none;color:var(--violet)}
+.cierre-app{font-size:.95rem;color:var(--muted);font-weight:700}
+
+/* Go/No-Go: color y forma distintos, para no depender solo del color */
+.gng-si{color:var(--c-green)} .gng-no{color:var(--c-red)}
+.gng-pad{display:grid;place-items:center;align-content:center;gap:16px;width:100%;min-height:230px;border:0;border-radius:var(--r-md);padding:20px;cursor:pointer;
+  font:inherit;background:var(--surface-2);color:var(--ink);touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.gng-pad:not(.on){cursor:default}
+.gng-fig{display:flex;gap:22px;min-height:112px;align-items:center;justify-content:center}
+.gng-fig i{display:none;width:108px;height:108px;background:var(--c-green);border-radius:50%}
+.gng-fig i+i{background:var(--c-red);border-radius:16px}
+.gng-fig[data-fig="muestra"] i{display:block;width:72px;height:72px}
+.gng-fig[data-fig="go"] i:first-child,.gng-fig[data-fig="no"] i+i,.gng-fig[data-fig="bien"] i:first-child,.gng-fig[data-fig="mal"] i+i{display:block}
+.gng-fig[data-fig="bien"] i:first-child{box-shadow:0 0 0 8px color-mix(in srgb,var(--c-green) 35%,transparent)}
+.gng-fig[data-fig="mal"] i+i{box-shadow:0 0 0 8px color-mix(in srgb,var(--c-red) 40%,transparent)}
+.gng-txt{font-weight:800;color:var(--ink-2)}
+.seg-ancho{justify-self:start}
+.flash-ok .digit-stage{box-shadow:inset 0 0 0 3px var(--ok)}
+.flash-bad .digit-stage{box-shadow:inset 0 0 0 3px var(--bad)}
+
+/* Páginas de test: el juego, lo primero */
+.tool .article-head{gap:10px;padding-block:22px 0}
+.tool h1{font-size:clamp(1.8rem,1.3rem + 2.4vw,2.9rem)}
+.tool .lead{font-size:1.1rem}
+.tool .prose>.demo:first-child{margin-block:18px 28px}
+.tool .tool-intro{color:var(--ink-2)}
+.prose .tool-intro+.byline{margin-top:.8em}
+@media (max-width:640px){
+  .tool .crumbs{display:none}
+  .tool .article-head{padding-block:14px 0;gap:6px}
+  .tool h1{font-size:1.55rem}
+  .tool .lead{font-size:1rem;line-height:1.4}
+  .tool .prose>.demo:first-child{margin-block:12px 24px;gap:12px}
+}
+
+/* Índice de guías por temas */
+.temas{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:6px 0 0;padding:0}
+.temas a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;background:var(--surface);border:2px solid var(--line);color:var(--ink);font-weight:800;text-decoration:none}
+.temas a:hover{border-color:var(--violet);color:var(--violet)}
+.tema{padding-top:34px}
+.tema h2{display:flex;align-items:center;gap:12px}
+.guides-index .tema .guide-list{margin-top:14px}
+@media (max-width:640px){.tema .guide-desc{display:none}.tema .guide-list a{padding:13px 0}.tema .guide-title{font-size:1.1rem}}
+
+/* Fichas para imprimir */
+.fichas{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:22px}
+.ficha{display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(18px,4vw,36px);align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(16px,3vw,26px);box-shadow:0 2px 0 var(--lip)}
+.ficha>img{width:100%;border-radius:10px;border:1px solid var(--line);background:#fff}
+.ficha>div{display:grid;gap:10px;justify-items:start}
+.ficha p{color:var(--ink-2);max-width:60ch}
+.ficha .fine{color:var(--muted)}
+@media (max-width:640px){.ficha{grid-template-columns:104px minmax(0,1fr);align-items:start;gap:16px}.ficha h2{font-size:1.25rem}}
+.pdf-linea{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;background:var(--surface-2);border-radius:var(--r-md);padding:16px 18px}
+.pdf-linea p{flex:1 1 260px;font-weight:700;color:var(--ink-2)}
+.gng-txt.grande{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,1.6rem + 2vw,2.6rem);color:var(--ink)}
+/* Pantallas muy estrechas: que las preguntas y los bloques de letras no ensanchen la página */
+.ix-qa{grid-template-columns:minmax(0,1fr)}
+.qa{min-width:0}.qa-row input{min-width:0}
+.prose pre{max-width:100%;overflow-x:auto}
