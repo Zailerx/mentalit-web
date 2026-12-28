@@ -97,7 +97,7 @@ Este número cambia mucho según la hora del día y lo que hayas dormido. Si qui
 
 ## 6 ejercicios para alargar tu concentración
 
-Con tu cifra en la mano, la idea es ir alargando los bloques poco a poco, igual que harías al entrenar para correr más tiempo.
+Con tu cifra en la mano, la idea es ir alargando los bloques poco a poco, igual que harías al entrenar para correr más tiempo. Si quieres más práctica de este tipo, tienes otros 7 [ejercicios de atención sostenida](../ejercicios-atencion-sostenida/) con solución.
 
 :::ejercicio 2 semanas
 

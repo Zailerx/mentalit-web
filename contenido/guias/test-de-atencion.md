@@ -187,7 +187,7 @@ Si quieres sumar una medida de alerta, el [test de tiempo de reacción](../../he
 | Si fallaste… | Prueba con |
 |---|---|
 | Pruebas 1 y 6 (selectiva y rastreo) | Buscar una letra o palabra en un texto cualquiera cada día, con cronómetro |
-| Prueba 2 (sostenida) | Bloques de trabajo de una sola tarea; tienes cómo medir tu racha en [cuánto tiempo puede concentrarse una persona](../cuanto-tiempo-puede-concentrarse/) |
+| Prueba 2 (sostenida) | Bloques de trabajo de una sola tarea; tienes cómo medir tu racha en [cuánto tiempo puede concentrarse una persona](../cuanto-tiempo-puede-concentrarse/) y 7 [ejercicios de atención sostenida](../ejercicios-atencion-sostenida/) con solución |
 | Prueba 3 (alternante) | Series alternas de cabeza: suma 4 y resta 2, multiplica por 2 y resta 1 |
 | Prueba 4 (dividida) | Cuentas de la compra de cabeza mientras escuchas la radio o una conversación |
 | Prueba 5 (control) | Juegos de frenar la respuesta automática, como el [Go/No-Go](../test-go-no-go/) |
