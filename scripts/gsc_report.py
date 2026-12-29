@@ -50,10 +50,10 @@ def main():
     # Oportunidades: ya aparecen, pero fuera del top 3 o con pocos clics.
     opp = sorted([p for p in pairs if p["impresiones"] >= 3 and p["posicion"] > 3],
                  key=lambda p: (-p["impresiones"], p["posicion"]))[:30]
-    out = {"propiedad": site, "periodo": f"{s} a {e}", "consultas": queries[:60], "paginas": pages[:40], "oportunidades": opp}
+    out = {"propiedad": site, "periodo": f"{s} a {e}", "consultas": queries[:60], "paginas": pages, "oportunidades": opp}
     if o.json: print(json.dumps(out, ensure_ascii=False, indent=1)); return
     print(f"Search Console {site} · {out['periodo']}\n")
-    for title, rows, k in (("CONSULTAS", queries[:40], "consulta"), ("PÁGINAS", pages[:30], "pagina"), ("OPORTUNIDADES (consulta → página)", opp, "consulta")):
+    for title, rows, k in (("CONSULTAS", queries[:40], "consulta"), ("PÁGINAS", pages, "pagina"), ("OPORTUNIDADES (consulta → página)", opp, "consulta")):
         print(title)
         for r in rows:
             extra = f"  → {r['pagina']}" if title.startswith("OPORT") else ""
