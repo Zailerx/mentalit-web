@@ -1,14 +1,16 @@
 ---
 titulo: Cómo memorizar palabras: 7 técnicas con ejercicios para practicar aquí
 seo_titulo: Cómo memorizar palabras: 7 técnicas con ejercicios
-descripcion: Cómo memorizar palabras y vocabulario en otro idioma: 7 técnicas con ejercicios para practicar aquí, una prueba final y una rutina de 10 minutos.
-entradilla: Para memorizar palabras tienes que darles significado y luego recuperarlas de memoria: agrúpalas, únelas en una historia o con una imagen, y ponte a prueba en lugar de releerlas. Abajo tienes 7 técnicas con ejercicios para practicar aquí mismo, incluido vocabulario en inglés, una prueba final y una rutina de 10 minutos al día.
+descripcion: Cómo memorizar palabras rápido, también en inglés: 7 técnicas con ejercicios para practicar aquí, un plan de 5 minutos y trucos para palabras difíciles.
+entradilla: Para memorizar palabras tienes que darles significado y luego recuperarlas de memoria: agrúpalas, únelas en una historia o con una imagen, y ponte a prueba en lugar de releerlas. Abajo tienes 7 técnicas con ejercicios para practicar aquí mismo, incluido vocabulario en inglés, un plan de 5 minutos para cuando las necesitas ya, un truco para palabras largas o difíciles y una rutina de 10 minutos al día.
 fecha: 2026-12-01
+actualizado: 2027-01-01
 categoria: Memoria
 relacionadas: repeticion-espaciada, palacio-de-la-memoria, como-memorizar-un-texto
 fuentes:
   - Atkinson y Raugh (1974). An Application of the Mnemonic Keyword Method to the Acquisition of a Russian Vocabulary. Universidad de Stanford | https://apps.dtic.mil/sti/pdfs/AD0787843.pdf
   - Universidad de Washington en San Luis (2008). Practicing information retrieval is key to memory retention (sobre Karpicke y Roediger, Science) | https://source.washu.edu/2008/02/practicing-information-retrieval-is-key-to-memory-retention/
+  - Miller, G. A. (1956). The magical number seven, plus or minus two. Psychological Review (PubMed) | https://pubmed.ncbi.nlm.nih.gov/13310704/
 ---
 
 Sirve igual para una lista de la compra, los términos de un temario o el vocabulario de un idioma. Cada técnica lleva su ejercicio y las soluciones están ocultas: ábrelas solo cuando hayas terminado.
@@ -149,6 +151,54 @@ Lo que repasas una sola vez se olvida en pocos días. Para fijar una lista, rep�
 4. Las que aciertes tres veces seguidas, pásalas a una lista de «sabidas» que repasarás una vez al mes.
 
 Tienes calendarios completos y el método de las cajas en la guía de [repetición espaciada](../repeticion-espaciada/).
+
+:::
+
+## Cómo memorizar palabras rápido: plan de 5 minutos
+
+Si necesitas una lista para hoy (un examen, una exposición, la compra), no hace falta aplicar las siete técnicas. Junta las dos que más rinden, agrupar y crear una imagen, y termina con una recuperación sin mirar.
+
+:::ejercicio 5 minutos
+
+## Diez palabras en cinco minutos
+
+1. **Primer minuto:** busca grupos entre las palabras.
+2. **Minutos 2 y 3:** une lo que no encaje en una escena rara y visual.
+3. **Minuto 4:** con la lista oculta, escríbelas todas.
+4. **Minuto 5:** vuelve solo a las que fallaste y repásalas con su imagen.
+
+Pulsa Empezar y sigue los pasos mientras las ves.
+
+:::recordar 60
+ancla, limón, tijeras, nube, zapato, guitarra, llave, tomate, reloj, barco
+:::
+
+:::solucion
+Una forma de hacerlo: **comida** (limón, tomate), **cosas del mar** (ancla, barco) y el resto en una escena: una **nube** con forma de **zapato** suelta una **llave** que cae sobre una **guitarra**, y una **tijera** corta la correa de un **reloj**. Cuatro «paquetes» se recuerdan mejor que diez palabras sueltas. Si tienes que recordarlas más allá de hoy, repásalas de memoria mañana (técnica 7).
+:::
+
+:::
+
+## Palabras largas o difíciles: trocéalas
+
+Una palabra larga se recuerda mejor en trozos con sentido que letra a letra. Es lo mismo que pasa con un número de teléfono dividido en bloques: el psicólogo George Miller describió en 1956 que agrupar la información en unidades mayores permite retener más de una vez. Con palabras técnicas, los trozos suelen ser raíces que ya conoces; con palabras de otro idioma, sílabas que puedas decir en voz alta.
+
+:::ejercicio 3 minutos
+
+## Completa la palabra a partir de sus trozos
+
+Lee las pistas y escribe la palabra entera.
+
+:::preguntas
+Médico de oído (oto), nariz (rino) y garganta (laringo) = otorrinolaringólogo
+Miedo (fobia) a los espacios cerrados (claustro: lugar cerrado) = claustrofobia
+Que tiene muchos (poli) lados o ángulos (gono): figura = polígono
+Escrito (grafía) a mano por uno mismo (auto) = autógrafo
+:::
+
+:::solucion
+La próxima vez que te encuentres con una palabra así, sepárala antes de memorizarla: **oto-rino-laringo-logo**, **claustro-fobia**, **poli-gono**, **auto-grafo**. Con una palabra extranjera larga haz lo mismo con las sílabas: dila en trozos en voz alta, luego entera, y escríbela una vez de memoria.
+:::
 
 :::
 
